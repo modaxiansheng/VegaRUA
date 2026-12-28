@@ -1,0 +1,4 @@
+{
+  "original": "pick, place_at, pull and turn refuse once a pose whose grounding is ambiguous\nor unsatisfied among several instances: pass one of\npose.grounding[\"candidates\"] or repeat the call.",
+  "revised": "If locate reports several unresolved candidates, motion pauses until you see\nthe report. Choose by the instruction. Pass robo.candidate(group, number)\nfrom the report, or pose.grounding[\"candidates\"][number-1], to the action\nin the next cell. Do not pass the unresolved pose again. A refused action\ndid not run. Check every requested action before declaring success."
+}

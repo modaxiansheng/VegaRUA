@@ -1,0 +1,4445 @@
+{
+  "rule": "cell == 1",
+  "archive_messages_sha256": "a7d60b354b8d1aac185fa8bc6db3eeaa882aa03c387693dc01872b3ac1b04fbe",
+  "archive_input_sha256": "cca6e3a576c63f20984b4de09183d33b8dec439114c7650c0e1247548926a0f8",
+  "inventories": {
+    "full": "b44996efad143aac9acf99b8a88a4bc7373326b70f6b5d5f16272155dccffee2",
+    "example": "ef15e314910020224d434b8af837a1e54514e2041506018cd3f6c4717cfda705"
+  },
+  "full": [
+    {
+      "id": "libero_spatial_lan_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t4_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t3_s0",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t6_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t7_s0",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t0_s0",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t3_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t4_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t3_s0",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t8_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t4_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t5_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t3_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t4_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t6_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t7_s0",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t9_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_goal_swap_t6_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t1_s0",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t0_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t3_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t8_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t1_s0",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t3_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t6_s0",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t7_s0",
+      "source": "pro",
+      "candidates": 6,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t9_s0",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t8_s0",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t1_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t2_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t4_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t7_s0",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t5_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t3_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t6_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t7_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t9_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t7_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t9_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t1_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t3_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t7_s1",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t8_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t9_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_goal_object_t8_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t5_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t6_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t9_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t3_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t6_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t9_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t1_s1",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t7_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t8_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t7_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t3_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t6_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t8_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t9_s1",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t0_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t1_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t2_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t4_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t9_s1",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t1_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t5_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t3_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t4_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t9_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t1_s2",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t3_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t4_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t1_s2",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t6_s2",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t8_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t9_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t6_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t1_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t5_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t1_s2",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t3_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t4_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t7_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t9_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t0_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t4_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t8_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t0_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t1_s2",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t3_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t4_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t6_s2",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t1_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t2_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t8_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t7_s2",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t1_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t3_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t7_s3",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t6_s3",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t9_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t1_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t7_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t1_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t5_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t1_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t6_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t7_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t9_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_goal_object_t8_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t7_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t1_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t5_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t9_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t1_s3",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t2_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t3_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t7_s3",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t6_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t9_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t2_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t0_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t3_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t8_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t0_s3",
+      "source": "pro",
+      "candidates": 7,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t1_s3",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t3_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t6_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t9_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t8_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t1_s3",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t4_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t7_s3",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t1_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_lan_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t1_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t3_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t4_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t6_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_lan_t9_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_lan_t7_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t1_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t0_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t4_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_object_t9_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t1_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t6_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t7_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t8_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_object_t9_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_object_t7_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t1_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t7_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_swap_t9_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t3_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t4_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_swap_t9_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_goal_swap_t6_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t0_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_swap_t7_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t4_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t5_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t6_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_task_t0_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t0_s4",
+      "source": "pro",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t1_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t3_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t4_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t6_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_task_t9_s4",
+      "source": "pro",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t1_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t0_s4",
+      "source": "pro",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t2_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_task_t9_s4",
+      "source": "pro",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t4_s10",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t0_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t1_s10",
+      "source": "libero",
+      "candidates": 6,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t2_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t3_s10",
+      "source": "libero",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t6_s10",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s10",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t0_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t1_s10",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t7_s10",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t4_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t5_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t0_s11",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t1_s11",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t3_s11",
+      "source": "libero",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s11",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t0_s11",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t1_s11",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t6_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t9_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t0_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t1_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t2_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t6_s12",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s12",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t0_s12",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t2_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t7_s12",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t9_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t0_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t3_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t6_s13",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t0_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t1_s13",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t2_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t4_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t7_s13",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t5_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t7_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t0_s14",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t1_s14",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t2_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t3_s14",
+      "source": "libero",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t6_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s14",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t1_s14",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t2_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t4_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t7_s14",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t0_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t1_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t2_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_spatial_t9_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t1_s15",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t3_s15",
+      "source": "libero",
+      "candidates": 3,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t4_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t6_s15",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t7_s15",
+      "source": "libero",
+      "candidates": 5,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_object_t9_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t0_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t1_s15",
+      "source": "libero",
+      "candidates": 4,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t2_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t4_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    },
+    {
+      "id": "libero_10_t7_s15",
+      "source": "libero",
+      "candidates": 2,
+      "conditions": [
+        "text",
+        "show",
+        "text_moved",
+        "show_moved",
+        "text_warn",
+        "text_plain"
+      ]
+    }
+  ],
+  "example": [
+    "libero_10_lan_t0_s1",
+    "libero_10_lan_t0_s0",
+    "libero_10_t0_s10",
+    "libero_10_t0_s12"
+  ],
+  "message_digests": {
+    "full": "ec03de3e2c5263199af779d360a3d51abd06cbf7fae26a528d033dce605ec6aa",
+    "example": "58929625f1174ad4fcc43ee67c53d60eeff0218dfff6d1f83f1d709ec79b4476"
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+repro/interface/pictures/
+repro/interface/trace.json
+repro/decisions/demo/
+repro/decisions/new-run/
+repro/decisions/local-test/
+repro/decisions/*-score.json
+repro/plots/

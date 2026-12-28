@@ -1,0 +1,31 @@
+--- a/hosts/fresh_state.py
++++ b/hosts/fresh_state.py
+@@ -54,17 +54,3 @@
+     xyz=[a[1+o:4+o] for o in offsets]
+     need(all(len(pos)==3 for pos in xyz),'short state')
+     return sha(np.rint(np.array(xyz)*1000.).astype('<i8').tobytes())
+-
+-"""Compare exactly the same 7-decimal vector, treating signs of exact zeros alike."""
+-def state_matches(env,record):
+-    old=record['settled']
+-    if settled(env)==old:
+-        return True
+-    arr=np.round(env.get_sim_state(),7).astype('<f8')
+-    if not np.isfinite(arr).all():
+-        return False
+-    arr[arr==0]=0.
+-    same=sha(arr.tobytes())==json.loads(Path(__file__).with_name('canonical.json').read_bytes())[old]
+-    if same:
+-        print('AUDIT_SIGNED_ZERO',record['tag'],flush=True)
+-    return same
+--- a/hosts/libero_scene.py
++++ b/hosts/libero_scene.py
+@@ -642,7 +642,7 @@
+         fresh_state.restore(self.env, frozen)
+         for _ in range(SETTLE_ACTIONS):
+             self.env.step(np.array([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0]))
+-        fresh_state.need(fresh_state.state_matches(self.env, frozen), "settled state mismatch")
++        fresh_state.need(fresh_state.settled(self.env) == frozen["settled"], "settled state mismatch")
+         self.rs = self.env.env
+         self.sim = self.rs.sim
+         self.model = self.sim.model._model

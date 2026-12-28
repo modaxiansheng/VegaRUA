@@ -1,0 +1,179 @@
+--- a/decision.py
++++ b/decision.py
+@@ -13,12 +13,12 @@
+     robot._skipped_ops=[]
+     robot._blocked_at=None
+ 
+-def queue(host, query, camera, options, warning=None):
++def queue(host, query, camera, options):
+     # Only what the ordinary public grounding report exposes. Do not branch on picture mode.
+     if not hasattr(host,'_decision_waiting') or len(options)<2:
+         return
+     host._decision_seq+=1
+-    host._decision_waiting.append((host._decision_seq,str(query),str(camera),step_of(host),deepcopy(options),warning))
++    host._decision_waiting.append((host._decision_seq,str(query),str(camera),step_of(host),deepcopy(options)))
+ 
+ def waiting(robot):
+     return bool(getattr(session_of(robot),'_decision_waiting',()))
+@@ -53,14 +53,13 @@
+     if not (pending or skipped):
+         return
+     groups=[]
+-    for g,q,camera,step,options,warning in pending:
++    for g,q,camera,step,options in pending:
+         robot._choices[g]=(step,options)
+         rows=[]
+         for i,o in enumerate(options,1):
+             row={k:o[k] for k in ('center_xyz','score','width_m','length_m','height_m','top_z','demoted','outside_reach') if k in o}
+             rows.append(dict(number=i,**row))
+         groups.append(dict(group=g,query=q,camera=camera,candidates=rows))
+-        if warning:groups[-1]["warning"]=warning
+     pending.clear()
+     result['decision_required']=dict(
+         instruction=getattr(robot,'_instruction',None),groups=groups,not_executed=list(skipped),
+--- a/grounding.py
++++ b/grounding.py
+@@ -710,7 +710,7 @@
+     if out is not own:
+         out._own = own
+     from . import decision
+-    decision.queue(session, text, camera, out, WARNING if form["warn"] and two else None)
++    decision.queue(session, text, camera, out)
+     scoring.doubt(session, camera, text, info, out, own, order, names, pictures, two)
+     if info.get("reason"):
+         info["reason"] = reworded(info["reason"], form)
+@@ -766,8 +766,6 @@
+             return kept
+     except Exception as exc:  # the model server or the picture failed: the doubt stays as it was
+         info["choice"] = dict(accepted=False, error=f"{type(exc).__name__}: {exc}"[:200])
+-        return kept
+-    if said.get("skipped") and mode in ("show", "view"):
+         return kept
+     if said.get("skipped"):
+         # no question fits (several things it could name, several meant, a viewer's word): the
+--- a/hosts/fresh_state.py
++++ /dev/null
+@@ -1,56 +0,0 @@
+-# Modified for the anonymous study and offline replay. See NOTICE and SOURCES.json.
+-# SPDX-License-Identifier: Apache-2.0
+-"""Simulation only. No policy receives reset metadata or accesses the simulator state."""
+-import contextlib,hashlib,json,random
+-from pathlib import Path
+-import numpy as np
+-SUITES=('libero_spatial','libero_object','libero_goal','libero_10')
+-def need(ok,reason):
+-    if not ok:raise ValueError(reason)
+-def key(s,t,i):
+-    need(s in SUITES and t in range(10) and i in range(50,74),'outside split')
+-    return f'{s}_t{t}_s{i}'
+-def seed_for(s,t,i,k=0):
+-    key(s,t,i)
+-    return 202612280+100*(10*SUITES.index(s)+t)+(i-50)+10000*k
+-def sha(b):return hashlib.sha256(b).hexdigest()
+-def read(s,t,i):
+-    name=key(s,t,i)
+-    from zipfile import ZipFile
+-    with ZipFile(Path(__file__).with_name('fresh_bank.zip')) as z:
+-        record=json.loads(z.read(name+'.json'))
+-    need(record['tag']==name and record['seed']==seed_for(s,t,i,record['k']),name)
+-    return record
+-@contextlib.contextmanager
+-def seeded(seed):
+-    """Only for environment construction in this single-simulator subprocess."""
+-    rng=np.random.default_rng
+-    stream=np.random.SeedSequence([seed,20261228])
+-    def exact(seed=None):
+-        return rng(stream.spawn(1)[0] if seed is None else seed)
+-    random.seed(seed);np.random.seed(seed)
+-    np.random.default_rng=exact
+-    try:yield
+-    finally:np.random.default_rng=rng
+-def capture(env):
+-    model=env.sim.model._model
+-    return dict(state=env.get_sim_state().tolist(),body_pos=model.body_pos.tolist(),body_quat=model.body_quat.tolist())
+-def restore(env,record):
+-    model=env.sim.model._model
+-    state=np.asarray(record['state'],dtype=np.float64)
+-    need(state.shape==env.get_sim_state().shape and np.isfinite(state).all(),'bad state')
+-    for name,arr in [('body_pos',model.body_pos),('body_quat',model.body_quat)]:
+-        a=np.array(record[name])
+-        need(a.shape==arr.shape and np.isfinite(a).all(),'model '+name)
+-        arr[:]=a
+-    env.set_init_state(state)
+-def settled(env):
+-    return sha(np.round(env.get_sim_state(),7).astype('<f8').tobytes())
+-def finger(env,state):
+-    m=env.sim.model._model
+-    offsets=[int(m.jnt_qposadr[j]) for j in range(m.njnt) if m.jnt_type[j]==0]
+-    need(offsets,'no movable bodies')
+-    a=np.asarray(state)
+-    xyz=[a[1+o:4+o] for o in offsets]
+-    need(all(len(pos)==3 for pos in xyz),'short state')
+-    return sha(np.rint(np.array(xyz)*1000.).astype('<i8').tobytes())
+--- a/hosts/libero_scene.py
++++ b/hosts/libero_scene.py
+@@ -17,7 +17,7 @@
+ runs the tools, the way RLinf's ``LiberoEnv`` builds it:
+ 
+ * the cell ``(suite, task, seed)`` is the same scene: the suite's task ``task``, its BDDL file
+-  and the initial state ``independent reset ID`` (``specific_reset_id``), reset,
++  and the initial state ``seed % trials`` (``specific_reset_id``), reset,
+   then 15 native actions with the gripper open and the arm still (RLinf's reset);
+ * the task instruction is the suite's (``task.language``), the success predicate LIBERO's own
+   (``_check_success`` after every native action: the episode ends when it holds, or, under the
+@@ -607,11 +607,8 @@
+     ) -> None:
+         # LIBERO randomizes some model assets before env.seed() is called.
+         import random
+-        from . import fresh_state
+-        frozen = fresh_state.read(str(suite), int(task), int(seed))
+-        scene_seed = frozen["seed"]
+-        random.seed(scene_seed)
+-        np.random.seed(scene_seed)
++        random.seed(int(seed))
++        np.random.seed(int(seed))
+         self.render_mode = configure_rendering(render)
+         lib = libero_pro()
+         import mujoco
+@@ -626,23 +623,27 @@
+         self.bddl = os.path.join(
+             lib["core"].get_libero_path("bddl_files"), task_obj.problem_folder, task_obj.bddl_file
+         )
+-        self.trial = self.seed
+-        fresh_state.need(fresh_state.sha(open(self.bddl, "rb").read()) == frozen["bddl"], "changed task")
++        inits = bench.get_task_init_states(self.task_id)
++        if len(inits) == 0:
++            raise RuntimeError(
++                f"{self.suite_name} task {self.task_id} ({self.task_name}) has no initial states: "
++                "LIBERO-PRO at the pinned commit ships four tasks with empty files, which "
++                "install/libero.sh repairs (install/libero-pro-fixes)"
++            )
++        self.trial = self.seed % len(inits)
+         self.limit = int(max_env_steps) if max_env_steps else suite_steps(self.suite_name)
+-        with fresh_state.seeded(scene_seed):
+-            self.env = lib["envs"].OffScreenRenderEnv(
+-                bddl_file_name=self.bddl,
+-                use_camera_obs=False,
+-                camera_heights=self.rows,
+-                camera_widths=self.cols,
+-                horizon=100000,
+-            )
+-            self.env.seed(scene_seed)
+-            self.env.reset()
+-        fresh_state.restore(self.env, frozen)
++        self.env = lib["envs"].OffScreenRenderEnv(
++            bddl_file_name=self.bddl,
++            use_camera_obs=False,
++            camera_heights=self.rows,
++            camera_widths=self.cols,
++            horizon=100000,
++        )
++        self.env.seed(self.seed)
++        self.env.reset()
++        self.env.set_init_state(inits[self.trial])
+         for _ in range(SETTLE_ACTIONS):
+             self.env.step(np.array([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0]))
+-        fresh_state.need(fresh_state.settled(self.env) == frozen["settled"], "settled state mismatch")
+         self.rs = self.env.env
+         self.sim = self.rs.sim
+         self.model = self.sim.model._model

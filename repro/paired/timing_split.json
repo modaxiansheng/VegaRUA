@@ -1,0 +1,308 @@
+{
+  "full": {
+    "n": 170,
+    "tasks": 15,
+    "composition": {
+      "libero_10/0": 8,
+      "libero_10/1": 4,
+      "libero_10/2": 6,
+      "libero_10/4": 21,
+      "libero_10/7": 6,
+      "libero_object/0": 14,
+      "libero_object/2": 10,
+      "libero_object/3": 18,
+      "libero_object/4": 17,
+      "libero_object/5": 4,
+      "libero_object/6": 6,
+      "libero_spatial/0": 18,
+      "libero_spatial/1": 18,
+      "libero_spatial/3": 5,
+      "libero_spatial/5": 15
+    },
+    "original": {
+      "text": 41,
+      "show": 33,
+      "U": 8,
+      "B": 8,
+      "link": {
+        "text": 112,
+        "text_moved": 92,
+        "show": 113,
+        "show_moved": 92
+      }
+    },
+    "revised": {
+      "text": 59,
+      "show": -3,
+      "U": 82,
+      "B": 62,
+      "link": {
+        "text": 166,
+        "text_moved": 166,
+        "show": 166,
+        "show_moved": 166
+      }
+    },
+    "change_U": 74,
+    "change_B": 54
+  },
+  "overlap": {
+    "lead_both": 37,
+    "advance_both": 44
+  },
+  "earlier": {
+    "present": {
+      "n": 37,
+      "tasks": 4,
+      "composition": {
+        "libero_10/0": 7,
+        "libero_10/2": 4,
+        "libero_10/4": 21,
+        "libero_10/7": 5
+      },
+      "original": {
+        "text": 0,
+        "show": 0,
+        "U": -11,
+        "B": 0,
+        "link": {
+          "text": 1,
+          "text_moved": 1,
+          "show": 0,
+          "show_moved": 0
+        }
+      },
+      "revised": {
+        "text": 0,
+        "show": -4,
+        "U": 12,
+        "B": 4,
+        "link": {
+          "text": 33,
+          "text_moved": 33,
+          "show": 33,
+          "show_moved": 33
+        }
+      },
+      "change_U": 23,
+      "change_B": 4
+    },
+    "absent": {
+      "n": 133,
+      "tasks": 14,
+      "composition": {
+        "libero_10/0": 1,
+        "libero_10/1": 4,
+        "libero_10/2": 2,
+        "libero_10/7": 1,
+        "libero_object/0": 14,
+        "libero_object/2": 10,
+        "libero_object/3": 18,
+        "libero_object/4": 17,
+        "libero_object/5": 4,
+        "libero_object/6": 6,
+        "libero_spatial/0": 18,
+        "libero_spatial/1": 18,
+        "libero_spatial/3": 5,
+        "libero_spatial/5": 15
+      },
+      "original": {
+        "text": 41,
+        "show": 33,
+        "U": 19,
+        "B": 8,
+        "link": {
+          "text": 111,
+          "text_moved": 91,
+          "show": 113,
+          "show_moved": 92
+        }
+      },
+      "revised": {
+        "text": 59,
+        "show": 1,
+        "U": 70,
+        "B": 58,
+        "link": {
+          "text": 133,
+          "text_moved": 133,
+          "show": 133,
+          "show_moved": 133
+        }
+      },
+      "change_U": 51,
+      "change_B": 50
+    }
+  },
+  "advanced": {
+    "present": {
+      "n": 50,
+      "tasks": 9,
+      "composition": {
+        "libero_10/0": 7,
+        "libero_10/2": 4,
+        "libero_10/4": 21,
+        "libero_10/7": 5,
+        "libero_object/0": 3,
+        "libero_object/4": 7,
+        "libero_object/5": 1,
+        "libero_object/6": 1,
+        "libero_spatial/0": 1
+      },
+      "original": {
+        "text": 9,
+        "show": 4,
+        "U": -8,
+        "B": 5,
+        "link": {
+          "text": 11,
+          "text_moved": 12,
+          "show": 11,
+          "show_moved": 10
+        }
+      },
+      "revised": {
+        "text": 9,
+        "show": -4,
+        "U": 20,
+        "B": 13,
+        "link": {
+          "text": 46,
+          "text_moved": 46,
+          "show": 46,
+          "show_moved": 46
+        }
+      },
+      "change_U": 28,
+      "change_B": 8
+    },
+    "absent": {
+      "n": 120,
+      "tasks": 14,
+      "composition": {
+        "libero_10/0": 1,
+        "libero_10/1": 4,
+        "libero_10/2": 2,
+        "libero_10/7": 1,
+        "libero_object/0": 11,
+        "libero_object/2": 10,
+        "libero_object/3": 18,
+        "libero_object/4": 10,
+        "libero_object/5": 3,
+        "libero_object/6": 5,
+        "libero_spatial/0": 17,
+        "libero_spatial/1": 18,
+        "libero_spatial/3": 5,
+        "libero_spatial/5": 15
+      },
+      "original": {
+        "text": 32,
+        "show": 29,
+        "U": 16,
+        "B": 3,
+        "link": {
+          "text": 101,
+          "text_moved": 80,
+          "show": 102,
+          "show_moved": 82
+        }
+      },
+      "revised": {
+        "text": 50,
+        "show": 1,
+        "U": 62,
+        "B": 49,
+        "link": {
+          "text": 120,
+          "text_moved": 120,
+          "show": 120,
+          "show_moved": 120
+        }
+      },
+      "change_U": 46,
+      "change_B": 46
+    }
+  },
+  "under_2cm": {
+    "present": {
+      "n": 21,
+      "tasks": 3,
+      "composition": {
+        "libero_10/2": 1,
+        "libero_spatial/3": 5,
+        "libero_spatial/5": 15
+      },
+      "original": {
+        "text": 1,
+        "show": 10,
+        "U": 1,
+        "B": -9,
+        "link": {
+          "text": 20,
+          "text_moved": 2,
+          "show": 20,
+          "show_moved": 15
+        }
+      },
+      "revised": {
+        "text": 15,
+        "show": 2,
+        "U": 4,
+        "B": 13,
+        "link": {
+          "text": 21,
+          "text_moved": 21,
+          "show": 21,
+          "show_moved": 21
+        }
+      },
+      "change_U": 3,
+      "change_B": 22
+    },
+    "absent": {
+      "n": 149,
+      "tasks": 13,
+      "composition": {
+        "libero_10/0": 8,
+        "libero_10/1": 4,
+        "libero_10/2": 5,
+        "libero_10/4": 21,
+        "libero_10/7": 6,
+        "libero_object/0": 14,
+        "libero_object/2": 10,
+        "libero_object/3": 18,
+        "libero_object/4": 17,
+        "libero_object/5": 4,
+        "libero_object/6": 6,
+        "libero_spatial/0": 18,
+        "libero_spatial/1": 18
+      },
+      "original": {
+        "text": 40,
+        "show": 23,
+        "U": 7,
+        "B": 17,
+        "link": {
+          "text": 92,
+          "text_moved": 90,
+          "show": 93,
+          "show_moved": 77
+        }
+      },
+      "revised": {
+        "text": 44,
+        "show": -5,
+        "U": 78,
+        "B": 49,
+        "link": {
+          "text": 145,
+          "text_moved": 145,
+          "show": 145,
+          "show_moved": 145
+        }
+      },
+      "change_U": 71,
+      "change_B": 32
+    }
+  }
+}

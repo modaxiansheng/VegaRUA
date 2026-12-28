@@ -1,0 +1,32 @@
+{
+  "protocol_sha256": "0db66ceee3508fb5ed4f1f5e0bddf6aa2ba0ba40a6ef3632a1106d30476e08ce",
+  "studies": {
+    "qwen": 4800,
+    "gemma": 4800,
+    "pro": 1600,
+    "fresh": 4800,
+    "cross": 3840
+  },
+  "accepted_groups": 496,
+  "episodes": 19840,
+  "requests": 128978,
+  "steps": 4055294,
+  "paired_group_wall_times": {
+    "original": {
+      "groups": 96,
+      "seconds": 228176.0,
+      "gpu_hours": 63.382,
+      "median_minutes": 36.88,
+      "samples": 22518,
+      "mean_sample_util": 81.25
+    },
+    "revised": {
+      "groups": 96,
+      "seconds": 271290.0,
+      "gpu_hours": 75.358,
+      "median_minutes": 40.17,
+      "samples": 26825,
+      "mean_sample_util": 82.55
+    }
+  }
+}

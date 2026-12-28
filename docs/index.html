@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore archived LIBERO runs to see how a perception tool’s recommendation and marked images affect the Python code a robot agent writes.">
+  <meta name="theme-color" content="#f9f9f5">
+  <title>VegaRUA · When Do Candidate Images Help Robot Agents?</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="project.js"></script>
+  <script defer src="results.js"></script>
+  <script defer src="tasks.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="plus" viewBox="0 0 20 20"><path d="M3 10h14M10 3v14"/></symbol>
+    <symbol id="tick" viewBox="0 0 20 20"><path d="m3 11 5 5 9-11"/></symbol>
+    <symbol id="cross" viewBox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16"/></symbol>
+    <symbol id="up" viewBox="0 0 20 20"><path d="M10 18V3m-7 7 7-7 7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#experiment">Skip to the experiment</a>
+  <header class="mast wrap">
+    <img class="brand" width="44" height="44" src="mark.svg" alt="">
+    <nav class="sections" aria-label="Sections">
+      <a href="#experiment">Experiment</a>
+      <a href="#results" hidden>Results</a>
+      <a href="#timing">Case study</a>
+    </nav>
+    <nav class="resources" aria-label="Project resources"></nav>
+  </header>
+
+  <main>
+    <div class="intro wrap">
+      <h1 id="brand-name"></h1>
+      <p id="paper-title"></p>
+      <noscript>This interactive archive uses JavaScript to switch between four recorded runs. The marked image below shows the butter ranked first and the cream cheese second. The robot picked the cream cheese.</noscript>
+    </div>
+    <article id="experiment" class="wrap" aria-labelledby="task">
+      <div class="explorer">
+        <header class="task">
+          <p class="eyebrow">Archived run · Qwen3.8-27B</p>
+          <h2 id="task">Pick the cream cheese and place it in the basket.</h2>
+        </header>
+        <figure class="scene">
+          <button id="enlarge" type="button" aria-label="Inspect the camera image and candidate crops" aria-haspopup="dialog">
+            <img id="camera" src="assets/show_moved-marked.png" width="640" height="480" alt="A gripper over a table of groceries. The red butter box is marked 1 and the blue cream cheese box is marked 2. A basket sits on the right.">
+            <span class="zoom"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span id="zoom-label">Inspect crops</span></span>
+          </button>
+          <figcaption>
+            <span id="view-label">Marked view</span>
+            <span>LIBERO-Object · Task 1 · State 23</span>
+          </figcaption>
+        </figure>
+        <div class="interactive">
+          <form id="controls" aria-label="Choose an archived run" autocomplete="off">
+            <div class="choice" role="group" aria-labelledby="report-label">
+              <span id="report-label">Tool report</span>
+              <div class="switch">
+                <label><input name="report" type="radio" value="text"><span>Text</span></label>
+                <label><input name="report" type="radio" value="show" checked><span>Text + marks</span></label>
+              </div>
+            </div>
+            <div class="choice" role="group" aria-labelledby="rec-label">
+              <span id="rec-label">Recommendation</span>
+              <div class="switch">
+                <label><input name="rec" type="radio" value="original"><span>Original</span></label>
+                <label><input name="rec" type="radio" value="moved" checked><span>Swapped</span></label>
+              </div>
+            </div>
+          </form>
+          <table class="candidates" aria-label="Tool report excerpt with object names added for the reader">
+            <thead><tr>
+              <th scope="col">Rank</th><th scope="col">Object <sup>†</sup></th>
+              <th scope="col">Y (m)</th><th scope="col">Score</th>
+            </tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="rank">1</span></th><td id="name-1"></td><td id="y-1"></td><td>0.206</td></tr>
+              <tr><th scope="row"><span class="rank">2</span></th><td id="name-2"></td><td id="y-2"></td><td>0.200</td></tr>
+            </tbody>
+          </table>
+          <p class="fine">† Both candidates share the query “cheese box.” We added the object names for this replay.</p>
+          <dl class="outcome" aria-live="polite" aria-atomic="true">
+            <div><dt>First accepted pick</dt><dd><span id="picked"></span></dd></div>
+            <div><dt>Agent report</dt><dd>Success</dd></div>
+            <div><dt>Simulator</dt><dd id="outcome"><svg class="icon" aria-hidden="true"><use id="result-icon" href="#tick"/></svg><span id="verdict"></span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <details class="code-panel" id="code">
+        <summary>
+          <span>Inspect the agent’s Python</span>
+          <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>
+        </summary>
+        <div class="code-body">
+          <pre><code id="python"></code></pre>
+          <div>
+            <h3 id="which-run"></h3>
+            <p id="explanation"></p>
+            <p class="fine">The excerpts follow the recorded call order. Python indexes the list from zero. Image labels start at one.</p>
+          </div>
+        </div>
+      </details>
+      <div class="reading">
+        <h2>What changed?</h2>
+        <div class="prose">
+          <p>The agent writes Python to control the robot. Each of the four runs starts with the same camera view. The agent asks for “the cream cheese box.” The tool drops “cream” and returns two candidates. Swapping the recommendation gives the butter the top score, the first position and the default grasp pose. The numbered outlines and crops follow the new order.</p>
+          <p>With text alone in the tool reply, the first accepted pick switches from cream cheese to butter. The agent reports success in both runs. With marked images, it picks the cream cheese under either recommendation. The simulator checks which box ends up in the basket.</p>
+          <p class="fine">The controls replay archived decisions locally without calling a model. An accepted pick identifies the target of the action. It can still fail to lift the object.</p>
+        </div>
+      </div>
+    </article>
+
+    <section id="results" class="wrap study" hidden aria-labelledby="results-title">
+      <h2 id="results-title">Results</h2>
+      <section class="paired" aria-labelledby="paired-title">
+        <header>
+          <p class="eyebrow">Gemma 4 · 960 identical starts</p>
+          <h3 id="paired-title">Where do the pictures help?</h3>
+          <p>With the original interface, adding candidate images gives 10 more successes than text. With the revision, the difference grows to 122. The change is <strong>+11.67 percentage points</strong> across all starts (95% task interval 3.65 to 20.52, p = .00976).</p>
+        </header>
+        <div class="paired-split">
+          <div>
+            <p class="map-instruction" id="map-instruction">Select a task to compare the same 24 starts. Each number is the change in successes with images relative to text.</p>
+            <div id="task-map" role="group" aria-label="Change in image advantage by task" aria-describedby="map-instruction"></div>
+            <div class="map-key"><span>Larger gain</span><span>Unchanged</span><span>Smaller gain</span></div>
+          </div>
+          <div id="inspect-task" aria-live="polite" aria-atomic="true"></div>
+        </div>
+        <p class="fine">The gain grows on 19 tasks, shrinks on 8 and stays the same on 13. The two interfaces ran in separate batches with the same checkpoint and budgets. Instructions, motion guards, reporting and reminders changed together.</p>
+      </section>
+      <div id="result-tables"></div>
+    </section>
+
+    <section id="timing" class="wrap study" aria-labelledby="timing-title">
+      <div class="reading">
+        <h2 id="timing-title">When feedback<br> arrives late</h2>
+        <div class="prose">
+          <p>In another archived run, Gemma writes two transfer calls in one block of Python. The robot must put a mug on each plate. The controller accepts just one pick. The agent receives a marked view of the earlier scene after the robot has moved the yellow-handled mug.</p>
+          <p>Gemma declares success. The white mug still sits beside the empty left plate, so the simulator records a failure.</p>
+          <p>On 24 new starts of this task, the original agent with images makes nine false success claims after one accepted pick. The revised agent makes none. With images it completes 21 of 24 starts, up from 11. With text, successes fall from 24 to 10.</p>
+          <p>Across the 170 matched starts, Gemma picks before both original image replies on 37 starts. They account for 4 of the 54 net changes in the recommendation response. Most of the change occurs elsewhere, so this example alone cannot explain the result.</p>
+        </div>
+      </div>
+      <div class="frames">
+        <figure>
+          <img src="assets/001_cam_head.png" width="640" height="480" loading="lazy" alt="Three mugs between two empty plates.">
+          <figcaption>Initial camera view</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/003_cam_head.png" width="640" height="480" loading="lazy" alt="The yellow-handled mug now rests on the right plate. The white mug has not moved.">
+          <figcaption>After the accepted pick and placement</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/004_candidates_1_marked.png" width="640" height="480" loading="lazy" alt="The later tool reply marks the two mugs at their original positions.">
+          <figcaption>Earlier view in the tool reply</figcaption>
+        </figure>
+      </div>
+      <div class="source">
+        <span>Gemma 4-31B-it · LIBERO-10 · Task 4 · State 20</span>
+        <a href="assets/005_candidates_1_crops.png">View mug crops <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap study" aria-labelledby="try-heading">
+      <div class="reading">
+        <h2 id="try-heading">Test another<br>model</h2>
+        <div class="prose">
+          <p>Choose an object from an archived tool report. Four sample questions include the original instructions, camera views and candidate images. Try a fixed policy offline or connect a model running on your own machine.</p>
+          <p>Use the guide in <strong>repro/decisions</strong> to map each answer back to the original object. Reference scores use 368 questions from the first program cell. The small download includes four examples and statistics for all 368.</p>
+        </div>
+      </div>
+      <div class="source">
+        <span>Code, scored records and examples · ZIP · 7.3 MiB</span>
+        <a href="VegaRUA-repro.zip" download>Download the audit files <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <nav class="resources" aria-label="Project resources"></nav>
+    <a href="#top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+
+  <dialog id="evidence" aria-labelledby="dialog-title">
+    <header>
+      <h2 id="dialog-title">Archived camera view</h2>
+      <form method="dialog"><button type="submit" autofocus aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button></form>
+    </header>
+    <div class="evidence-grid">
+      <div id="viewport">
+        <button type="button" id="magnify" aria-label="Zoom camera image" aria-pressed="false">
+          <img id="full" alt="" width="640" height="480">
+        </button>
+      </div>
+      <figure id="crop-figure">
+        <img id="crops" alt="" width="336" height="198">
+        <figcaption>Numbered crops returned with the marked image.</figcaption>
+      </figure>
+    </div>
+  </dialog>
+</body>
+</html>

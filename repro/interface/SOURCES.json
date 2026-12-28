@@ -1,0 +1,361 @@
+{
+  "cross": {
+    "__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "arms.py": {
+      "archived": "c779e7567aac4400efa60218019969d460f798ff44fda4fb9e1df9e84893da2d",
+      "released": "e26472c0923ecc7296e30d04c899f5a759da917bc6b9be889410f04aed5c01fc"
+    },
+    "episode_end.py": {
+      "archived": "f87fb101b93579b051084c400c2cf0f2753102504aa907394e9e0950ea857ac7",
+      "released": "d40ccd7046a81fad669a4a7a75b78ac940ad83bf225594520b6917c928e4241f"
+    },
+    "grasp_motion.py": {
+      "archived": "f2e0d6fb02ec16cafbe532b9d21898b2377bf1c640d812326d95d8c2642ebeed",
+      "released": "dc6e3983b0db49fd162a0c6fe8a2093ff71544fff411024f2a48d132bf91c2e2"
+    },
+    "grounding.py": {
+      "archived": "4ee410d2924a88723e81c67ecec5fb62a1b9e71d34a403c388fcd88dc353128a",
+      "released": "b453a0f2c7adada87eca9e5a925dc68d7120b8cff2f4c2e7f0b4ba045f94a6b6"
+    },
+    "hosts/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "hosts/canonical.json": {
+      "archived": "020c7e173f0ed707d60ad7d95fcb82081b0af887beb4dc70442196c8accaacfd",
+      "released": "020c7e173f0ed707d60ad7d95fcb82081b0af887beb4dc70442196c8accaacfd"
+    },
+    "hosts/fresh_bank.zip": {
+      "archived": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235",
+      "released": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235"
+    },
+    "hosts/fresh_state.py": {
+      "archived": "48ba65c1b3490aa35a72385ba4ac0242c5ac961e2acd605dccab2df46fa2fd00",
+      "released": "6f55ef52c89c34a9efd85eefc71050dfad40bc9618ee69fa2f91eb07f942fe4e"
+    },
+    "hosts/libero_scene.py": {
+      "archived": "98573e1d4a2a4e70138e1e89e871c449ddc9a1bd5033bc34ebaf5bf8d97bfd29",
+      "released": "fcc64487515b309774cb77c3178c65b4c7a4cc6dcbd8ff6d3c53c4d61544cc8c"
+    },
+    "hosts/robodojo_native.py": {
+      "archived": "9a9bcc6d8cf0daec20d4d7ee4bc1580cac5ddd8c47e3d1765f35b22c209bff87",
+      "released": "4828dd0d290d03d1323920e866865b54025bc4142553dc2af530858c53c51749"
+    },
+    "motion_policy.py": {
+      "archived": "6848784c8c6b9f3d3508d82ef6b8bf94feda0493f6d98b1b0c00d8ac3b3be0bd",
+      "released": "2ce3f49f2881f3eb5f467575140f73a288cf7ab14530e69367d02712a585f203"
+    },
+    "primitives.py": {
+      "archived": "7a25e2692f6db7bf6470b42e21485124e0d85df7473c248ec02ab830ab4e5c2c",
+      "released": "a98561ae12f7d408e01fee69dda19965bf0abfd2eeeea52764cc18686a2f69e4"
+    },
+    "referent_choice.py": {
+      "archived": "2b78fdee72d5c93d6884186506f4ed375f7caffcfb46aa6ea6f31b290bb1b7fd",
+      "released": "aeb6d9f698eb8523b129bbaadad967e216c5f5c3b43eb5f8d40d83b1064bce4c"
+    },
+    "release_spot.py": {
+      "archived": "9b9a01e34e54856d5baddae24bf920cedc5cec577b12ec610644becd7c3740bc",
+      "released": "21ee546cd95aa52176368756f77d21eeee1d7818ec285c32dea626fd8c89a19e"
+    },
+    "scoring.py": {
+      "archived": "c867ca2b3d5bfab24aaef5cca7be5a06d2ea83f34c9537f8b68f0f6110da3ae1",
+      "released": "e75f36e261d0cc676653f0530416a7db8811b86a9874098b532d72d9f79dd000"
+    },
+    "skydive/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "skydive/hooks.py": {
+      "archived": "372e9340c1597f6ab2e89462c46b9d15fc15f73777a97636bb1a9c687ea90463",
+      "released": "22d65681cce1297b11535819fe36d8513190456db72357ac7b34b0c64c2dfddf"
+    },
+    "skydive/perception.py": {
+      "archived": "15ce4c6ba030170d2bdf3ce863ca642f91cd011676c7f41fa4d409dd59bac006",
+      "released": "73269d51d48c7efaf2a17a3eb78eba1e6be248bf44195097a971d6e6e7068e14"
+    }
+  },
+  "fresh": {
+    "__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "arms.py": {
+      "archived": "6d7d1b0e0c156995f62c7d7332f3ddd812a9759db3a1af0a46a67247851e3b2b",
+      "released": "e0fa28b210cb667555d9aa2b6ec1e023639724577ddd4f78645946d77b86be5a"
+    },
+    "decision.py": {
+      "archived": "658f530a7a307b57b646dd916ef68c558149362896095083b10f98a08405b904",
+      "released": "afb68f3b0a71e2d3933954825897795d5995e92bd3de4b929e027d096d19d9e8"
+    },
+    "episode_end.py": {
+      "archived": "f87fb101b93579b051084c400c2cf0f2753102504aa907394e9e0950ea857ac7",
+      "released": "d40ccd7046a81fad669a4a7a75b78ac940ad83bf225594520b6917c928e4241f"
+    },
+    "grasp_motion.py": {
+      "archived": "f2e0d6fb02ec16cafbe532b9d21898b2377bf1c640d812326d95d8c2642ebeed",
+      "released": "dc6e3983b0db49fd162a0c6fe8a2093ff71544fff411024f2a48d132bf91c2e2"
+    },
+    "grounding.py": {
+      "archived": "26ca6ab3e61592381beae41811695f48e96397fbfedf5522ae5d5c89d4a44171",
+      "released": "903983da67fe15c0534dd118c0c7e2a2d31c237bbdb8eae73852f4928a2f0de6"
+    },
+    "hosts/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "hosts/canonical.json": {
+      "archived": "020c7e173f0ed707d60ad7d95fcb82081b0af887beb4dc70442196c8accaacfd",
+      "released": "020c7e173f0ed707d60ad7d95fcb82081b0af887beb4dc70442196c8accaacfd"
+    },
+    "hosts/fresh_bank.zip": {
+      "archived": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235",
+      "released": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235"
+    },
+    "hosts/fresh_state.py": {
+      "archived": "48ba65c1b3490aa35a72385ba4ac0242c5ac961e2acd605dccab2df46fa2fd00",
+      "released": "6f55ef52c89c34a9efd85eefc71050dfad40bc9618ee69fa2f91eb07f942fe4e"
+    },
+    "hosts/libero_scene.py": {
+      "archived": "98573e1d4a2a4e70138e1e89e871c449ddc9a1bd5033bc34ebaf5bf8d97bfd29",
+      "released": "fcc64487515b309774cb77c3178c65b4c7a4cc6dcbd8ff6d3c53c4d61544cc8c"
+    },
+    "hosts/robodojo_native.py": {
+      "archived": "9a9bcc6d8cf0daec20d4d7ee4bc1580cac5ddd8c47e3d1765f35b22c209bff87",
+      "released": "4828dd0d290d03d1323920e866865b54025bc4142553dc2af530858c53c51749"
+    },
+    "motion_policy.py": {
+      "archived": "6848784c8c6b9f3d3508d82ef6b8bf94feda0493f6d98b1b0c00d8ac3b3be0bd",
+      "released": "2ce3f49f2881f3eb5f467575140f73a288cf7ab14530e69367d02712a585f203"
+    },
+    "primitives.py": {
+      "archived": "c2b006fac0bca6e299121d10a038c83144dc44893c1c799298bc446563ba6bcc",
+      "released": "4d39474930ab5247124341b88ca80e90f7c39f80eaffd913da0c60b2d957ffb0"
+    },
+    "referent_choice.py": {
+      "archived": "2b78fdee72d5c93d6884186506f4ed375f7caffcfb46aa6ea6f31b290bb1b7fd",
+      "released": "aeb6d9f698eb8523b129bbaadad967e216c5f5c3b43eb5f8d40d83b1064bce4c"
+    },
+    "release_spot.py": {
+      "archived": "9b9a01e34e54856d5baddae24bf920cedc5cec577b12ec610644becd7c3740bc",
+      "released": "21ee546cd95aa52176368756f77d21eeee1d7818ec285c32dea626fd8c89a19e"
+    },
+    "scoring.py": {
+      "archived": "c867ca2b3d5bfab24aaef5cca7be5a06d2ea83f34c9537f8b68f0f6110da3ae1",
+      "released": "e75f36e261d0cc676653f0530416a7db8811b86a9874098b532d72d9f79dd000"
+    },
+    "skydive/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "skydive/hooks.py": {
+      "archived": "0cd317ea503a01d86630d5fb135dc3e9367d48c365ccf449978bf8d09af72a1f",
+      "released": "33f9f099fc4cb1df2d3a3ecd09dc19f8e6db1899ada6850b2cd13cc5c3bd7748"
+    },
+    "skydive/perception.py": {
+      "archived": "15ce4c6ba030170d2bdf3ce863ca642f91cd011676c7f41fa4d409dd59bac006",
+      "released": "73269d51d48c7efaf2a17a3eb78eba1e6be248bf44195097a971d6e6e7068e14"
+    }
+  },
+  "original": {
+    "__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "arms.py": {
+      "archived": "c779e7567aac4400efa60218019969d460f798ff44fda4fb9e1df9e84893da2d",
+      "released": "e26472c0923ecc7296e30d04c899f5a759da917bc6b9be889410f04aed5c01fc"
+    },
+    "episode_end.py": {
+      "archived": "f87fb101b93579b051084c400c2cf0f2753102504aa907394e9e0950ea857ac7",
+      "released": "d40ccd7046a81fad669a4a7a75b78ac940ad83bf225594520b6917c928e4241f"
+    },
+    "grasp_motion.py": {
+      "archived": "f2e0d6fb02ec16cafbe532b9d21898b2377bf1c640d812326d95d8c2642ebeed",
+      "released": "dc6e3983b0db49fd162a0c6fe8a2093ff71544fff411024f2a48d132bf91c2e2"
+    },
+    "grounding.py": {
+      "archived": "4ee410d2924a88723e81c67ecec5fb62a1b9e71d34a403c388fcd88dc353128a",
+      "released": "b453a0f2c7adada87eca9e5a925dc68d7120b8cff2f4c2e7f0b4ba045f94a6b6"
+    },
+    "hosts/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "hosts/libero_scene.py": {
+      "archived": "41f44ce69354c92e3af148086f5302dc60ee86df8aba5720d0098b7214df808c",
+      "released": "d80869aaaa1e3f2e2022e445c4752b465dae695c678e02ad9880bf825f3575c2"
+    },
+    "hosts/robodojo_native.py": {
+      "archived": "9a9bcc6d8cf0daec20d4d7ee4bc1580cac5ddd8c47e3d1765f35b22c209bff87",
+      "released": "4828dd0d290d03d1323920e866865b54025bc4142553dc2af530858c53c51749"
+    },
+    "motion_policy.py": {
+      "archived": "6848784c8c6b9f3d3508d82ef6b8bf94feda0493f6d98b1b0c00d8ac3b3be0bd",
+      "released": "2ce3f49f2881f3eb5f467575140f73a288cf7ab14530e69367d02712a585f203"
+    },
+    "primitives.py": {
+      "archived": "7a25e2692f6db7bf6470b42e21485124e0d85df7473c248ec02ab830ab4e5c2c",
+      "released": "a98561ae12f7d408e01fee69dda19965bf0abfd2eeeea52764cc18686a2f69e4"
+    },
+    "referent_choice.py": {
+      "archived": "2b78fdee72d5c93d6884186506f4ed375f7caffcfb46aa6ea6f31b290bb1b7fd",
+      "released": "aeb6d9f698eb8523b129bbaadad967e216c5f5c3b43eb5f8d40d83b1064bce4c"
+    },
+    "release_spot.py": {
+      "archived": "9b9a01e34e54856d5baddae24bf920cedc5cec577b12ec610644becd7c3740bc",
+      "released": "21ee546cd95aa52176368756f77d21eeee1d7818ec285c32dea626fd8c89a19e"
+    },
+    "scoring.py": {
+      "archived": "c867ca2b3d5bfab24aaef5cca7be5a06d2ea83f34c9537f8b68f0f6110da3ae1",
+      "released": "e75f36e261d0cc676653f0530416a7db8811b86a9874098b532d72d9f79dd000"
+    },
+    "skydive/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "skydive/hooks.py": {
+      "archived": "372e9340c1597f6ab2e89462c46b9d15fc15f73777a97636bb1a9c687ea90463",
+      "released": "22d65681cce1297b11535819fe36d8513190456db72357ac7b34b0c64c2dfddf"
+    },
+    "skydive/perception.py": {
+      "archived": "15ce4c6ba030170d2bdf3ce863ca642f91cd011676c7f41fa4d409dd59bac006",
+      "released": "73269d51d48c7efaf2a17a3eb78eba1e6be248bf44195097a971d6e6e7068e14"
+    }
+  },
+  "pro": {
+    "__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "arms.py": {
+      "archived": "6d7d1b0e0c156995f62c7d7332f3ddd812a9759db3a1af0a46a67247851e3b2b",
+      "released": "e0fa28b210cb667555d9aa2b6ec1e023639724577ddd4f78645946d77b86be5a"
+    },
+    "decision.py": {
+      "archived": "fd3885792bbe61dae2e7099185952b451e19a1de8ef5bd71ab12ae51f6bd621a",
+      "released": "82df001f61fb3557c61ece20008bb919791772634ef940143f0acebac6e0229a"
+    },
+    "episode_end.py": {
+      "archived": "f87fb101b93579b051084c400c2cf0f2753102504aa907394e9e0950ea857ac7",
+      "released": "d40ccd7046a81fad669a4a7a75b78ac940ad83bf225594520b6917c928e4241f"
+    },
+    "grasp_motion.py": {
+      "archived": "f2e0d6fb02ec16cafbe532b9d21898b2377bf1c640d812326d95d8c2642ebeed",
+      "released": "dc6e3983b0db49fd162a0c6fe8a2093ff71544fff411024f2a48d132bf91c2e2"
+    },
+    "grounding.py": {
+      "archived": "479f8b504474a8e46eb11d1fb738b2126d7fcb36c8a0f08b2940b28bb5cc84b5",
+      "released": "4af7b396dacd0a09df9515510b4477b73501b2339b1c5f9290014a0ab6ea5061"
+    },
+    "hosts/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "hosts/libero_scene.py": {
+      "archived": "41f44ce69354c92e3af148086f5302dc60ee86df8aba5720d0098b7214df808c",
+      "released": "d80869aaaa1e3f2e2022e445c4752b465dae695c678e02ad9880bf825f3575c2"
+    },
+    "hosts/robodojo_native.py": {
+      "archived": "9a9bcc6d8cf0daec20d4d7ee4bc1580cac5ddd8c47e3d1765f35b22c209bff87",
+      "released": "4828dd0d290d03d1323920e866865b54025bc4142553dc2af530858c53c51749"
+    },
+    "motion_policy.py": {
+      "archived": "6848784c8c6b9f3d3508d82ef6b8bf94feda0493f6d98b1b0c00d8ac3b3be0bd",
+      "released": "2ce3f49f2881f3eb5f467575140f73a288cf7ab14530e69367d02712a585f203"
+    },
+    "primitives.py": {
+      "archived": "c2b006fac0bca6e299121d10a038c83144dc44893c1c799298bc446563ba6bcc",
+      "released": "4d39474930ab5247124341b88ca80e90f7c39f80eaffd913da0c60b2d957ffb0"
+    },
+    "referent_choice.py": {
+      "archived": "2b78fdee72d5c93d6884186506f4ed375f7caffcfb46aa6ea6f31b290bb1b7fd",
+      "released": "aeb6d9f698eb8523b129bbaadad967e216c5f5c3b43eb5f8d40d83b1064bce4c"
+    },
+    "release_spot.py": {
+      "archived": "9b9a01e34e54856d5baddae24bf920cedc5cec577b12ec610644becd7c3740bc",
+      "released": "21ee546cd95aa52176368756f77d21eeee1d7818ec285c32dea626fd8c89a19e"
+    },
+    "scoring.py": {
+      "archived": "c867ca2b3d5bfab24aaef5cca7be5a06d2ea83f34c9537f8b68f0f6110da3ae1",
+      "released": "e75f36e261d0cc676653f0530416a7db8811b86a9874098b532d72d9f79dd000"
+    },
+    "skydive/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "skydive/hooks.py": {
+      "archived": "0cd317ea503a01d86630d5fb135dc3e9367d48c365ccf449978bf8d09af72a1f",
+      "released": "33f9f099fc4cb1df2d3a3ecd09dc19f8e6db1899ada6850b2cd13cc5c3bd7748"
+    },
+    "skydive/perception.py": {
+      "archived": "15ce4c6ba030170d2bdf3ce863ca642f91cd011676c7f41fa4d409dd59bac006",
+      "released": "73269d51d48c7efaf2a17a3eb78eba1e6be248bf44195097a971d6e6e7068e14"
+    }
+  },
+  "strict": {
+    "__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "arms.py": {
+      "archived": "6d7d1b0e0c156995f62c7d7332f3ddd812a9759db3a1af0a46a67247851e3b2b",
+      "released": "e0fa28b210cb667555d9aa2b6ec1e023639724577ddd4f78645946d77b86be5a"
+    },
+    "decision.py": {
+      "archived": "658f530a7a307b57b646dd916ef68c558149362896095083b10f98a08405b904",
+      "released": "afb68f3b0a71e2d3933954825897795d5995e92bd3de4b929e027d096d19d9e8"
+    },
+    "episode_end.py": {
+      "archived": "f87fb101b93579b051084c400c2cf0f2753102504aa907394e9e0950ea857ac7",
+      "released": "d40ccd7046a81fad669a4a7a75b78ac940ad83bf225594520b6917c928e4241f"
+    },
+    "grasp_motion.py": {
+      "archived": "f2e0d6fb02ec16cafbe532b9d21898b2377bf1c640d812326d95d8c2642ebeed",
+      "released": "dc6e3983b0db49fd162a0c6fe8a2093ff71544fff411024f2a48d132bf91c2e2"
+    },
+    "grounding.py": {
+      "archived": "26ca6ab3e61592381beae41811695f48e96397fbfedf5522ae5d5c89d4a44171",
+      "released": "903983da67fe15c0534dd118c0c7e2a2d31c237bbdb8eae73852f4928a2f0de6"
+    },
+    "hosts/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "hosts/fresh_bank.zip": {
+      "archived": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235",
+      "released": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235"
+    },
+    "hosts/fresh_state.py": {
+      "archived": "63fb8dce9c040713821c1c56d98b733846b589411d1ff8c0a56ce8fa649c6e0e",
+      "released": "37d76db7d44888f2d89aaf6d97e5108085ab22d1eeee5ce5de286ae0456f116f"
+    },
+    "hosts/libero_scene.py": {
+      "archived": "a0a33c3829e5bf24c40e0e9dc72618b734582ef840de99fe26769afa0d3f8e30",
+      "released": "409a432136c294211436cd8c664dde2d9d6fe6d17b410771229b2d9f5511d161"
+    },
+    "hosts/robodojo_native.py": {
+      "archived": "9a9bcc6d8cf0daec20d4d7ee4bc1580cac5ddd8c47e3d1765f35b22c209bff87",
+      "released": "4828dd0d290d03d1323920e866865b54025bc4142553dc2af530858c53c51749"
+    },
+    "motion_policy.py": {
+      "archived": "6848784c8c6b9f3d3508d82ef6b8bf94feda0493f6d98b1b0c00d8ac3b3be0bd",
+      "released": "2ce3f49f2881f3eb5f467575140f73a288cf7ab14530e69367d02712a585f203"
+    },
+    "primitives.py": {
+      "archived": "c2b006fac0bca6e299121d10a038c83144dc44893c1c799298bc446563ba6bcc",
+      "released": "4d39474930ab5247124341b88ca80e90f7c39f80eaffd913da0c60b2d957ffb0"
+    },
+    "referent_choice.py": {
+      "archived": "2b78fdee72d5c93d6884186506f4ed375f7caffcfb46aa6ea6f31b290bb1b7fd",
+      "released": "aeb6d9f698eb8523b129bbaadad967e216c5f5c3b43eb5f8d40d83b1064bce4c"
+    },
+    "release_spot.py": {
+      "archived": "9b9a01e34e54856d5baddae24bf920cedc5cec577b12ec610644becd7c3740bc",
+      "released": "21ee546cd95aa52176368756f77d21eeee1d7818ec285c32dea626fd8c89a19e"
+    },
+    "scoring.py": {
+      "archived": "c867ca2b3d5bfab24aaef5cca7be5a06d2ea83f34c9537f8b68f0f6110da3ae1",
+      "released": "e75f36e261d0cc676653f0530416a7db8811b86a9874098b532d72d9f79dd000"
+    },
+    "skydive/__init__.py": {
+      "released": "1dc635af560223438a4cad432941de2a4122450340714e56bf3fe934a60948e8"
+    },
+    "skydive/hooks.py": {
+      "archived": "0cd317ea503a01d86630d5fb135dc3e9367d48c365ccf449978bf8d09af72a1f",
+      "released": "33f9f099fc4cb1df2d3a3ecd09dc19f8e6db1899ada6850b2cd13cc5c3bd7748"
+    },
+    "skydive/perception.py": {
+      "archived": "15ce4c6ba030170d2bdf3ce863ca642f91cd011676c7f41fa4d409dd59bac006",
+      "released": "73269d51d48c7efaf2a17a3eb78eba1e6be248bf44195097a971d6e6e7068e14"
+    }
+  }
+}

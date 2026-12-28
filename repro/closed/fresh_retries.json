@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 52,
+    "cell": "show_moved",
+    "accepted_attempt": 2,
+    "excluded_reasons": [
+      "invalid_then_authorized_stop"
+    ]
+  },
+  {
+    "seed": 56,
+    "cell": "text",
+    "accepted_attempt": 2,
+    "excluded_reasons": [
+      "scheduler_failed_before_sync"
+    ]
+  },
+  {
+    "seed": 71,
+    "cell": "text_moved",
+    "accepted_attempt": 2,
+    "excluded_reasons": [
+      "scheduler_failed_before_sync"
+    ]
+  }
+]

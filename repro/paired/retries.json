@@ -1,0 +1,38 @@
+[
+ {
+  "version": "revised",
+  "seed": 52,
+  "cell": "show_moved",
+  "accepted_attempt": 2,
+  "excluded_reasons": [
+   "invalid_then_authorized_stop"
+  ]
+ },
+ {
+  "version": "revised",
+  "seed": 56,
+  "cell": "text",
+  "accepted_attempt": 2,
+  "excluded_reasons": [
+   "scheduler_failed_before_sync"
+  ]
+ },
+ {
+  "version": "original",
+  "seed": 58,
+  "cell": "show",
+  "accepted_attempt": 2,
+  "excluded_reasons": [
+   "context_overflow"
+  ]
+ },
+ {
+  "version": "revised",
+  "seed": 71,
+  "cell": "text_moved",
+  "accepted_attempt": 2,
+  "excluded_reasons": [
+   "scheduler_failed_before_sync"
+  ]
+ }
+]

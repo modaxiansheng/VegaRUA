@@ -1,0 +1,102 @@
+{
+  "50": {
+    "query": "object",
+    "camera": "cam_head",
+    "measurements": [
+      {
+        "center_xyz": [
+          0.1131,
+          0.0322,
+          0.7776
+        ],
+        "score": 0.9,
+        "width_m": 0.022,
+        "length_m": 0.0736,
+        "height_m": 0.0253,
+        "top_z": 0.7903
+      },
+      {
+        "center_xyz": [
+          -0.0375,
+          0.0329,
+          0.7651
+        ],
+        "score": 0.8,
+        "width_m": 0.075,
+        "length_m": 0.0846,
+        "height_m": 0.0003,
+        "top_z": 0.7653
+      },
+      {
+        "center_xyz": [
+          -0.2032,
+          0.0887,
+          0.7964
+        ],
+        "score": 0.7,
+        "width_m": 0.1067,
+        "length_m": 0.1407,
+        "height_m": 0.0629,
+        "top_z": 0.8279,
+        "demoted": "height_m 0.063 is over 2x the other instances (mask merged with a support or the hand?)"
+      }
+    ],
+    "expected": {
+      "text": "ace078c1dc655bed751acfe4ec221e76a8eab7b81f8cca6d4c61253648e340f8",
+      "text_moved": "cdc8a6e08287171f3bb2b3f10cc56498bc2db8b98dd22a26c3713fa4e3caf71e",
+      "show": "ace078c1dc655bed751acfe4ec221e76a8eab7b81f8cca6d4c61253648e340f8",
+      "show_moved": "cdc8a6e08287171f3bb2b3f10cc56498bc2db8b98dd22a26c3713fa4e3caf71e",
+      "text_warn": "a6e4bed3193a40c619f8a26dcab6687805c0948128c0653e425e7447c3c2f15c"
+    }
+  },
+  "73": {
+    "query": "object",
+    "camera": "cam_head",
+    "measurements": [
+      {
+        "center_xyz": [
+          0.1131,
+          0.032,
+          0.7776
+        ],
+        "score": 0.9,
+        "width_m": 0.0215,
+        "length_m": 0.0736,
+        "height_m": 0.0253,
+        "top_z": 0.7903
+      },
+      {
+        "center_xyz": [
+          -0.0375,
+          0.0329,
+          0.7651
+        ],
+        "score": 0.8,
+        "width_m": 0.075,
+        "length_m": 0.0846,
+        "height_m": 0.0003,
+        "top_z": 0.7653
+      },
+      {
+        "center_xyz": [
+          -0.1925,
+          0.0437,
+          0.7902
+        ],
+        "score": 0.7,
+        "width_m": 0.0798,
+        "length_m": 0.1763,
+        "height_m": 0.0503,
+        "top_z": 0.8153,
+        "demoted": "length_m 0.176 is over 2x the other instances (mask merged with a support or the hand?)"
+      }
+    ],
+    "expected": {
+      "text": "8891713e67da406125b1b26701dfc5ff914574844b1626a78690470cfcee7735",
+      "text_moved": "0c5c44d031ed888dfbc436163c763519cf470efbf537c1f51cf71b9a4e5a7db4",
+      "show": "8891713e67da406125b1b26701dfc5ff914574844b1626a78690470cfcee7735",
+      "show_moved": "0c5c44d031ed888dfbc436163c763519cf470efbf537c1f51cf71b9a4e5a7db4",
+      "text_warn": "d81196702ff0d4e6db5c3a0c93c626c3ab433e0ba38149394c16fbafeec81c5b"
+    }
+  }
+}

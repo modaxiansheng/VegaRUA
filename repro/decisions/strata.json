@@ -1,0 +1,206 @@
+{
+  "libero": {
+    "gemma": {
+      "all": {
+        "B": 0.49850746268656715,
+        "denominator": 335,
+        "items": 67,
+        "net": 167
+      },
+      "first": {
+        "B": 0.5694915254237288,
+        "denominator": 295,
+        "items": 59,
+        "net": 168
+      },
+      "later": {
+        "B": -0.025,
+        "denominator": 40,
+        "items": 8,
+        "net": -1
+      }
+    },
+    "inkling": {
+      "all": {
+        "B": 0.3940298507462687,
+        "denominator": 335,
+        "items": 67,
+        "net": 132
+      },
+      "first": {
+        "B": 0.4135593220338983,
+        "denominator": 295,
+        "items": 59,
+        "net": 122
+      },
+      "later": {
+        "B": 0.25,
+        "denominator": 40,
+        "items": 8,
+        "net": 10
+      }
+    },
+    "muse": {
+      "all": {
+        "B": 0.3283582089552239,
+        "denominator": 335,
+        "items": 67,
+        "net": 110
+      },
+      "first": {
+        "B": 0.3423728813559322,
+        "denominator": 295,
+        "items": 59,
+        "net": 101
+      },
+      "later": {
+        "B": 0.225,
+        "denominator": 40,
+        "items": 8,
+        "net": 9
+      }
+    },
+    "qwen": {
+      "all": {
+        "B": 0.19402985074626866,
+        "denominator": 335,
+        "items": 67,
+        "net": 65
+      },
+      "first": {
+        "B": 0.16610169491525423,
+        "denominator": 295,
+        "items": 59,
+        "net": 49
+      },
+      "later": {
+        "B": 0.4,
+        "denominator": 40,
+        "items": 8,
+        "net": 16
+      }
+    },
+    "qwen4": {
+      "all": {
+        "B": 0.5552238805970149,
+        "denominator": 335,
+        "items": 67,
+        "net": 186
+      },
+      "first": {
+        "B": 0.5627118644067797,
+        "denominator": 295,
+        "items": 59,
+        "net": 166
+      },
+      "later": {
+        "B": 0.5,
+        "denominator": 40,
+        "items": 8,
+        "net": 20
+      }
+    }
+  },
+  "pro": {
+    "gemma": {
+      "all": {
+        "B": 0.4807017543859649,
+        "denominator": 1140,
+        "items": 228,
+        "net": 548
+      },
+      "first": {
+        "B": 0.5468085106382978,
+        "denominator": 940,
+        "items": 188,
+        "net": 514
+      },
+      "later": {
+        "B": 0.17,
+        "denominator": 200,
+        "items": 40,
+        "net": 34
+      }
+    },
+    "inkling": {
+      "all": {
+        "B": 0.4114035087719298,
+        "denominator": 1140,
+        "items": 228,
+        "net": 469
+      },
+      "first": {
+        "B": 0.43936170212765957,
+        "denominator": 940,
+        "items": 188,
+        "net": 413
+      },
+      "later": {
+        "B": 0.28,
+        "denominator": 200,
+        "items": 40,
+        "net": 56
+      }
+    },
+    "muse": {
+      "all": {
+        "B": 0.30350877192982456,
+        "denominator": 1140,
+        "items": 228,
+        "net": 346
+      },
+      "first": {
+        "B": 0.33085106382978724,
+        "denominator": 940,
+        "items": 188,
+        "net": 311
+      },
+      "later": {
+        "B": 0.175,
+        "denominator": 200,
+        "items": 40,
+        "net": 35
+      }
+    },
+    "qwen": {
+      "all": {
+        "B": 0.3631578947368421,
+        "denominator": 1140,
+        "items": 228,
+        "net": 414
+      },
+      "first": {
+        "B": 0.3797872340425532,
+        "denominator": 940,
+        "items": 188,
+        "net": 357
+      },
+      "later": {
+        "B": 0.285,
+        "denominator": 200,
+        "items": 40,
+        "net": 57
+      }
+    },
+    "qwen4": {
+      "all": {
+        "B": 0.5131578947368421,
+        "denominator": 1140,
+        "items": 228,
+        "net": 585
+      },
+      "first": {
+        "B": 0.524468085106383,
+        "denominator": 940,
+        "items": 188,
+        "net": 493
+      },
+      "later": {
+        "B": 0.46,
+        "denominator": 200,
+        "items": 40,
+        "net": 92
+      }
+    }
+  }
+}

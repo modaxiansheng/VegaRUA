@@ -1,0 +1,264 @@
+--- a/arms.py
++++ b/arms.py
+@@ -73,9 +73,7 @@
+         checker = getattr(self.robo, "_finish_check", None)
+         if checker is not None and args.get("status") == "success":
+             last_reply = self.turn_budget_exhausted or self._episode_over()
+-            from . import decision
+-            skipped = decision.unfinished(self.robo)
+-            refusal = checker() or skipped
++            refusal = checker()
+             if refusal and last_reply:
+                 # No reply is left in which to repeat the finish: keep the claim as given and
+                 # attach the warning to it, so a claim is never dropped here.
+@@ -137,8 +135,6 @@
+                 result.setdefault("display_errors", []).append(f"{type(exc).__name__}: {exc}")
+         from .referent_choice import is_candidates, take_pictures
+ 
+-        from . import decision
+-        decision.feedback(self.robo, result)
+         pictures, lines = take_pictures(self.robo)  # empty but under P2_CHOICE_MODE=show
+         for name, picture in pictures:
+             images.append(_to_png(picture))
+--- a/decision.py
++++ /dev/null
+@@ -1,74 +0,0 @@
+-# Modified for the anonymous study and offline replay. See NOTICE and SOURCES.json.
+-# SPDX-License-Identifier: Apache-2.0
+-"""Two-arm feedback boundary for public, ambiguous locate reports. No access to evaluator data."""
+-from copy import deepcopy
+-from .referent_choice import session_of, step_of
+-
+-def reset(robot):
+-    host=session_of(robot)
+-    if host is not None:
+-        host._decision_waiting=[]
+-        host._decision_seq=0
+-    robot._choices={}
+-    robot._skipped_ops=[]
+-    robot._blocked_at=None
+-
+-def queue(host, query, camera, options):
+-    # Only what the ordinary public grounding report exposes. Do not branch on picture mode.
+-    if not hasattr(host,'_decision_waiting') or len(options)<2:
+-        return
+-    host._decision_seq+=1
+-    host._decision_waiting.append((host._decision_seq,str(query),str(camera),step_of(host),deepcopy(options)))
+-
+-def waiting(robot):
+-    return bool(getattr(session_of(robot),'_decision_waiting',()))
+-
+-def refuse(robot,role):
+-    if not hasattr(robot,'_skipped_ops'):
+-        return
+-    if role not in robot._skipped_ops:
+-        robot._skipped_ops.append(role)
+-    robot._blocked_at=robot._backend.env_steps()
+-
+-def guard(robot):
+-    if waiting(robot):
+-        refuse(robot,'motion')
+-        raise ValueError('Motion paused. Read the candidate list in this reply and choose in the next cell.')
+-
+-def candidate(robot, group, number):
+-    """One-based number in an already returned report. Never choose on behalf of the model."""
+-    if type(group) is not int or type(number) is not int or group not in robot._choices:
+-        raise ValueError('Use a group and number from a returned candidate list.')
+-    step,options=robot._choices[group]
+-    if step != step_of(session_of(robot)):
+-        raise ValueError('Scene changed after this report. Locate again first.')
+-    if not 1<=number<=len(options):
+-        raise ValueError('Candidate numbers start at 1 and must be in this group.')
+-    return deepcopy(options[number-1])
+-
+-def feedback(robot,result):
+-    host=session_of(robot)
+-    pending=getattr(host,'_decision_waiting',[])
+-    skipped=getattr(robot,'_skipped_ops',[])
+-    if not (pending or skipped):
+-        return
+-    groups=[]
+-    for g,q,camera,step,options in pending:
+-        robot._choices[g]=(step,options)
+-        rows=[]
+-        for i,o in enumerate(options,1):
+-            row={k:o[k] for k in ('center_xyz','score','width_m','length_m','height_m','top_z','demoted','outside_reach') if k in o}
+-            rows.append(dict(number=i,**row))
+-        groups.append(dict(group=g,query=q,camera=camera,candidates=rows))
+-    pending.clear()
+-    result['decision_required']=dict(
+-        instruction=getattr(robot,'_instruction',None),groups=groups,not_executed=list(skipped),
+-        next_step='No skipped action was performed. Choose by the instruction. In the next cell pass robo.candidate(group, number) directly to the action (both start at 1), or refine the description. Check all remaining parts before finishing.')
+-    skipped.clear()
+-
+-def unfinished(robot):
+-    # Same single review as for unconfirmed placements, never inspect goal predicates or change scores.
+-    if getattr(robot,'_blocked_at',None) is None or robot._blocked_at!=robot._backend.env_steps():
+-        return None
+-    robot._blocked_at=None
+-    return dict(error='An action was refused at the current step. Check which requested actions still need execution. If complete, repeat finish.',attempts=1)
+--- a/grounding.py
++++ b/grounding.py
+@@ -709,8 +709,6 @@
+         out = Listed(own[i] for i in order)
+     if out is not own:
+         out._own = own
+-    from . import decision
+-    decision.queue(session, text, camera, out)
+     scoring.doubt(session, camera, text, info, out, own, order, names, pictures, two)
+     if info.get("reason"):
+         info["reason"] = reworded(info["reason"], form)
+@@ -1186,15 +1184,32 @@
+ 
+ 
+ def doubt_refusal(robot, pose, role="object"):
+-    """A repeated, unresolved measurement is never an explicit choice."""
+-    from . import decision
+-    why = referent_doubt(pose)
+-    if not why and not decision.waiting(robot):
++    """A refusal dict the first time a pose that carries referent doubt is acted on, else None.
++
++    The same pose passed again is accepted (its doubt stays with it, so the
++    placement check will not confirm it); a candidate from
++    pose.grounding['candidates'] carries no doubt and is never refused.
++    """
++    doubt = referent_doubt(pose)
++    if doubt is None or not usable(pose):
+         return None
+-    decision.refuse(robot, role)
+-    return dict(released=False,holding=False,refused="referent",
+-                candidates=(_get(pose,"grounding") or {}).get("candidates"),
+-                reason=f"{role} not executed. Choose from the report or refine the description.")
++    if doubt_form()["names"]:           # no default: refused until a candidate is passed
++        return dict(released=False, holding=False, refused="referent",
++                    candidates=_get(pose, "grounding").get("candidates"),
++                    reason=f"ambiguous {role}: {doubt} {by_name(pose)}.")
++    key = doubt_key(pose)
++    refused = robot.__dict__.setdefault("_refused", set())
++    # one memory with the motion primitives (their robot._doubted): a doubt already shown by
++    # pick, place_at or pull at this place is not shown a second time here, and the reverse
++    asked = any(math.dist(_xy(pose), p) <= n for _, p, n in getattr(robot, "_doubted", None) or ())
++    if key in refused or asked:
++        refused.add(key)
++        return None
++    refused.add(key)
++    info = _get(pose, "grounding") or {}
++    return dict(released=False, holding=False, refused="referent", candidates=info.get("candidates"),
++                reason=f"ambiguous {role}: {doubt} Pass the candidate you choose from "
++                       "pose.grounding['candidates'] (or this pose again to act on it as it is).")
+ 
+ 
+ def by_name(pose):
+@@ -1253,8 +1268,6 @@
+             _get(pose, "note") or info.get("reason") or "no 3-D measurement"))
+     doubt = referent_doubt(pose)
+     if isinstance(what, str) and doubt:
+-        from . import decision
+-        decision.refuse(self, role)
+         if role == "item":
+             scoring.pick(self, pose, refused=True, tool="transfer")
+         return pose, dict(released=False, refused="referent", candidates=info.get("candidates"),
+@@ -1300,9 +1313,6 @@
+     """Add the tools to a robot. Every instruction is treated alike: its text is only compared
+     with the spatial words of the caller's own descriptions (instruction_check) and shown, whole,
+     in the one question that settles a doubt among look-alikes (referent_choice)."""
+-    from . import decision
+-    decision.reset(robo)
+-    robo.candidate = MethodType(decision.candidate, robo)
+     robo._seen, robo._releases = {}, []
+     robo._instruction = language
+     host = getattr(getattr(getattr(robo, "_backend", None), "toolkit", None), "session", None)
+--- a/primitives.py
++++ b/primitives.py
+@@ -28,11 +28,9 @@
+   obj = robo.locate("<its noun phrase>"); dst = robo.locate("<the destination>")
+   held = robo.pick(obj); print(held)
+   if held["holding"]: print(robo.place_at(dst))
+-If locate reports several unresolved candidates, motion pauses until you see
+-the report. Choose by the instruction. Pass robo.candidate(group, number)
+-from the report, or pose.grounding["candidates"][number-1], to the action
+-in the next cell. Do not pass the unresolved pose again. A refused action
+-did not run. Check every requested action before declaring success.
++pick, place_at, pull and turn refuse once a pose whose grounding is ambiguous
++or unsatisfied among several instances: pass one of
++pose.grounding["candidates"] or repeat the call.
+ robo.pick(pose) chooses the grasp from the measured size: a centre grasp from
+ above when the object fits between the fingers, a pinch on the rim when it is
+ wider, the depth from its measured height. When the space above is closed it
+@@ -117,12 +115,50 @@
+ 
+ 
+ def referent_refusal(robo, pose, role):
+-    """Require a delivered observation and an explicit action for ambiguous poses."""
+-    from . import decision
+-    if not _doubt(pose) and not decision.waiting(robo):
+-        return None
+-    decision.refuse(robo, role)
+-    return f"{role} not executed. Choose a candidate from the report or refine the description."
++    """Why a pose is not acted on yet, the FIRST time it is asked for; None after that.
++
++    A pose whose grounding did not establish the referent (several instances
++    and no satisfied qualifier, or an ambiguous one) is refused once per role
++    and place, with its candidates. The same pose again goes ahead: the caller
++    has seen the doubt. One candidate, or any pose without a grounding report,
++    was chosen explicitly and is never refused. With P2_DOUBT_NAMES=1 the
++    pose stays refused.
++    """
++    why = _doubt(pose)
++    centre = _field(pose, "center_xyz")
++    if not why or centre is None:
++        return None
++    xy = tuple(float(v) for v in centre[:2])
++    near = max(SAME_PLACE_M, (_field(pose, "width_m") or 0.) / 2)
++    from .referent_choice import doubt_form
++    if doubt_form()["names"]:       # no default: refused every time, until a candidate is passed
++        from .grounding import by_name
++        return f"{role} not started: {str(why).rstrip('. ')}. {by_name(pose)}"
++    asked = getattr(robo, "_doubted", None)
++    if asked is None:
++        asked = robo._doubted = []
++    if any(r == role and math.dist(xy, p) <= max(near, n) for r, p, n in asked):
++        return None
++    shown = _shown(robo, pose)   # transfer keeps its own record of the doubts it has shown
++    asked.append((role, xy, near))
++    del asked[:-KEPT_DOUBTS]
++    if shown:
++        return None
++    return (f"{role} not started: {str(why).rstrip('. ')}. Pass the candidate you choose "
++            "(pose.grounding['candidates'][i]), or repeat this call to go on with this pose")
++
++
++def _shown(robo, pose):
++    """True when grounding (transfer) already refused this very pose once; records it there too."""
++    try:
++        from . import grounding
++        key = grounding.doubt_key(pose)
++        seen = robo.__dict__.setdefault("_refused", set())
++        before = key in seen
++        seen.add(key)
++        return before
++    except Exception:  # no such record: this module's own memory decides
++        return False
+ 
+ 
+ def _own_choice(robo, pose):
+@@ -909,8 +945,6 @@
+ 
+ 
+ def _stateful(self, tool, kwargs, build):
+-    from . import decision
+-    decision.guard(self)
+     closing = kwargs.get("gripper", 0) == self.CLOSE
+     arm = kwargs.get("arm", "right")
+     judged = closing and not self._in_primitive and not getattr(self, "_transferring", False)
+--- a/skydive/hooks.py
++++ b/skydive/hooks.py
+@@ -64,8 +64,6 @@
+             result.setdefault("display_errors", []).append(f"{type(exc).__name__}: {exc}")
+     from ..referent_choice import is_candidates, take_pictures
+ 
+-    from .. import decision
+-    decision.feedback(tk.robo, result)
+     pictures, lines = take_pictures(tk.robo)  # empty but under P2_CHOICE_MODE=show
+     for name, picture in pictures:
+         data, _ = encode_image_fast(
