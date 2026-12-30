@@ -1,0 +1,28 @@
+{
+  "citation": "Lin, Zhou, Wang and Lu (2026), Free-RUA, Table 2 and Appendix F.2",
+  "url": "https://arxiv.org/pdf/2612.32974v1",
+  "backbone": "Qwen3.8-27B",
+  "suite": "LIBERO-PRO Object",
+  "setting_order": [
+    "swap",
+    "lan",
+    "task",
+    "object"
+  ],
+  "reported": [
+    20,
+    18,
+    17,
+    12
+  ],
+  "total": 67,
+  "denominator": 80,
+  "states": [
+    0,
+    1
+  ],
+  "tasks": 10,
+  "decision_cap": 20,
+  "time_seconds": 300,
+  "source_type": "Published aggregate counts. No original trial records from Free-RUA are used."
+}

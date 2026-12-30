@@ -1,0 +1,93 @@
+{
+  "free_rua": {
+    "backbone": "Qwen3.8-27B",
+    "citation": "Lin, Zhou, Wang and Lu (2026), Free-RUA, Table 2 and Appendix F.2",
+    "decision_cap": 20,
+    "denominator": 80,
+    "reported": [
+      20,
+      18,
+      17,
+      12
+    ],
+    "setting_order": [
+      "swap",
+      "lan",
+      "task",
+      "object"
+    ],
+    "source_type": "Published aggregate counts. No original trial records from Free-RUA are used.",
+    "states": [
+      0,
+      1
+    ],
+    "suite": "LIBERO-PRO Object",
+    "tasks": 10,
+    "time_seconds": 300,
+    "total": 67,
+    "url": "https://arxiv.org/pdf/2612.32974v1"
+  },
+  "per_condition": 20,
+  "post_hoc": true,
+  "total_per_arm": 80,
+  "vegarua": {
+    "show": {
+      "finish": {
+        "by_condition": [
+          12,
+          14,
+          12,
+          13
+        ],
+        "total": 51
+      },
+      "solved_at_end": {
+        "by_condition": [
+          12,
+          14,
+          12,
+          13
+        ],
+        "total": 51
+      },
+      "solved_within_budget": {
+        "by_condition": [
+          12,
+          14,
+          12,
+          13
+        ],
+        "total": 51
+      }
+    },
+    "text": {
+      "finish": {
+        "by_condition": [
+          8,
+          11,
+          8,
+          9
+        ],
+        "total": 36
+      },
+      "solved_at_end": {
+        "by_condition": [
+          8,
+          11,
+          8,
+          9
+        ],
+        "total": 36
+      },
+      "solved_within_budget": {
+        "by_condition": [
+          8,
+          11,
+          8,
+          9
+        ],
+        "total": 36
+      }
+    }
+  }
+}

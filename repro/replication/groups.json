@@ -1,0 +1,729 @@
+[
+  {
+    "seed": 50,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 50,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 50,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 50,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 50,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 51,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 51,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 51,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 51,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 51,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 52,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 52,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 52,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 52,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 52,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 53,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 53,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 53,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 53,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 53,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 54,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 54,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 54,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 54,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 54,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 55,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 55,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 55,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 55,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 55,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 56,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 56,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 56,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 56,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 56,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 57,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 57,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 57,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 57,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 57,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 58,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 58,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 58,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 58,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 58,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 59,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 59,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 59,
+    "cell": "text",
+    "accepted_attempt": 2,
+    "excluded_reasons": [
+      "context"
+    ]
+  },
+  {
+    "seed": 59,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 59,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 60,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 60,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 60,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 60,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 60,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 61,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 61,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 61,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 61,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 61,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 62,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 62,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 62,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 62,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 62,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 63,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 63,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 63,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 63,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 63,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 64,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 64,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 64,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 64,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 64,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 65,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 65,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 65,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 65,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 65,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 66,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 66,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 66,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 66,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 66,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 67,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 67,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 67,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 67,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 67,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 68,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 68,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 68,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 68,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 68,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 69,
+    "cell": "show",
+    "accepted_attempt": 2,
+    "excluded_reasons": [
+      "context"
+    ]
+  },
+  {
+    "seed": 69,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 69,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 69,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 69,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 70,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 70,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 70,
+    "cell": "text",
+    "accepted_attempt": 3,
+    "excluded_reasons": [
+      "context",
+      "context"
+    ]
+  },
+  {
+    "seed": 70,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 70,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 71,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 71,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 71,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 71,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 71,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 72,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 72,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 72,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 72,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 72,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 73,
+    "cell": "show",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 73,
+    "cell": "show_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 73,
+    "cell": "text",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 73,
+    "cell": "text_moved",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  },
+  {
+    "seed": 73,
+    "cell": "text_warn",
+    "accepted_attempt": 1,
+    "excluded_reasons": []
+  }
+]

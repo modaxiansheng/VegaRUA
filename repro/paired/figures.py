@@ -1,4 +1,4 @@
-"""Rebuild the two main quantitative figures from the accepted episode aggregates."""
+"""Rebuild the three main quantitative figures from the accepted episode aggregates."""
 import argparse
 import json
 from pathlib import Path
@@ -38,8 +38,8 @@ def line(fig, p, q, y, color, lw, mark=None):
 
 
 def slope():
-    f, axes = plt.subplots(1, 4, figsize=(6.74, 2.00))
-    f.subplots_adjust(left=.059, right=.994, bottom=.182, top=.653, wspace=.13)
+    f, axes = plt.subplots(1, 4, figsize=(6.74, 2.24))
+    f.subplots_adjust(left=.059, right=.994, bottom=.256, top=.67, wspace=.13)
     f.text(.002, .938, "Picks of the original second object", size=9.0, weight="bold", va="center")
     for x, lab, c, mark in [(.586,"Text",rust,"o"),(.74,"Marked images",teal,"s")]:
         line(f, x, x+.036, .938, c, 1.6, mark)
@@ -75,6 +75,15 @@ def slope():
                         ha="left" if i else "right",color=color,bbox=dict(fc="white",ec="none",pad=.14))
         b = 100*(select["text_moved"]-select["text"]-select["show_moved"]+select["show"])/n
         ax.text(.5,7.8,f"$B$ = {b:.1f} pp",va="center",ha="center",size=7.5,color=grey)
+    study = json.loads((here / "conditions.json").read_bytes())["Gemma_revised_minus_original"]
+    change = study["matched"]["difference"]
+    all_rows = study["all_starts_event"]["difference"]
+    line(f, .012, .99, .114, grid, .75)
+    f.text(.015, .036, "Gemma 4   ·   Suggestive", weight="bold", size=7.2, color=ink)
+    f.text(.245, .036, fr"Matched $\Delta B$  {100*change['mean']:.2f} pp  ($p={change['p']:.3f}$)",
+           size=7.2, color=ink)
+    f.text(.620, .036, fr"All {all_rows['starts']} starts  {100*all_rows['mean']:.2f} pp  ($p={all_rows['p']:.3f}$)",
+           size=7.2, color=grey)
     save(f,"switch")
 
 
@@ -121,5 +130,40 @@ def utility():
     save(f,"matched_gain")
 
 
+def paired_wins():
+    """Show the discordant pairs behind each net contribution, on a common count scale."""
+    data = json.loads((here/"conditions.json").read_bytes())["ambiguity"]
+    fig = plt.figure(figsize=(6.74, 1.26))
+    fig.text(.001, .925, "Which condition alone completed the task?", weight="bold",
+             size=8.7, va="center", color=ink)
+    for x, color, name in ((.61, rust, "Text only"), (.77, teal, "Images only")):
+        fig.add_artist(Rectangle((x,.89), .022, .065, transform=fig.transFigure, fc=color, ec="none"))
+        fig.text(x+.03, .925, name, va="center", size=7.7, color=color, weight="bold")
+    labels = (("old","Gemma original"), ("new","Gemma revised"), ("qwen","Qwen revised"))
+    for group, x, title in (("neither",.205,"Neither run reports ambiguity"),
+                            ("either",.617,"At least one run reports ambiguity")):
+        width = .378
+        fig.text(x+width/2, .705, title, size=7.85, color=ink, weight="bold", ha="center", va="center")
+        line(fig,x,x+width,.62,grid,.8)
+        origin = x + .158
+        unit = .00119
+        fig.add_artist(plt.Line2D([origin, origin], [.018,.586], transform=fig.transFigure, lw=.65, color=grey))
+        for (version, label), y in zip(labels, (.50,.305,.11)):
+            row = data[version][group]
+            if group == "neither":
+                fig.text(.001,y,label,va="center",color=ink,weight="bold",size=7.65)
+            fig.text(x+.004,y,f"n={row['n']}", size=7.15, va="center", color=grey)
+            for direction, field, color in ((-1,"text_only",rust), (1,"show_only",teal)):
+                count=row[field]
+                span=unit*count
+                end=origin + direction*span
+                fig.add_artist(Rectangle((min(origin,end),y-.052),span,.104,transform=fig.transFigure,
+                                          fc=color,ec="none"))
+                fig.text(end+direction*.009,y,str(count),color=color,weight="bold",
+                         ha="right" if direction==-1 else "left", va="center",size=7.6)
+    save(fig,"paired_wins")
+
+
 slope()
 utility()
+paired_wins()

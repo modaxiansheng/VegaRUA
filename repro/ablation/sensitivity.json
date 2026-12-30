@@ -1,0 +1,241 @@
+{
+  "ever": {
+    "g": {
+      "removed": [],
+      "starts": 960,
+      "variants": {
+        "guide": {
+          "adjusted": 0.002988867461681366,
+          "decrease": 8,
+          "increase": 20,
+          "interval": [
+            0.023958333333333335,
+            0.09166666666666666
+          ],
+          "p": 0.002988867461681366,
+          "rate": 0.057291666666666664,
+          "shift": 55,
+          "show": 32,
+          "suite_changes": {
+            "libero_10": 6,
+            "libero_goal": 13,
+            "libero_object": 22,
+            "libero_spatial": 14
+          },
+          "text": -23,
+          "tie": 12
+        },
+        "pause": {
+          "adjusted": 0.002779826521873474,
+          "decrease": 5,
+          "increase": 26,
+          "interval": [
+            0.06041666666666667,
+            0.22604166666666667
+          ],
+          "p": 0.001389913260936737,
+          "rate": 0.13958333333333334,
+          "shift": 134,
+          "show": 101,
+          "suite_changes": {
+            "libero_10": 39,
+            "libero_goal": 5,
+            "libero_object": 72,
+            "libero_spatial": 18
+          },
+          "text": -33,
+          "tie": 9
+        }
+      }
+    },
+    "q": {
+      "removed": [],
+      "starts": 960,
+      "variants": {
+        "revised": {
+          "adjusted": 0.5788091607391834,
+          "decrease": 11,
+          "increase": 18,
+          "interval": [
+            -0.025,
+            0.04583333333333333
+          ],
+          "p": 0.5788091607391834,
+          "rate": 0.011458333333333333,
+          "shift": 11,
+          "show": 39,
+          "suite_changes": {
+            "libero_10": -5,
+            "libero_goal": 6,
+            "libero_object": 17,
+            "libero_spatial": -7
+          },
+          "text": 28,
+          "tie": 11
+        }
+      }
+    }
+  },
+  "finish": {
+    "g": {
+      "removed": [],
+      "starts": 960,
+      "variants": {
+        "guide": {
+          "adjusted": 0.01021912693977356,
+          "decrease": 7,
+          "increase": 19,
+          "interval": [
+            0.014583333333333334,
+            0.07708333333333334
+          ],
+          "p": 0.01021912693977356,
+          "rate": 0.04583333333333333,
+          "shift": 44,
+          "show": 33,
+          "suite_changes": {
+            "libero_10": 5,
+            "libero_goal": 8,
+            "libero_object": 17,
+            "libero_spatial": 14
+          },
+          "text": -11,
+          "tie": 14
+        },
+        "pause": {
+          "adjusted": 0.006370991468429565,
+          "decrease": 5,
+          "increase": 23,
+          "interval": [
+            0.05,
+            0.21875
+          ],
+          "p": 0.0031854957342147827,
+          "rate": 0.13020833333333334,
+          "shift": 125,
+          "show": 102,
+          "suite_changes": {
+            "libero_10": 36,
+            "libero_goal": 2,
+            "libero_object": 69,
+            "libero_spatial": 18
+          },
+          "text": -23,
+          "tie": 12
+        }
+      }
+    },
+    "q": {
+      "removed": [],
+      "starts": 960,
+      "variants": {
+        "revised": {
+          "adjusted": 0.6375822126865387,
+          "decrease": 11,
+          "increase": 16,
+          "interval": [
+            -0.021875,
+            0.036458333333333336
+          ],
+          "p": 0.6375822126865387,
+          "rate": 0.008333333333333333,
+          "shift": 8,
+          "show": 39,
+          "suite_changes": {
+            "libero_10": -5,
+            "libero_goal": 4,
+            "libero_object": 15,
+            "libero_spatial": -6
+          },
+          "text": 31,
+          "tie": 13
+        }
+      }
+    }
+  },
+  "omit": {
+    "g": {
+      "removed": [
+        58,
+        65
+      ],
+      "starts": 880,
+      "variants": {
+        "guide": {
+          "adjusted": 0.017005853354930878,
+          "decrease": 8,
+          "increase": 20,
+          "interval": [
+            0.0125,
+            0.08068181818181819
+          ],
+          "p": 0.017005853354930878,
+          "rate": 0.045454545454545456,
+          "shift": 40,
+          "show": 25,
+          "suite_changes": {
+            "libero_10": 3,
+            "libero_goal": 6,
+            "libero_object": 20,
+            "libero_spatial": 11
+          },
+          "text": -15,
+          "tie": 12
+        },
+        "pause": {
+          "adjusted": 0.007707223296165466,
+          "decrease": 5,
+          "increase": 23,
+          "interval": [
+            0.04772727272727273,
+            0.21818181818181817
+          ],
+          "p": 0.003853611648082733,
+          "rate": 0.12954545454545455,
+          "shift": 114,
+          "show": 94,
+          "suite_changes": {
+            "libero_10": 32,
+            "libero_goal": 4,
+            "libero_object": 62,
+            "libero_spatial": 16
+          },
+          "text": -20,
+          "tie": 12
+        }
+      }
+    },
+    "q": {
+      "removed": [
+        59,
+        67,
+        69,
+        70
+      ],
+      "starts": 800,
+      "variants": {
+        "revised": {
+          "adjusted": 0.2286723107099533,
+          "decrease": 9,
+          "increase": 19,
+          "interval": [
+            -0.01,
+            0.05875
+          ],
+          "p": 0.2286723107099533,
+          "rate": 0.02375,
+          "shift": 19,
+          "show": 45,
+          "suite_changes": {
+            "libero_10": 4,
+            "libero_goal": 6,
+            "libero_object": 12,
+            "libero_spatial": -3
+          },
+          "text": 26,
+          "tie": 12
+        }
+      }
+    }
+  }
+}

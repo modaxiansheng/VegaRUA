@@ -1,0 +1,34 @@
+--- a/arms.py
++++ b/arms.py
+@@ -74,7 +74,5 @@
+         if checker is not None and args.get("status") == "success":
+             last_reply = self.turn_budget_exhausted or self._episode_over()
+-            from . import decision
+-            skipped = decision.unfinished(self.robo)
+-            refusal = checker() or skipped
++            refusal = checker()
+             if refusal and last_reply:
+                 # No reply is left in which to repeat the finish: keep the claim as given and
+--- a/decision.py
++++ b/decision.py
+@@ -65,5 +65,5 @@
+     result['decision_required']=dict(
+         instruction=getattr(robot,'_instruction',None),groups=groups,not_executed=list(skipped),
+-        next_step='No skipped action was performed. Choose by the instruction. In the next cell pass robo.candidate(group, number) directly to the action (both start at 1), or refine the description. Check all remaining parts before finishing.')
++        next_step='No skipped action was performed. In the next cell pass robo.candidate(group, number) directly to the action (both start at 1), or refine the description.')
+     skipped.clear()
+ 
+--- a/primitives.py
++++ b/primitives.py
+@@ -30,8 +30,8 @@
+   if held["holding"]: print(robo.place_at(dst))
+ If locate reports several unresolved candidates, motion pauses until you see
+-the report. Choose by the instruction. Pass robo.candidate(group, number)
++the report. Pass robo.candidate(group, number)
+ from the report, or pose.grounding["candidates"][number-1], to the action
+-in the next cell. Do not pass the unresolved pose again. A refused action
+-did not run. Check every requested action before declaring success.
++in the next cell. The unresolved pose is refused every time. A refused action
++did not run.
+ robo.pick(pose) chooses the grasp from the measured size: a centre grasp from
+ above when the object fits between the fingers, a pinch on the rim when it is

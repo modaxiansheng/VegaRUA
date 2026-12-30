@@ -1,0 +1,26 @@
+{
+  "evaluation": "Revised Qwen3.8-27B on the 960 Gemma Fresh starts",
+  "rule_sha256": "84b9da9f9387e0e0a8a72ed846d6a430076108bd469eece06863aa3eae27a95e",
+  "rule_commit_utc": "2026-12-29T03:24:59Z",
+  "initial_pilot_utc": "2026-12-29T03:28:20Z",
+  "valid_arms_per_reset": 5,
+  "expected_groups": 120,
+  "primary": [
+    "A",
+    "B"
+  ],
+  "threshold": "Both estimates positive and each exact two-sided task p below 0.05.",
+  "secondary": [
+    "C",
+    "U"
+  ],
+  "retries": "Keep the earliest valid full block among at most three attempts.",
+  "context": 131072,
+  "template_sha256": "20d00c8847cd9c4fb76ae184639e2f656266ccf297bbd44816f09292b7678327",
+  "release_manifest_sha256": "cb235da8d6a8962e88d158bd10090b9fc904cc3ef0c34781256bffa17567dfaf",
+  "gemma_release_manifest_sha256": "c3997ff2c8e56ecdb51986f1c9c1cbdb132000e75052fc532c9a45d78b789554",
+  "bank_sha256": "f08e19cb9f5a4bd926628b42a24801bd29e89e5388ca7ec1951173df05e41235",
+  "shared_files": 115,
+  "driver_sha256": "a717cea24d049c3e73df5b4859b32f69c0bec643006101a433c5940545e87bd1",
+  "recorded_result_sha256": "e2143f1fa66872146407b68ce54c5e4b8de2534586307fdf2c37efa8e92aecdd"
+}

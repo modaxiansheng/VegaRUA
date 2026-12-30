@@ -1,0 +1,416 @@
+{
+ "rule": "RULE_abl.txt",
+ "study": "q",
+ "model": "Qwen3.8-27B",
+ "n": 960,
+ "tasks": 40,
+ "release": "d5bd0e7c0800c38e4db6e0d07dc4b0ea101ce9e21d10abcfa606aabb00b8e259",
+ "groups": 48,
+ "template_sha256": "20d00c8847cd9c4fb76ae184639e2f656266ccf297bbd44816f09292b7678327",
+ "states_left_out": {},
+ "states_counted": 24,
+ "failed_attempts": {
+  "group-q-s67-orig_show-1230": [
+   {
+    "run": "group-q-s67-orig_show-1230",
+    "exit": "1",
+    "reason": "context",
+    "errors": [
+     {
+      "tag": "libero_goal_t0_s67",
+      "error": "ValueError: generation did not complete"
+     }
+    ]
+   }
+  ]
+ },
+ "failed_for_another_reason": [],
+ "attempts_not_used": [],
+ "solved": {
+  "orig_text": 415,
+  "orig_show": 488,
+  "revised_text": 446,
+  "revised_show": 527
+ },
+ "solved_within_budget": {
+  "orig_text": 462,
+  "orig_show": 534,
+  "revised_text": 490,
+  "revised_show": 573
+ },
+ "gain_of_pictures": {
+  "orig": {
+   "mean": 0.076,
+   "ci95": [
+    0.0302,
+    0.1271
+   ],
+   "p": 0.00293,
+   "n": 960,
+   "tasks": 40
+  },
+  "revised": {
+   "mean": 0.0844,
+   "ci95": [
+    0.0375,
+    0.1344
+   ],
+   "p": 0.00117,
+   "n": 960,
+   "tasks": 40
+  }
+ },
+ "primary": {
+  "U_revised - U_orig": {
+   "mean": 0.0083,
+   "ci95": [
+    -0.0219,
+    0.0365
+   ],
+   "p": 0.63758,
+   "n": 960,
+   "tasks": 40,
+   "holds": false
+  }
+ },
+ "beside": {
+  "revised_text - orig_text": {
+   "n": 960,
+   "tasks": 40,
+   "a": 446,
+   "b": 415,
+   "diff": 0.0323,
+   "ci95": [
+    0.0063,
+    0.0625
+   ],
+   "p": 0.02925
+  },
+  "revised_show - orig_show": {
+   "n": 960,
+   "tasks": 40,
+   "a": 527,
+   "b": 488,
+   "diff": 0.0406,
+   "ci95": [
+    0.0177,
+    0.0646
+   ],
+   "p": 0.00217
+  }
+ },
+ "not_concurrent": "the revised arm is the finished run qfix-1229, which was read before and ran on another day",
+ "sentence": "not established on Qwen",
+ "per_suite": {
+  "libero_10": {
+   "starts": 240,
+   "orig_text": 47,
+   "orig_show": 54,
+   "revised_text": 63,
+   "revised_show": 65
+  },
+  "libero_goal": {
+   "starts": 240,
+   "orig_text": 111,
+   "orig_show": 113,
+   "revised_text": 107,
+   "revised_show": 113
+  },
+  "libero_object": {
+   "starts": 240,
+   "orig_text": 106,
+   "orig_show": 150,
+   "revised_text": 110,
+   "revised_show": 169
+  },
+  "libero_spatial": {
+   "starts": 240,
+   "orig_text": 151,
+   "orig_show": 171,
+   "revised_text": 166,
+   "revised_show": 180
+  }
+ },
+ "per_task": {
+  "libero_10 0": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 1,
+   "revised_show": 1
+  },
+  "libero_10 1": {
+   "starts": 24,
+   "orig_text": 8,
+   "orig_show": 8,
+   "revised_text": 11,
+   "revised_show": 9
+  },
+  "libero_10 2": {
+   "starts": 24,
+   "orig_text": 6,
+   "orig_show": 6,
+   "revised_text": 5,
+   "revised_show": 8
+  },
+  "libero_10 3": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 2,
+   "revised_text": 1,
+   "revised_show": 0
+  },
+  "libero_10 4": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 19,
+   "revised_text": 22,
+   "revised_show": 23
+  },
+  "libero_10 5": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_10 6": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 1,
+   "revised_show": 2
+  },
+  "libero_10 7": {
+   "starts": 24,
+   "orig_text": 13,
+   "orig_show": 17,
+   "revised_text": 17,
+   "revised_show": 20
+  },
+  "libero_10 8": {
+   "starts": 24,
+   "orig_text": 1,
+   "orig_show": 2,
+   "revised_text": 5,
+   "revised_show": 2
+  },
+  "libero_10 9": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_goal 0": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_goal 1": {
+   "starts": 24,
+   "orig_text": 20,
+   "orig_show": 20,
+   "revised_text": 20,
+   "revised_show": 20
+  },
+  "libero_goal 2": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 17,
+   "revised_text": 17,
+   "revised_show": 19
+  },
+  "libero_goal 3": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_goal 4": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 17,
+   "revised_text": 18,
+   "revised_show": 17
+  },
+  "libero_goal 5": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_goal 6": {
+   "starts": 24,
+   "orig_text": 22,
+   "orig_show": 21,
+   "revised_text": 23,
+   "revised_show": 22
+  },
+  "libero_goal 7": {
+   "starts": 24,
+   "orig_text": 10,
+   "orig_show": 18,
+   "revised_text": 11,
+   "revised_show": 17
+  },
+  "libero_goal 8": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 19,
+   "revised_text": 17,
+   "revised_show": 17
+  },
+  "libero_goal 9": {
+   "starts": 24,
+   "orig_text": 2,
+   "orig_show": 1,
+   "revised_text": 1,
+   "revised_show": 1
+  },
+  "libero_object 0": {
+   "starts": 24,
+   "orig_text": 3,
+   "orig_show": 3,
+   "revised_text": 5,
+   "revised_show": 7
+  },
+  "libero_object 1": {
+   "starts": 24,
+   "orig_text": 13,
+   "orig_show": 22,
+   "revised_text": 13,
+   "revised_show": 23
+  },
+  "libero_object 2": {
+   "starts": 24,
+   "orig_text": 23,
+   "orig_show": 23,
+   "revised_text": 20,
+   "revised_show": 23
+  },
+  "libero_object 3": {
+   "starts": 24,
+   "orig_text": 13,
+   "orig_show": 23,
+   "revised_text": 14,
+   "revised_show": 24
+  },
+  "libero_object 4": {
+   "starts": 24,
+   "orig_text": 4,
+   "orig_show": 9,
+   "revised_text": 5,
+   "revised_show": 15
+  },
+  "libero_object 5": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 0,
+   "revised_show": 0
+  },
+  "libero_object 6": {
+   "starts": 24,
+   "orig_text": 3,
+   "orig_show": 12,
+   "revised_text": 3,
+   "revised_show": 15
+  },
+  "libero_object 7": {
+   "starts": 24,
+   "orig_text": 15,
+   "orig_show": 22,
+   "revised_text": 16,
+   "revised_show": 23
+  },
+  "libero_object 8": {
+   "starts": 24,
+   "orig_text": 14,
+   "orig_show": 15,
+   "revised_text": 15,
+   "revised_show": 15
+  },
+  "libero_object 9": {
+   "starts": 24,
+   "orig_text": 18,
+   "orig_show": 21,
+   "revised_text": 19,
+   "revised_show": 24
+  },
+  "libero_spatial 0": {
+   "starts": 24,
+   "orig_text": 5,
+   "orig_show": 20,
+   "revised_text": 15,
+   "revised_show": 23
+  },
+  "libero_spatial 1": {
+   "starts": 24,
+   "orig_text": 24,
+   "orig_show": 24,
+   "revised_text": 21,
+   "revised_show": 24
+  },
+  "libero_spatial 2": {
+   "starts": 24,
+   "orig_text": 21,
+   "orig_show": 23,
+   "revised_text": 23,
+   "revised_show": 24
+  },
+  "libero_spatial 3": {
+   "starts": 24,
+   "orig_text": 21,
+   "orig_show": 18,
+   "revised_text": 22,
+   "revised_show": 19
+  },
+  "libero_spatial 4": {
+   "starts": 24,
+   "orig_text": 5,
+   "orig_show": 6,
+   "revised_text": 8,
+   "revised_show": 5
+  },
+  "libero_spatial 5": {
+   "starts": 24,
+   "orig_text": 0,
+   "orig_show": 0,
+   "revised_text": 1,
+   "revised_show": 3
+  },
+  "libero_spatial 6": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 18,
+   "revised_text": 18,
+   "revised_show": 18
+  },
+  "libero_spatial 7": {
+   "starts": 24,
+   "orig_text": 19,
+   "orig_show": 19,
+   "revised_text": 21,
+   "revised_show": 24
+  },
+  "libero_spatial 8": {
+   "starts": 24,
+   "orig_text": 23,
+   "orig_show": 24,
+   "revised_text": 23,
+   "revised_show": 23
+  },
+  "libero_spatial 9": {
+   "starts": 24,
+   "orig_text": 14,
+   "orig_show": 19,
+   "revised_text": 14,
+   "revised_show": 17
+  }
+ }
+}

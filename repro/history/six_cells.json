@@ -1,0 +1,159 @@
+{
+  "order": [
+    "libero_object_swap",
+    "libero_object_task",
+    "libero_goal_swap",
+    "libero_goal_task",
+    "libero_spatial_swap",
+    "libero_spatial_task"
+  ],
+  "n_per_arm": 300,
+  "n_per_cell": 50,
+  "full_n_per_arm": 800,
+  "VegaRUA": {
+    "text": {
+      "finish": {
+        "counts": [
+          21,
+          21,
+          21,
+          17,
+          28,
+          39
+        ],
+        "pct": [
+          42,
+          42,
+          42,
+          34,
+          56,
+          78
+        ],
+        "six_successes": 147,
+        "mean_pct": 49.0,
+        "full_successes": 341
+      },
+      "solved_at_end": {
+        "counts": [
+          21,
+          21,
+          21,
+          17,
+          28,
+          39
+        ],
+        "pct": [
+          42,
+          42,
+          42,
+          34,
+          56,
+          78
+        ],
+        "six_successes": 147,
+        "mean_pct": 49.0,
+        "full_successes": 343
+      },
+      "solved_within_budget": {
+        "counts": [
+          21,
+          21,
+          26,
+          23,
+          28,
+          39
+        ],
+        "pct": [
+          42,
+          42,
+          52,
+          46,
+          56,
+          78
+        ],
+        "six_successes": 158,
+        "mean_pct": 52.7,
+        "full_successes": 375
+      }
+    },
+    "show": {
+      "finish": {
+        "counts": [
+          33,
+          32,
+          20,
+          19,
+          36,
+          44
+        ],
+        "pct": [
+          66,
+          64,
+          40,
+          38,
+          72,
+          88
+        ],
+        "six_successes": 184,
+        "mean_pct": 61.3,
+        "full_successes": 393
+      },
+      "solved_at_end": {
+        "counts": [
+          33,
+          32,
+          20,
+          19,
+          36,
+          44
+        ],
+        "pct": [
+          66,
+          64,
+          40,
+          38,
+          72,
+          88
+        ],
+        "six_successes": 184,
+        "mean_pct": 61.3,
+        "full_successes": 395
+      },
+      "solved_within_budget": {
+        "counts": [
+          33,
+          32,
+          26,
+          25,
+          36,
+          44
+        ],
+        "pct": [
+          66,
+          64,
+          52,
+          50,
+          72,
+          88
+        ],
+        "six_successes": 196,
+        "mean_pct": 65.3,
+        "full_successes": 429
+      }
+    }
+  },
+  "SPARK": {
+    "pct": [
+      84,
+      94.6,
+      62.2,
+      44.2,
+      78.8,
+      82.8
+    ],
+    "mean_pct": 74.4,
+    "n_per_cell": 500,
+    "n": 3000,
+    "source": "https://arxiv.org/html/2606.30613v6#S5.T1"
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "indices_0_1": {
+    "show": {
+      "by_perturbation": {
+        "lan": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 7,
+            "declared": 14,
+            "first_target": 14,
+            "n": 14,
+            "no_picture_ever": 3,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 3,
+            "declared": 3,
+            "first_target": 0,
+            "n": 3,
+            "no_picture_ever": 0,
+            "within_12mm": 3,
+            "within_30mm": 3
+          },
+          "other_without_picture": {
+            "checked": 3,
+            "declared": 3,
+            "first_target": 0,
+            "n": 3,
+            "no_picture_ever": 2,
+            "within_12mm": 3,
+            "within_30mm": 3
+          }
+        },
+        "object": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 1,
+            "n": 1,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 5,
+            "declared": 13,
+            "first_target": 13,
+            "n": 13,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 1,
+            "declared": 4,
+            "first_target": 0,
+            "n": 4,
+            "no_picture_ever": 4,
+            "within_12mm": 4,
+            "within_30mm": 4
+          }
+        },
+        "swap": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 2,
+            "n": 2,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 9,
+            "declared": 12,
+            "first_target": 12,
+            "n": 12,
+            "no_picture_ever": 3,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 2,
+            "declared": 4,
+            "first_target": 0,
+            "n": 4,
+            "no_picture_ever": 0,
+            "within_12mm": 4,
+            "within_30mm": 4
+          },
+          "other_without_picture": {
+            "checked": 1,
+            "declared": 2,
+            "first_target": 0,
+            "n": 2,
+            "no_picture_ever": 2,
+            "within_12mm": 2,
+            "within_30mm": 2
+          }
+        },
+        "task": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 1,
+            "n": 1,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 9,
+            "declared": 12,
+            "first_target": 12,
+            "n": 12,
+            "no_picture_ever": 3,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 1,
+            "declared": 2,
+            "first_target": 0,
+            "n": 2,
+            "no_picture_ever": 0,
+            "within_12mm": 2,
+            "within_30mm": 2
+          },
+          "other_without_picture": {
+            "checked": 2,
+            "declared": 4,
+            "first_target": 0,
+            "n": 5,
+            "no_picture_ever": 4,
+            "within_12mm": 5,
+            "within_30mm": 5
+          }
+        }
+      },
+      "counts": {
+        "any_target": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 4,
+          "n": 4,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "finished": {
+          "checked": 30,
+          "declared": 51,
+          "first_target": 51,
+          "n": 51,
+          "no_picture_ever": 10,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "no_request": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 1,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_with_picture": {
+          "checked": 6,
+          "declared": 9,
+          "first_target": 0,
+          "n": 10,
+          "no_picture_ever": 0,
+          "within_12mm": 9,
+          "within_30mm": 9
+        },
+        "other_without_picture": {
+          "checked": 7,
+          "declared": 13,
+          "first_target": 0,
+          "n": 14,
+          "no_picture_ever": 12,
+          "within_12mm": 14,
+          "within_30mm": 14
+        }
+      }
+    },
+    "text": {
+      "by_perturbation": {
+        "lan": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 7,
+            "declared": 11,
+            "first_target": 9,
+            "n": 11,
+            "no_picture_ever": 11,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 6,
+            "declared": 9,
+            "first_target": 0,
+            "n": 9,
+            "no_picture_ever": 9,
+            "within_12mm": 9,
+            "within_30mm": 9
+          }
+        },
+        "object": {
+          "any_target": {
+            "checked": 0,
+            "declared": 1,
+            "first_target": 2,
+            "n": 3,
+            "no_picture_ever": 3,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 5,
+            "declared": 9,
+            "first_target": 8,
+            "n": 9,
+            "no_picture_ever": 9,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 3,
+            "declared": 8,
+            "first_target": 0,
+            "n": 8,
+            "no_picture_ever": 8,
+            "within_12mm": 8,
+            "within_30mm": 8
+          }
+        },
+        "swap": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 2,
+            "n": 2,
+            "no_picture_ever": 2,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 4,
+            "declared": 8,
+            "first_target": 6,
+            "n": 8,
+            "no_picture_ever": 8,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 5,
+            "declared": 10,
+            "first_target": 0,
+            "n": 10,
+            "no_picture_ever": 10,
+            "within_12mm": 10,
+            "within_30mm": 10
+          }
+        },
+        "task": {
+          "any_target": {
+            "checked": 1,
+            "declared": 1,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 6,
+            "declared": 8,
+            "first_target": 7,
+            "n": 8,
+            "no_picture_ever": 8,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 5,
+            "declared": 9,
+            "first_target": 0,
+            "n": 10,
+            "no_picture_ever": 10,
+            "within_12mm": 10,
+            "within_30mm": 10
+          }
+        }
+      },
+      "counts": {
+        "any_target": {
+          "checked": 1,
+          "declared": 2,
+          "first_target": 4,
+          "n": 6,
+          "no_picture_ever": 6,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "finished": {
+          "checked": 22,
+          "declared": 36,
+          "first_target": 30,
+          "n": 36,
+          "no_picture_ever": 36,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "no_request": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 1,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_with_picture": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 0,
+          "no_picture_ever": 0,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_without_picture": {
+          "checked": 19,
+          "declared": 36,
+          "first_target": 0,
+          "n": 37,
+          "no_picture_ever": 37,
+          "within_12mm": 37,
+          "within_30mm": 37
+        }
+      }
+    }
+  },
+  "indices_2_3_4": {
+    "show": {
+      "by_perturbation": {
+        "lan": {
+          "any_target": {
+            "checked": 1,
+            "declared": 1,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 13,
+            "declared": 19,
+            "first_target": 19,
+            "n": 19,
+            "no_picture_ever": 5,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 3,
+            "declared": 6,
+            "first_target": 0,
+            "n": 6,
+            "no_picture_ever": 0,
+            "within_12mm": 6,
+            "within_30mm": 6
+          },
+          "other_without_picture": {
+            "checked": 4,
+            "declared": 4,
+            "first_target": 0,
+            "n": 4,
+            "no_picture_ever": 4,
+            "within_12mm": 4,
+            "within_30mm": 4
+          }
+        },
+        "object": {
+          "any_target": {
+            "checked": 0,
+            "declared": 1,
+            "first_target": 3,
+            "n": 3,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 5,
+            "declared": 16,
+            "first_target": 16,
+            "n": 16,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 2,
+            "first_target": 0,
+            "n": 2,
+            "no_picture_ever": 0,
+            "within_12mm": 2,
+            "within_30mm": 2
+          },
+          "other_without_picture": {
+            "checked": 6,
+            "declared": 9,
+            "first_target": 0,
+            "n": 9,
+            "no_picture_ever": 9,
+            "within_12mm": 9,
+            "within_30mm": 9
+          }
+        },
+        "swap": {
+          "any_target": {
+            "checked": 0,
+            "declared": 1,
+            "first_target": 1,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 16,
+            "declared": 21,
+            "first_target": 21,
+            "n": 21,
+            "no_picture_ever": 4,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 2,
+            "declared": 5,
+            "first_target": 0,
+            "n": 5,
+            "no_picture_ever": 0,
+            "within_12mm": 5,
+            "within_30mm": 5
+          },
+          "other_without_picture": {
+            "checked": 2,
+            "declared": 3,
+            "first_target": 0,
+            "n": 3,
+            "no_picture_ever": 3,
+            "within_12mm": 3,
+            "within_30mm": 3
+          }
+        },
+        "task": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 1,
+            "n": 1,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 15,
+            "declared": 20,
+            "first_target": 19,
+            "n": 20,
+            "no_picture_ever": 4,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 2,
+            "declared": 4,
+            "first_target": 0,
+            "n": 4,
+            "no_picture_ever": 0,
+            "within_12mm": 4,
+            "within_30mm": 4
+          },
+          "other_without_picture": {
+            "checked": 3,
+            "declared": 4,
+            "first_target": 0,
+            "n": 4,
+            "no_picture_ever": 4,
+            "within_12mm": 4,
+            "within_30mm": 4
+          }
+        }
+      },
+      "counts": {
+        "any_target": {
+          "checked": 1,
+          "declared": 3,
+          "first_target": 5,
+          "n": 6,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "finished": {
+          "checked": 49,
+          "declared": 76,
+          "first_target": 75,
+          "n": 76,
+          "no_picture_ever": 14,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "no_request": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 1,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_with_picture": {
+          "checked": 7,
+          "declared": 17,
+          "first_target": 0,
+          "n": 17,
+          "no_picture_ever": 0,
+          "within_12mm": 17,
+          "within_30mm": 17
+        },
+        "other_without_picture": {
+          "checked": 15,
+          "declared": 20,
+          "first_target": 0,
+          "n": 20,
+          "no_picture_ever": 20,
+          "within_12mm": 20,
+          "within_30mm": 20
+        }
+      }
+    },
+    "text": {
+      "by_perturbation": {
+        "lan": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 9,
+            "declared": 12,
+            "first_target": 12,
+            "n": 12,
+            "no_picture_ever": 12,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 10,
+            "declared": 18,
+            "first_target": 0,
+            "n": 18,
+            "no_picture_ever": 18,
+            "within_12mm": 18,
+            "within_30mm": 18
+          }
+        },
+        "object": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 2,
+            "n": 2,
+            "no_picture_ever": 2,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 8,
+            "declared": 16,
+            "first_target": 14,
+            "n": 16,
+            "no_picture_ever": 16,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 7,
+            "declared": 12,
+            "first_target": 0,
+            "n": 12,
+            "no_picture_ever": 12,
+            "within_12mm": 12,
+            "within_30mm": 12
+          }
+        },
+        "swap": {
+          "any_target": {
+            "checked": 1,
+            "declared": 2,
+            "first_target": 2,
+            "n": 3,
+            "no_picture_ever": 3,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 9,
+            "declared": 13,
+            "first_target": 13,
+            "n": 13,
+            "no_picture_ever": 13,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 4,
+            "declared": 12,
+            "first_target": 0,
+            "n": 13,
+            "no_picture_ever": 13,
+            "within_12mm": 12,
+            "within_30mm": 12
+          }
+        },
+        "task": {
+          "any_target": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 1,
+            "no_picture_ever": 1,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "finished": {
+            "checked": 10,
+            "declared": 13,
+            "first_target": 12,
+            "n": 13,
+            "no_picture_ever": 13,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "no_request": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_with_picture": {
+            "checked": 0,
+            "declared": 0,
+            "first_target": 0,
+            "n": 0,
+            "no_picture_ever": 0,
+            "within_12mm": 0,
+            "within_30mm": 0
+          },
+          "other_without_picture": {
+            "checked": 6,
+            "declared": 16,
+            "first_target": 0,
+            "n": 16,
+            "no_picture_ever": 16,
+            "within_12mm": 16,
+            "within_30mm": 16
+          }
+        }
+      },
+      "counts": {
+        "any_target": {
+          "checked": 1,
+          "declared": 2,
+          "first_target": 4,
+          "n": 6,
+          "no_picture_ever": 6,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "finished": {
+          "checked": 36,
+          "declared": 54,
+          "first_target": 51,
+          "n": 54,
+          "no_picture_ever": 54,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "no_request": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 1,
+          "no_picture_ever": 1,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_with_picture": {
+          "checked": 0,
+          "declared": 0,
+          "first_target": 0,
+          "n": 0,
+          "no_picture_ever": 0,
+          "within_12mm": 0,
+          "within_30mm": 0
+        },
+        "other_without_picture": {
+          "checked": 27,
+          "declared": 58,
+          "first_target": 0,
+          "n": 59,
+          "no_picture_ever": 59,
+          "within_12mm": 58,
+          "within_30mm": 58
+        }
+      }
+    }
+  }
+}

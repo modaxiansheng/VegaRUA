@@ -73,3 +73,7 @@ Run `python3 -IB fresh_trace.py` to reproduce `fresh_trace.json` from 904 record
 The optional `--prepare` switch emits the read-only converter for an archive with the original run manifest and trajectory files. It contains only matched keys and extraction logic. Raw conversations and tool responses remain outside this release.
 
 The geometry audit also stores the first two nearest-body distances for the pick, the identities and geometric measurements for the original candidates and the pick, and digests for initial inputs, generated cells and the first ambiguous query with its geometry. No input image, dialogue or program text is needed to test digest equality. These digests allow consistency checks across arms. They cannot establish the contents of the original program without the private trajectory archive. The matching and radius analyses are exploratory.
+
+## Remaining failures under the revision
+
+Run `python3 -IB remaining.py` to reproduce the post hoc accounting in `remaining.json` for revised Gemma (Fresh and PRO) and revised Qwen (Fresh). We count an episode once per display. Among unsuccessful finishes, first separate episodes that ever reached the task goal during the rollout. For those that did not, check whether an ambiguity was reported and whether the program then issued a non-refused pick. Classify its target as an outstanding goal, another object or unknown. These classes describe observed paths and do not identify the effect of changing a component.

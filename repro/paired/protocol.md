@@ -1,4 +1,4 @@
-# Paired Gemma interface extension, 29 December 2026 (Beijing)
+# Paired Gemma interface extension, 29 December 2026
 
 This extension was chosen after the 16–39 original and the 50–73 revised outcomes were known. Its plan is fixed before running any original-interface policy on 50–73. This is a targeted paired follow-up, with neither an unseen revised arm nor randomized scheduling across versions. No training, model selection, further reset sampling or optional stopping. Final scores are read only after the full technical audit. No claim about a single change such as the pause in isolation.
 

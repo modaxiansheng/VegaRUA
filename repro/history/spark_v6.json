@@ -1,0 +1,36 @@
+{
+  "source": "Grant et al. (2026), Sequential Planning via Anchored Robotic Keypoints, v6, Table 1",
+  "url": "https://arxiv.org/html/2606.30613v6#S5.T1",
+  "protocol": "Table 1, SPARK strict. A.2, A.6 and J describe the model, retries and scoring.",
+  "planner": "Qwen3.8-27B",
+  "precision": "4-bit",
+  "tasks_per_cell": 10,
+  "starts_per_task": 50,
+  "cells": [
+    {
+      "suite": "libero_object_swap",
+      "reported_pct": 84
+    },
+    {
+      "suite": "libero_object_task",
+      "reported_pct": 94.6
+    },
+    {
+      "suite": "libero_goal_swap",
+      "reported_pct": 62.2
+    },
+    {
+      "suite": "libero_goal_task",
+      "reported_pct": 44.2
+    },
+    {
+      "suite": "libero_spatial_swap",
+      "reported_pct": 78.8
+    },
+    {
+      "suite": "libero_spatial_task",
+      "reported_pct": 82.8
+    }
+  ],
+  "published_mean_pct": 74.4
+}

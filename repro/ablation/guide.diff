@@ -1,0 +1,13 @@
+--- a/primitives.py
++++ b/primitives.py
+@@ -30,6 +30,8 @@
+   if held["holding"]: print(robo.place_at(dst))
+ pick, place_at, pull and turn refuse once a pose whose grounding is ambiguous
+-or unsatisfied among several instances: pass one of
+-pose.grounding["candidates"] or repeat the call.
++or unsatisfied among several instances; the same call repeated goes ahead.
++Choose by the instruction. Pass pose.grounding["candidates"][number-1] to the
++action, where number is the place in that list, counted from 1. A refused
++action did not run. Check every requested action before declaring success.
+ robo.pick(pose) chooses the grasp from the measured size: a centre grasp from
+ above when the object fits between the fingers, a pinch on the rim when it is

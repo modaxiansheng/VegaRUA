@@ -160,10 +160,23 @@ def closed_loop(panels, ref):
         for field, value in expected.items():
             check(round(z[field], 4) if field == "p" else z[field], value, panel + " tool later " + field)
         wrong[panel] = z
-    alt = ref["PRO_alternate"]
-    check(alt["a"] - alt["b"], alt["wins"] - alt["losses"], "alternate endpoint")
+    # The release includes both raw terminal indicators for the historical PRO panel.
+    extra = compare(pro, fields=("solved_at_end", "solved_within_budget"))
+    any_step = extra["solved_within_budget"]
+    ref_alt = ref["PRO_alternate"]
+    for field in ("n", "a", "b"):
+        check(any_step[field], ref_alt[field], "PRO alternate " + field)
+    for arm, field in (("show", "wins"), ("text", "losses")):
+        other = "text" if arm == "show" else "show"
+        n = sum(pro[arm][k]["solved_within_budget"] == "1" and
+                pro[other][k]["solved_within_budget"] == "0" for k in pro[arm])
+        check(n, ref_alt[field], "PRO alternate " + field)
+        any_step[field] = n
+    # Archived summary used three decimals for limits and four for the p-value.
+    check([round(v, 3) for v in any_step["ci95"]], ref_alt["ci95"], "PRO alternate CI")
+    check(round(any_step["p"], 4), ref_alt["p"], "PRO alternate p")
     return dict(PRO=p, FORM=f, GEM=dict(solved=g, primary_holds=holds(g)),
-                tool_later=wrong, PRO_alternate_report_only=alt)
+                tool_later=wrong, PRO_secondary=extra)
 
 
 def sign(w, l):

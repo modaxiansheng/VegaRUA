@@ -22,7 +22,7 @@ def compute(rows):
 
 def main():
     protocol = p.raw_digest((HERE / "protocol.md").read_bytes())
-    p.check(protocol == "0db66ceee3508fb5ed4f1f5e0bddf6aa2ba0ba40a6ef3632a1106d30476e08ce", "changed protocol")
+    p.check(protocol == "508f5dbf77590478b217234ebd01947267f38ac96e842a132ae46c4efecb98f8", "changed protocol")
     groups = json.loads((HERE / "utilization.json").read_bytes())
     measures = {k: compute(groups[k]) for k in p.VERSIONS}
     rows = {k: list(p.lines(HERE.parent / ("closed/" + k + ".jsonl.gz")))

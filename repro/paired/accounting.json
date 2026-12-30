@@ -1,5 +1,5 @@
 {
-  "protocol_sha256": "0db66ceee3508fb5ed4f1f5e0bddf6aa2ba0ba40a6ef3632a1106d30476e08ce",
+  "protocol_sha256": "508f5dbf77590478b217234ebd01947267f38ac96e842a132ae46c4efecb98f8",
   "studies": {
     "qwen": 4800,
     "gemma": 4800,

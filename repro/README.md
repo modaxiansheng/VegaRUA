@@ -1,23 +1,35 @@
 # VegaRUA replication materials
 
-The paper studies how recommendations from a perception tool affect the objects a robot selects. This package supports auditing the reported measurements and replaying the candidate interface. It includes no model weights. It does not run a full robot policy or regenerate an episode from pixels. Each directory has its own README describing units, dependencies, and limitations.
+The 31 December 2026 release adds the revised Qwen experiment and paired interface tests to the earlier public data. The [inventory check](release_check.py) reads the episode tables and verifies that every study has the expected conditions and unique keys.
 
-| Directory | Included evidence |
-| --- | --- |
-| [decisions](decisions/README.md) | Four exact decision examples, an adapter for a new policy, coverage and scoring checks, and subset reference results for 368 first-cell questions |
-| [paired](paired/README.md) | 3,840 original Gemma 4 episodes on the exact revised starts, 3,840 reused rows, paired analyses, input and event checks and current figures |
-| [closed](closed/README.md) | 16,000 episode rows in four separate evaluations, paired estimates, uncertainty, retry sensitivity and earlier plots |
-| [diagnosis](diagnosis/README.md) | 2,168 original and 904 revised trajectory event records for timing and attribution |
-| [history](history/README.md) | 54,525 sampled decisions, 4,320 earlier control episodes and separate audits |
-| [interface](interface/README.md) | Versioned candidate feedback code, reference probes, external file digests, 960 simulator resets and an end-to-end offline choice example |
+## Run the audit
 
-Start with [the model adapter](decisions/README.md) to test a new policy on fixed reports. Use [the action example](interface/README.md) to follow a synthetic pick from the returned options to its physical-object label. See [Data and software terms](TERMS.md) for the scope of the materials.
+On Linux with Python 3.12, Bash and GNU patch, run the following in this directory.
 
-The five main evaluations contain 19,840 distinct episodes. The revised four-condition subset is reused once in the paired comparison and adds no new rows. The earlier controls remain separate.
+```sh
+python3 -IB release_check.py
+bash verify.sh
+```
 
-On Linux with Python 3.12, the statistical checks use only the standard library. Run `bash verify.sh` in this folder. Interface tests additionally require GNU patch, NumPy and Pillow. Refer to the interface README and the included third-party license and notices before using the code. The independent resets index new configurations of the same 40 tasks. The fixed questions are derived from Qwen trajectories and provide no additional independent closed-loop episodes.
+The first command checks coverage, the ordinary-condition counts, the reuse of earlier Qwen completions and the recorded replication decision. The second recomputes the statistical reports, checks reference outputs, rebuilds the two interface variants and reruns the inventory check. These CPU checks require no network, weights, inference server or simulator. The image and interface demos have [additional dependencies](interface/requirements.txt).
 
+## Which episodes enter the count?
 
-The verification script recomputes 16 JSON reports and runs a separate implementation of the paired contrasts. Generate the quantitative figures with `python3 -B paired/figures.py plots` after installing Matplotlib. The two decision examples in the manuscript use archived imagery.
+| Directory | New episodes in this directory | What to inspect |
+|---|---:|---|
+| [closed](closed/README.md) | 16,000 | Original Qwen and Gemma 4, revised Gemma 4 and the four-perturbation LIBERO-PRO study |
+| [paired](paired/README.md) | 3,840 | Original Gemma on the exact revised starts. The paired estimates also use 3,840 existing revised rows from closed |
+| [replication](replication/README.md) | 4,800 | Revised Qwen3.8-27B on the 960 Fresh starts, including the failed primary replication and the separate completion result |
+| [ablation](ablation/README.md) | 9,600 | 7,680 Gemma and 1,920 Qwen episodes. The Qwen comparison reuses 1,920 revised episodes from replication |
+| **Total** | **34,240** | Accepted rows counted once within each run. Repeated experimental runs on the same start are distinct episodes |
 
-These materials are for offline research on simulated behavior. The interface can delay actions or present an incomplete list of detections. It provides no deployment or safety guarantee. The released state bank comprises generated configurations of existing tasks. Access to the original simulator distributions, model files and external services is governed by their respective providers.
+The 960 Fresh resets cover 40 familiar tasks with 24 new layouts each. The model replication uses all five conditions per start. The paired original Gemma run uses four. Each arm of the ablation uses the two ordinary conditions. A contrast can reuse an accepted episode without increasing the inventory.
+
+## Other records and code
+
+- [History](history/README.md) describes 4,320 earlier controls and 54,525 sampled choices. It also checks historical comparisons with published SPARK and Free-RUA aggregates. The comparisons have different protocols and cannot support paired tests against those systems.
+- [Diagnosis](diagnosis/README.md) supplies 2,168 original and 904 revised event records for attribution checks. These are observations within episodes.
+- [Decisions](decisions/README.md) includes four complete questions, an adapter for a policy and reference statistics for the 368-question first-cell subset. The complete image bank is held separately.
+- [Interface](interface/README.md) covers feedback logic, version checks, an offline pick example and 960 reset records. Use [the paired plotting script](paired/figures.py) with Matplotlib for the earlier Gemma figures.
+
+See [origins and terms](TERMS.md) for software, record and image usage. The files support audits of simulated behavior. They exclude model weights, the full simulator, raw model conversations and the complete policy runtime.

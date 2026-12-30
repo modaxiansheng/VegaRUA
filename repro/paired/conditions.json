@@ -1,0 +1,937 @@
+{
+  "completion": {
+    "ordinary": {
+      "original": [
+        405,
+        415
+      ],
+      "revised": [
+        377,
+        499
+      ],
+      "text_change": -28,
+      "show_change": 84,
+      "change": {
+        "starts": 960,
+        "tasks": 40,
+        "numerator": 112,
+        "denominator": 960,
+        "mean": 0.11666666666666667,
+        "ci95": [
+          0.0365,
+          0.2052
+        ],
+        "p": 0.009761244058609009
+      }
+    },
+    "switched": {
+      "original": [
+        407,
+        437
+      ],
+      "revised": [
+        440,
+        528
+      ],
+      "text_change": 33,
+      "show_change": 91,
+      "change": {
+        "starts": 960,
+        "tasks": 40,
+        "numerator": 58,
+        "denominator": 960,
+        "mean": 0.06041666666666667,
+        "ci95": [
+          -0.0271,
+          0.1448
+        ],
+        "p": 0.19625838100910187
+      }
+    },
+    "average": {
+      "starts": 960,
+      "tasks": 40,
+      "numerator": 170,
+      "denominator": 1920,
+      "mean": 0.08854166666666667,
+      "ci95": [
+        0.0187,
+        0.1656
+      ],
+      "p": 0.022592395544052124
+    }
+  },
+  "task_counts": {
+    "Spatial 0": [
+      14,
+      11,
+      4,
+      20
+    ],
+    "Spatial 1": [
+      18,
+      19,
+      0,
+      17
+    ],
+    "Spatial 2": [
+      21,
+      21,
+      23,
+      24
+    ],
+    "Spatial 3": [
+      22,
+      21,
+      23,
+      23
+    ],
+    "Spatial 4": [
+      5,
+      4,
+      15,
+      4
+    ],
+    "Spatial 5": [
+      0,
+      2,
+      0,
+      9
+    ],
+    "Spatial 6": [
+      19,
+      19,
+      19,
+      20
+    ],
+    "Spatial 7": [
+      14,
+      16,
+      19,
+      20
+    ],
+    "Spatial 8": [
+      22,
+      22,
+      22,
+      23
+    ],
+    "Spatial 9": [
+      10,
+      14,
+      16,
+      18
+    ],
+    "Object 0": [
+      15,
+      14,
+      9,
+      18
+    ],
+    "Object 1": [
+      23,
+      23,
+      22,
+      23
+    ],
+    "Object 2": [
+      24,
+      23,
+      24,
+      24
+    ],
+    "Object 3": [
+      14,
+      22,
+      4,
+      24
+    ],
+    "Object 4": [
+      6,
+      17,
+      0,
+      22
+    ],
+    "Object 5": [
+      7,
+      9,
+      4,
+      6
+    ],
+    "Object 6": [
+      11,
+      13,
+      18,
+      18
+    ],
+    "Object 7": [
+      12,
+      12,
+      5,
+      21
+    ],
+    "Object 8": [
+      18,
+      18,
+      16,
+      16
+    ],
+    "Object 9": [
+      22,
+      20,
+      22,
+      22
+    ],
+    "Goal 0": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Goal 1": [
+      14,
+      15,
+      19,
+      17
+    ],
+    "Goal 2": [
+      14,
+      13,
+      15,
+      11
+    ],
+    "Goal 3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Goal 4": [
+      17,
+      14,
+      17,
+      18
+    ],
+    "Goal 5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Goal 6": [
+      18,
+      18,
+      21,
+      21
+    ],
+    "Goal 7": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Goal 8": [
+      11,
+      13,
+      16,
+      20
+    ],
+    "Goal 9": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long 0": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "Long 1": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "Long 2": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "Long 3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long 4": [
+      24,
+      11,
+      10,
+      21
+    ],
+    "Long 5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long 6": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long 7": [
+      10,
+      9,
+      13,
+      18
+    ],
+    "Long 8": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long 9": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "examples": {
+    "Spatial 1": {
+      "old_text": {
+        "all": {
+          "n": 24,
+          "solved": 18,
+          "after_report": 18,
+          "correct": 18,
+          "first_object": {
+            "akita_black_bowl_1": 18,
+            "unresolved_or_absent": 6
+          },
+          "second": 0,
+          "accepted_histogram": {
+            "0": 6,
+            "1": 17,
+            "2": 1
+          },
+          "reached_cap": 0,
+          "success_claims": 24
+        },
+        "failures": {
+          "n": 6,
+          "solved": 0,
+          "after_report": 0,
+          "correct": 0,
+          "first_object": {
+            "unresolved_or_absent": 6
+          },
+          "second": 0,
+          "accepted_histogram": {
+            "0": 6
+          },
+          "reached_cap": 0,
+          "success_claims": 6
+        }
+      },
+      "old_show": {
+        "all": {
+          "n": 24,
+          "solved": 19,
+          "after_report": 19,
+          "correct": 19,
+          "first_object": {
+            "akita_black_bowl_1": 19,
+            "unresolved_or_absent": 5
+          },
+          "second": 0,
+          "accepted_histogram": {
+            "0": 5,
+            "1": 17,
+            "2": 2
+          },
+          "reached_cap": 0,
+          "success_claims": 24
+        },
+        "failures": {
+          "n": 5,
+          "solved": 0,
+          "after_report": 0,
+          "correct": 0,
+          "first_object": {
+            "unresolved_or_absent": 5
+          },
+          "second": 0,
+          "accepted_histogram": {
+            "0": 5
+          },
+          "reached_cap": 0,
+          "success_claims": 5
+        }
+      },
+      "new_text": {
+        "all": {
+          "n": 24,
+          "solved": 0,
+          "after_report": 24,
+          "correct": 0,
+          "first_object": {
+            "akita_black_bowl_2": 24
+          },
+          "second": 24,
+          "accepted_histogram": {
+            "1": 18,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "reached_cap": 3,
+          "success_claims": 22
+        },
+        "failures": {
+          "n": 24,
+          "solved": 0,
+          "after_report": 24,
+          "correct": 0,
+          "first_object": {
+            "akita_black_bowl_2": 24
+          },
+          "second": 24,
+          "accepted_histogram": {
+            "1": 18,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "reached_cap": 3,
+          "success_claims": 22
+        }
+      },
+      "new_show": {
+        "all": {
+          "n": 24,
+          "solved": 17,
+          "after_report": 24,
+          "correct": 19,
+          "first_object": {
+            "akita_black_bowl_1": 19,
+            "akita_black_bowl_2": 5
+          },
+          "second": 5,
+          "accepted_histogram": {
+            "1": 21,
+            "3": 2,
+            "4": 1
+          },
+          "reached_cap": 2,
+          "success_claims": 23
+        },
+        "failures": {
+          "n": 7,
+          "solved": 0,
+          "after_report": 7,
+          "correct": 2,
+          "first_object": {
+            "akita_black_bowl_1": 2,
+            "akita_black_bowl_2": 5
+          },
+          "second": 5,
+          "accepted_histogram": {
+            "1": 4,
+            "3": 2,
+            "4": 1
+          },
+          "reached_cap": 2,
+          "success_claims": 6
+        }
+      }
+    },
+    "Long 4": {
+      "old_text": {
+        "all": {
+          "n": 24,
+          "solved": 24,
+          "after_report": 21,
+          "correct": 21,
+          "first_object": {
+            "unresolved_or_absent": 3,
+            "white_yellow_mug_1": 21
+          },
+          "second": 21,
+          "accepted_histogram": {
+            "2": 24
+          },
+          "reached_cap": 0,
+          "success_claims": 24
+        },
+        "failures": {
+          "n": 0,
+          "solved": 0,
+          "after_report": 0,
+          "correct": 0,
+          "first_object": {},
+          "second": 0,
+          "accepted_histogram": {},
+          "reached_cap": 0,
+          "success_claims": 0
+        }
+      },
+      "old_show": {
+        "all": {
+          "n": 24,
+          "solved": 11,
+          "after_report": 21,
+          "correct": 21,
+          "first_object": {
+            "unresolved_or_absent": 3,
+            "white_yellow_mug_1": 21
+          },
+          "second": 21,
+          "accepted_histogram": {
+            "1": 9,
+            "2": 11,
+            "3": 2,
+            "4": 2
+          },
+          "reached_cap": 1,
+          "success_claims": 24
+        },
+        "failures": {
+          "n": 13,
+          "solved": 0,
+          "after_report": 13,
+          "correct": 13,
+          "first_object": {
+            "white_yellow_mug_1": 13
+          },
+          "second": 13,
+          "accepted_histogram": {
+            "1": 9,
+            "3": 2,
+            "4": 2
+          },
+          "reached_cap": 1,
+          "success_claims": 13
+        }
+      },
+      "new_text": {
+        "all": {
+          "n": 24,
+          "solved": 10,
+          "after_report": 21,
+          "correct": 21,
+          "first_object": {
+            "unresolved_or_absent": 3,
+            "white_yellow_mug_1": 21
+          },
+          "second": 21,
+          "accepted_histogram": {
+            "2": 3,
+            "3": 7,
+            "4": 3,
+            "5": 1,
+            "6": 5,
+            "8": 1,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "33": 1
+          },
+          "reached_cap": 11,
+          "success_claims": 13
+        },
+        "failures": {
+          "n": 14,
+          "solved": 0,
+          "after_report": 14,
+          "correct": 14,
+          "first_object": {
+            "white_yellow_mug_1": 14
+          },
+          "second": 14,
+          "accepted_histogram": {
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "6": 5,
+            "8": 1,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "33": 1
+          },
+          "reached_cap": 11,
+          "success_claims": 3
+        }
+      },
+      "new_show": {
+        "all": {
+          "n": 24,
+          "solved": 21,
+          "after_report": 21,
+          "correct": 21,
+          "first_object": {
+            "porcelain_mug_1": 17,
+            "unresolved_or_absent": 3,
+            "white_yellow_mug_1": 4
+          },
+          "second": 4,
+          "accepted_histogram": {
+            "2": 20,
+            "3": 1,
+            "6": 2,
+            "8": 1
+          },
+          "reached_cap": 3,
+          "success_claims": 21
+        },
+        "failures": {
+          "n": 3,
+          "solved": 0,
+          "after_report": 3,
+          "correct": 3,
+          "first_object": {
+            "white_yellow_mug_1": 3
+          },
+          "second": 3,
+          "accepted_histogram": {
+            "6": 2,
+            "8": 1
+          },
+          "reached_cap": 3,
+          "success_claims": 0
+        }
+      }
+    }
+  },
+  "ambiguity": {
+    "old": {
+      "neither": {
+        "n": 369,
+        "text": 209,
+        "show": 207,
+        "text_only": 11,
+        "show_only": 9,
+        "both": 198,
+        "neither": 151
+      },
+      "either": {
+        "n": 591,
+        "text": 196,
+        "show": 208,
+        "text_only": 52,
+        "show_only": 64,
+        "both": 144,
+        "neither": 331
+      }
+    },
+    "new": {
+      "neither": {
+        "n": 388,
+        "text": 216,
+        "show": 216,
+        "text_only": 10,
+        "show_only": 10,
+        "both": 206,
+        "neither": 162
+      },
+      "either": {
+        "n": 572,
+        "text": 161,
+        "show": 283,
+        "text_only": 22,
+        "show_only": 144,
+        "both": 139,
+        "neither": 267
+      }
+    },
+    "qwen": {
+      "neither": {
+        "n": 410,
+        "text": 219,
+        "show": 222,
+        "text_only": 4,
+        "show_only": 7,
+        "both": 215,
+        "neither": 184
+      },
+      "either": {
+        "n": 550,
+        "text": 227,
+        "show": 305,
+        "text_only": 38,
+        "show_only": 116,
+        "both": 189,
+        "neither": 207
+      }
+    }
+  },
+  "pick_outcome": {
+    "old": {
+      "text": {
+        "no_ambiguity": {
+          "n": 398,
+          "solved": 215
+        },
+        "no_pick_after": {
+          "n": 65,
+          "solved": 0
+        },
+        "goal": {
+          "n": 284,
+          "solved": 175
+        },
+        "other": {
+          "n": 197,
+          "solved": 15
+        },
+        "unknown": {
+          "n": 16,
+          "solved": 0
+        }
+      },
+      "show": {
+        "no_ambiguity": {
+          "n": 397,
+          "solved": 210
+        },
+        "no_pick_after": {
+          "n": 85,
+          "solved": 0
+        },
+        "goal": {
+          "n": 331,
+          "solved": 199
+        },
+        "other": {
+          "n": 132,
+          "solved": 6
+        },
+        "unknown": {
+          "n": 15,
+          "solved": 0
+        }
+      }
+    },
+    "new": {
+      "text": {
+        "no_ambiguity": {
+          "n": 410,
+          "solved": 219
+        },
+        "no_pick_after": {
+          "n": 27,
+          "solved": 0
+        },
+        "goal": {
+          "n": 306,
+          "solved": 149
+        },
+        "other": {
+          "n": 210,
+          "solved": 9
+        },
+        "unknown": {
+          "n": 7,
+          "solved": 0
+        }
+      },
+      "show": {
+        "no_ambiguity": {
+          "n": 416,
+          "solved": 221
+        },
+        "no_pick_after": {
+          "n": 29,
+          "solved": 0
+        },
+        "goal": {
+          "n": 432,
+          "solved": 277
+        },
+        "other": {
+          "n": 72,
+          "solved": 1
+        },
+        "unknown": {
+          "n": 11,
+          "solved": 0
+        }
+      }
+    },
+    "qwen": {
+      "text": {
+        "no_ambiguity": {
+          "n": 442,
+          "solved": 226
+        },
+        "no_pick_after": {
+          "n": 63,
+          "solved": 17
+        },
+        "goal": {
+          "n": 294,
+          "solved": 193
+        },
+        "other": {
+          "n": 157,
+          "solved": 9
+        },
+        "unknown": {
+          "n": 4,
+          "solved": 1
+        }
+      },
+      "show": {
+        "no_ambiguity": {
+          "n": 435,
+          "solved": 229
+        },
+        "no_pick_after": {
+          "n": 65,
+          "solved": 24
+        },
+        "goal": {
+          "n": 387,
+          "solved": 272
+        },
+        "other": {
+          "n": 67,
+          "solved": 2
+        },
+        "unknown": {
+          "n": 6,
+          "solved": 0
+        }
+      }
+    }
+  },
+  "revised_Gemma_minus_revised_Qwen": {
+    "separate_pairs": {
+      "B_numerators": [
+        50,
+        40
+      ],
+      "difference": {
+        "starts": 151,
+        "tasks": 14,
+        "numerator": 10,
+        "denominator": 151,
+        "mean": 0.06622516556291391,
+        "ci95": [
+          -0.275,
+          0.4032
+        ],
+        "p": 0.791259765625
+      }
+    },
+    "same_pair": {
+      "B_numerators": [
+        45,
+        32
+      ],
+      "difference": {
+        "starts": 125,
+        "tasks": 13,
+        "numerator": 13,
+        "denominator": 125,
+        "mean": 0.104,
+        "ci95": [
+          -0.2843,
+          0.4706
+        ],
+        "p": 0.7109375
+      }
+    }
+  },
+  "Gemma_revised_minus_original": {
+    "matched": {
+      "B_numerators": [
+        62,
+        8
+      ],
+      "difference": {
+        "starts": 170,
+        "tasks": 15,
+        "numerator": 54,
+        "denominator": 170,
+        "mean": 0.3176470588235294,
+        "ci95": [
+          0.0652,
+          0.5882
+        ],
+        "p": 0.0478515625
+      }
+    },
+    "all_starts_event": {
+      "B_numerators": [
+        102,
+        23
+      ],
+      "difference": {
+        "starts": 960,
+        "tasks": 40,
+        "numerator": 79,
+        "denominator": 960,
+        "mean": 0.08229166666666667,
+        "ci95": [
+          0.0063,
+          0.1708
+        ],
+        "p": 0.056110382080078125
+      }
+    },
+    "links": {
+      "old": {
+        "text": {
+          "n": 170,
+          "any_report": 112,
+          "initial": 20
+        },
+        "text_moved": {
+          "n": 170,
+          "any_report": 92,
+          "initial": 0
+        },
+        "show": {
+          "n": 170,
+          "any_report": 113,
+          "initial": 19
+        },
+        "show_moved": {
+          "n": 170,
+          "any_report": 92,
+          "initial": 0
+        }
+      },
+      "new": {
+        "text": {
+          "n": 170,
+          "any_report": 166,
+          "initial": 164
+        },
+        "text_moved": {
+          "n": 170,
+          "any_report": 166,
+          "initial": 163
+        },
+        "show": {
+          "n": 170,
+          "any_report": 166,
+          "initial": 160
+        },
+        "show_moved": {
+          "n": 170,
+          "any_report": 166,
+          "initial": 161
+        }
+      }
+    }
+  }
+}

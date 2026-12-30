@@ -582,17 +582,33 @@
         }
       }
     },
-    "PRO_alternate_report_only": {
-      "a": 429,
-      "b": 375,
-      "ci95": [
-        0.025,
-        0.113
-      ],
-      "losses": 45,
-      "n": 800,
-      "p": 0.0051,
-      "wins": 99
+    "PRO_secondary": {
+      "solved_at_end": {
+        "a": 395,
+        "b": 343,
+        "ci95": [
+          0.0213,
+          0.11
+        ],
+        "diff": 0.065,
+        "n": 800,
+        "p": 0.00763,
+        "tasks": 40
+      },
+      "solved_within_budget": {
+        "a": 429,
+        "b": 375,
+        "ci95": [
+          0.025,
+          0.1125
+        ],
+        "diff": 0.0675,
+        "losses": 45,
+        "n": 800,
+        "p": 0.00512,
+        "tasks": 40,
+        "wins": 99
+      }
     },
     "tool_later": {
       "FORM": {

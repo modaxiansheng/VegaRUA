@@ -1,0 +1,572 @@
+{
+  "fresh": {
+    "show": {
+      "all": {
+        "goal_seen_no_finish": 34,
+        "n": 960,
+        "no_pick_after_report": 28,
+        "no_report": 170,
+        "other": 71,
+        "pending_goal": 147,
+        "success": 499,
+        "unknown": 11
+      },
+      "suites": {
+        "libero_10": {
+          "goal_seen_no_finish": 10,
+          "n": 240,
+          "no_pick_after_report": 7,
+          "no_report": 49,
+          "other": 21,
+          "pending_goal": 104,
+          "success": 40,
+          "unknown": 9
+        },
+        "libero_goal": {
+          "goal_seen_no_finish": 24,
+          "n": 240,
+          "no_pick_after_report": 19,
+          "no_report": 79,
+          "other": 1,
+          "pending_goal": 29,
+          "success": 87,
+          "unknown": 1
+        },
+        "libero_object": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 0,
+          "no_report": 30,
+          "other": 9,
+          "pending_goal": 6,
+          "success": 194,
+          "unknown": 1
+        },
+        "libero_spatial": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 2,
+          "no_report": 12,
+          "other": 40,
+          "pending_goal": 8,
+          "success": 178,
+          "unknown": 0
+        }
+      }
+    },
+    "text": {
+      "all": {
+        "goal_seen_no_finish": 33,
+        "n": 960,
+        "no_pick_after_report": 26,
+        "no_report": 165,
+        "other": 200,
+        "pending_goal": 152,
+        "success": 377,
+        "unknown": 7
+      },
+      "suites": {
+        "libero_10": {
+          "goal_seen_no_finish": 10,
+          "n": 240,
+          "no_pick_after_report": 4,
+          "no_report": 49,
+          "other": 32,
+          "pending_goal": 114,
+          "success": 24,
+          "unknown": 7
+        },
+        "libero_goal": {
+          "goal_seen_no_finish": 23,
+          "n": 240,
+          "no_pick_after_report": 22,
+          "no_report": 72,
+          "other": 5,
+          "pending_goal": 30,
+          "success": 88,
+          "unknown": 0
+        },
+        "libero_object": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 0,
+          "no_report": 29,
+          "other": 85,
+          "pending_goal": 2,
+          "success": 124,
+          "unknown": 0
+        },
+        "libero_spatial": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 0,
+          "no_report": 15,
+          "other": 78,
+          "pending_goal": 6,
+          "success": 141,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "pro": {
+    "show": {
+      "all": {
+        "goal_seen_no_finish": 22,
+        "n": 800,
+        "no_pick_after_report": 20,
+        "no_report": 174,
+        "other": 56,
+        "pending_goal": 140,
+        "success": 386,
+        "unknown": 2
+      },
+      "suites": {
+        "libero_10_lan": {
+          "goal_seen_no_finish": 4,
+          "n": 50,
+          "no_pick_after_report": 2,
+          "no_report": 9,
+          "other": 8,
+          "pending_goal": 18,
+          "success": 8,
+          "unknown": 1
+        },
+        "libero_10_object": {
+          "goal_seen_no_finish": 1,
+          "n": 50,
+          "no_pick_after_report": 5,
+          "no_report": 11,
+          "other": 6,
+          "pending_goal": 21,
+          "success": 6,
+          "unknown": 0
+        },
+        "libero_10_swap": {
+          "goal_seen_no_finish": 2,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 9,
+          "other": 3,
+          "pending_goal": 28,
+          "success": 8,
+          "unknown": 0
+        },
+        "libero_10_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 11,
+          "other": 9,
+          "pending_goal": 21,
+          "success": 9,
+          "unknown": 0
+        },
+        "libero_goal_lan": {
+          "goal_seen_no_finish": 2,
+          "n": 50,
+          "no_pick_after_report": 5,
+          "no_report": 22,
+          "other": 0,
+          "pending_goal": 4,
+          "success": 17,
+          "unknown": 0
+        },
+        "libero_goal_object": {
+          "goal_seen_no_finish": 4,
+          "n": 50,
+          "no_pick_after_report": 5,
+          "no_report": 20,
+          "other": 0,
+          "pending_goal": 4,
+          "success": 17,
+          "unknown": 0
+        },
+        "libero_goal_swap": {
+          "goal_seen_no_finish": 6,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 19,
+          "other": 2,
+          "pending_goal": 8,
+          "success": 13,
+          "unknown": 1
+        },
+        "libero_goal_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 2,
+          "no_report": 28,
+          "other": 0,
+          "pending_goal": 2,
+          "success": 18,
+          "unknown": 0
+        },
+        "libero_object_lan": {
+          "goal_seen_no_finish": 2,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 8,
+          "other": 1,
+          "pending_goal": 2,
+          "success": 37,
+          "unknown": 0
+        },
+        "libero_object_object": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 13,
+          "other": 0,
+          "pending_goal": 10,
+          "success": 27,
+          "unknown": 0
+        },
+        "libero_object_swap": {
+          "goal_seen_no_finish": 1,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 3,
+          "other": 0,
+          "pending_goal": 6,
+          "success": 40,
+          "unknown": 0
+        },
+        "libero_object_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 11,
+          "other": 2,
+          "pending_goal": 0,
+          "success": 37,
+          "unknown": 0
+        },
+        "libero_spatial_lan": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 2,
+          "other": 9,
+          "pending_goal": 5,
+          "success": 34,
+          "unknown": 0
+        },
+        "libero_spatial_object": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 4,
+          "other": 11,
+          "pending_goal": 3,
+          "success": 32,
+          "unknown": 0
+        },
+        "libero_spatial_swap": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 2,
+          "other": 5,
+          "pending_goal": 6,
+          "success": 37,
+          "unknown": 0
+        },
+        "libero_spatial_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 2,
+          "other": 0,
+          "pending_goal": 2,
+          "success": 46,
+          "unknown": 0
+        }
+      }
+    },
+    "text": {
+      "all": {
+        "goal_seen_no_finish": 21,
+        "n": 800,
+        "no_pick_after_report": 16,
+        "no_report": 164,
+        "other": 161,
+        "pending_goal": 109,
+        "success": 329,
+        "unknown": 0
+      },
+      "suites": {
+        "libero_10_lan": {
+          "goal_seen_no_finish": 4,
+          "n": 50,
+          "no_pick_after_report": 2,
+          "no_report": 7,
+          "other": 12,
+          "pending_goal": 21,
+          "success": 4,
+          "unknown": 0
+        },
+        "libero_10_object": {
+          "goal_seen_no_finish": 1,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 11,
+          "other": 11,
+          "pending_goal": 22,
+          "success": 4,
+          "unknown": 0
+        },
+        "libero_10_swap": {
+          "goal_seen_no_finish": 2,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 7,
+          "other": 11,
+          "pending_goal": 24,
+          "success": 6,
+          "unknown": 0
+        },
+        "libero_10_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 10,
+          "other": 12,
+          "pending_goal": 18,
+          "success": 9,
+          "unknown": 0
+        },
+        "libero_goal_lan": {
+          "goal_seen_no_finish": 2,
+          "n": 50,
+          "no_pick_after_report": 2,
+          "no_report": 20,
+          "other": 2,
+          "pending_goal": 6,
+          "success": 18,
+          "unknown": 0
+        },
+        "libero_goal_object": {
+          "goal_seen_no_finish": 6,
+          "n": 50,
+          "no_pick_after_report": 4,
+          "no_report": 16,
+          "other": 1,
+          "pending_goal": 3,
+          "success": 20,
+          "unknown": 0
+        },
+        "libero_goal_swap": {
+          "goal_seen_no_finish": 6,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 18,
+          "other": 6,
+          "pending_goal": 3,
+          "success": 16,
+          "unknown": 0
+        },
+        "libero_goal_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 3,
+          "no_report": 28,
+          "other": 1,
+          "pending_goal": 0,
+          "success": 18,
+          "unknown": 0
+        },
+        "libero_object_lan": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 8,
+          "other": 18,
+          "pending_goal": 0,
+          "success": 24,
+          "unknown": 0
+        },
+        "libero_object_object": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 13,
+          "other": 6,
+          "pending_goal": 5,
+          "success": 26,
+          "unknown": 0
+        },
+        "libero_object_swap": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 8,
+          "other": 17,
+          "pending_goal": 1,
+          "success": 24,
+          "unknown": 0
+        },
+        "libero_object_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 9,
+          "other": 11,
+          "pending_goal": 0,
+          "success": 30,
+          "unknown": 0
+        },
+        "libero_spatial_lan": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 3,
+          "other": 16,
+          "pending_goal": 2,
+          "success": 29,
+          "unknown": 0
+        },
+        "libero_spatial_object": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 3,
+          "other": 17,
+          "pending_goal": 2,
+          "success": 27,
+          "unknown": 0
+        },
+        "libero_spatial_swap": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 0,
+          "no_report": 1,
+          "other": 15,
+          "pending_goal": 2,
+          "success": 32,
+          "unknown": 0
+        },
+        "libero_spatial_task": {
+          "goal_seen_no_finish": 0,
+          "n": 50,
+          "no_pick_after_report": 1,
+          "no_report": 2,
+          "other": 5,
+          "pending_goal": 0,
+          "success": 42,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "qnew": {
+    "show": {
+      "all": {
+        "goal_seen_no_finish": 46,
+        "n": 960,
+        "no_pick_after_report": 40,
+        "no_report": 178,
+        "other": 65,
+        "pending_goal": 98,
+        "success": 527,
+        "unknown": 6
+      },
+      "suites": {
+        "libero_10": {
+          "goal_seen_no_finish": 18,
+          "n": 240,
+          "no_pick_after_report": 13,
+          "no_report": 47,
+          "other": 10,
+          "pending_goal": 81,
+          "success": 65,
+          "unknown": 6
+        },
+        "libero_goal": {
+          "goal_seen_no_finish": 27,
+          "n": 240,
+          "no_pick_after_report": 22,
+          "no_report": 66,
+          "other": 2,
+          "pending_goal": 10,
+          "success": 113,
+          "unknown": 0
+        },
+        "libero_object": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 2,
+          "no_report": 39,
+          "other": 29,
+          "pending_goal": 1,
+          "success": 169,
+          "unknown": 0
+        },
+        "libero_spatial": {
+          "goal_seen_no_finish": 1,
+          "n": 240,
+          "no_pick_after_report": 3,
+          "no_report": 26,
+          "other": 24,
+          "pending_goal": 6,
+          "success": 180,
+          "unknown": 0
+        }
+      }
+    },
+    "text": {
+      "all": {
+        "goal_seen_no_finish": 44,
+        "n": 960,
+        "no_pick_after_report": 46,
+        "no_report": 189,
+        "other": 148,
+        "pending_goal": 84,
+        "success": 446,
+        "unknown": 3
+      },
+      "suites": {
+        "libero_10": {
+          "goal_seen_no_finish": 18,
+          "n": 240,
+          "no_pick_after_report": 11,
+          "no_report": 54,
+          "other": 18,
+          "pending_goal": 73,
+          "success": 63,
+          "unknown": 3
+        },
+        "libero_goal": {
+          "goal_seen_no_finish": 25,
+          "n": 240,
+          "no_pick_after_report": 33,
+          "no_report": 67,
+          "other": 1,
+          "pending_goal": 7,
+          "success": 107,
+          "unknown": 0
+        },
+        "libero_object": {
+          "goal_seen_no_finish": 0,
+          "n": 240,
+          "no_pick_after_report": 1,
+          "no_report": 40,
+          "other": 89,
+          "pending_goal": 0,
+          "success": 110,
+          "unknown": 0
+        },
+        "libero_spatial": {
+          "goal_seen_no_finish": 1,
+          "n": 240,
+          "no_pick_after_report": 1,
+          "no_report": 28,
+          "other": 40,
+          "pending_goal": 4,
+          "success": 166,
+          "unknown": 0
+        }
+      }
+    }
+  }
+}

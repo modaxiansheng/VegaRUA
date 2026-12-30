@@ -1,0 +1,54 @@
+abl-1230: (1) which part of the revised interface makes candidate pictures useful, on Gemma 4; (2) does the revision raise the picture gain on Qwen. Written before any scored episode of either study. Frozen by tag.
+
+WHAT IS RUN: LIBERO, 40 tasks x state labels 50-73, the 960 frozen fresh starts (fresh_bank.zip) of gfix-1228. No training. Same tool, same budgets, same sampling seeds in every arm. All groups below are new runs.
+ Study 1 (g), Gemma 4: four interface versions x {text, show} = 192 groups of 40 = 7,680 episodes, versions and cells interleaved.
+  orig   the interface of gx29-1229 (original-Gemma/release), unchanged.
+  full   the revised interface of gfix-1228 (revised-Gemma/release), unchanged.
+  guide  orig with only the candidate paragraph of the guide changed (primitives.py): choose by the instruction; pass pose.grounding["candidates"][number-1], number being the place in that list; a refused action did not run; check every requested action before declaring success. The tool behaves as in orig: it refuses an ambiguous pose once, and the same call repeated goes ahead.
+  pause  full with the mechanism kept (motion pauses at an unresolved report, the unresolved pose is refused every time, candidates and skipped operations are returned, robo.candidate works) and the advice removed: from the guide, from next_step in the report (decision.py), and the reminder at finish (arms.py).
+ Study 2 (q), Qwen3.8-27B: orig x {text, show} = 48 groups = 1,920 episodes. Compared with the text and show runs of qfix-1229 (revised interface, same starts).
+SWITCHES: text P2_CHOICE=0; show P2_CHOICE_MODE=show; as in the parent runs.
+
+FIXED
+ Gemma: weights gemma4_q8_gguf (wan_gemma.sha256), P2_MODEL=gemma4. Qwen: weights gguf, BF16 (wan_gguf.sha256), P2_MODEL unset. Sampling from driver/paired.py. Context 131072 in every attempt.
+ Lanes: one card per run, two episodes at a time, general-v3 tools, duplex arm, P2_SPATIAL=1 P2_MOTION=1.
+ Code: one release with four sources, src_orig, src_full, src_guide, src_pause; the launcher copies one as src. The driver is that of both parents. Only driver/fixture.py differs between the parents: orig and guide use that of gx29, full and pause that of gfix. All differences: DIFF.txt.
+ Release digest (sha256 of its SHA256SUMS): d5bd0e7c0800c38e4db6e0d07dc4b0ea101ce9e21d10abcfa606aabb00b8e259
+ Parents: original-Gemma 01096d2ee23395f71b7ef9dc36bc5e18f3764caf2249c6af487262ac52d34432, revised-Gemma c3997ff2c8e56ecdb51986f1c9c1cbdb132000e75052fc532c9a45d78b789554, revised-Qwen cb235da8d6a8962e88d158bd10090b9fc904cc3ef0c34781256bffa17567dfaf.
+ Outside the release, pinned by the launcher and the report as in RULE_qfix.txt: wan_sim.sh, wan_sam.sh, llama/SHA256SUMS.
+ Checked before any score is read, for every run, new or old: its release, src/ and driver/ file by file against its version, model, lanes, tool, budgets, the two start pictures, sampling seed and step cap of each of its 40 starts against the frozen bank, one template in all runs of a study. On any difference the report refuses.
+
+OUTCOME: finish_success. For version v, U_v = show - text over all counted starts (960 if no state is left out).
+TEST: paired by start; exact two-sided sign flip of the summed differences of the 40 base tasks; 95% interval by resampling tasks (cause_report.test, doubt_report.sign_flip and interval, 10,000 draws).
+
+STUDY 1, PRIMARY: two contrasts, U_guide - U_orig and U_pause - U_orig, Holm over the two. One holds if its mean is > 0 and its Holm-adjusted p < .05.
+ guide holds: "the guide alone raises the picture gain"; if not: "not established for the guide alone".
+ pause holds: "the pause and report alone raise the picture gain"; if not: "not established for the pause and report alone".
+ Both hold: "each suffices". Neither: "no single part was shown to suffice". Never "no effect".
+ Beside them, deciding nothing: U_full - U_orig, U_full - U_guide, U_full - U_pause; U of every version; the solved count of every arm; show_v - show_orig and text_v - text_orig; solved_within_budget; counts per suite and per task; per start, how often the new and the finished runs of orig (gx29-1229) and of full (gfix-1228) disagree.
+STUDY 2, PRIMARY, separate from study 1: U_revised (qfix-1229) - U_orig on Qwen. It holds if the mean is > 0 and p < .05: "the revision raises the picture gain on Qwen"; if not: "not established on Qwen".
+ The report writes the sentences itself; nobody words them afterwards.
+
+READ ONCE EACH: 'abl_report.py g' and 'abl_report.py q' each refuse until all groups of their study are complete, write abl_1230/RESULT_abl_g.json or RESULT_abl_q.json, and refuse when that file exists. The two may be read at different times. No look at scores before, no extension after. --check reads no score.
+ A group is complete when an attempt is valid or when three have failed. No pilot folder is renamed, moved or deleted; the report refuses set-aside pilots.
+
+FAILED GROUPS
+ As in RULE_qfix.txt: an attempt is a pilot; it is valid when the runner ended with exit code 0, its starts had the frozen pictures and the frozen report's reader takes it. An invalid group is repeated whole as NAME-r2, then NAME-r3, same seeds, same context, never resumed. The lowest-numbered valid attempt counts. No fourth attempt. Failed attempts are listed with their reasons. Fixtures are no attempts; after five failed fixtures of a name the launcher stops and somebody looks.
+ Other than there: a group with no valid attempt after three does not void the study. Its whole state label is left out of all arms of that study, finished runs included, and is named. At most 2 state labels may go in a study. With more, the result is "not completed" and no score is read.
+ Known when this was written: context overflows happened in 4 of 124 Qwen attempts, always from the same few starts. On Gemma one attempt of the finished text and show runs failed in the same way (gx29-1229, state 58, show).
+ A card does not stop at a run whose every invalid episode outgrew the context (launch.sh exit code 6); the repeat is taken by whichever card comes by. It stops at any other failure.
+ Before any pool job of a study: one pilot of that study by hand, with exit code 0. It is one of the study's groups and counts as such.
+ Stop: the file abl_1230/STOP or runs/STOP.
+
+LIMITS stated in advance
+ The revised interface (full) was designed on Gemma traces of the same tasks at other resets. guide and pause are cut out of it.
+ Study 2's revised arm was read before this rule was written, and it is not concurrent with the new orig arm: it ran on another day.
+ The finished runs of orig and full on Gemma were read before too. They decide nothing here.
+ One benchmark family. The starts are resets of the same 40 base tasks, not new tasks.
+ guide and pause are not a full factorial split of the revision: the pause version still says how a candidate is passed, that a refused action did not run, and repeats the instruction beside the candidates, and its refusals still tell the model to choose a candidate from the report or refine the description. All of these are part of the mechanism.
+ In orig and guide the report numbers no candidates under text; under show the pictures do. In pause and full the report numbers them under both. The guide text defines the number by the place in the list, which holds everywhere.
+ pause and full also leave out a hint that orig and guide add to the report under show when no picture question fits ("say where it is in the instruction's own words, or not at all"). It was seen in 10 of the 960 finished show episodes of gx29-1229 and in none under text.
+ All four versions keep the host's own visual check at the first finish with success (it is in both parents). Only the reminder about a refused action is off in pause.
+ Leaving out a state label because a group outgrew the context is a selection by technical failure; it falls on all arms alike.
+ A repeat is another draw, not a replay.
+RELEASE: abl_1230 (0 scored episodes so far).

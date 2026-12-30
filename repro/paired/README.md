@@ -1,6 +1,6 @@
 # Same-start comparison for Gemma 4
 
-The question is whether adding a numbered scene and crops changes task success more with the revised interface. The follow-up uses exactly the 960 saved initial conditions of the earlier revised evaluation. It adds 3,840 original-interface episodes and reuses 3,840 revised episodes without rerunning them. The two batches were scheduled separately. The original interface was tested on these starts only after the revised results were known. The [dated protocol](protocol.md) records the order and the estimands. Its SHA-256 is checked by the accounting script. This record is internal and carries no external timestamp certification.
+The question is whether adding a numbered scene and crops changes task success more with the revised interface. The follow-up uses exactly the 960 saved initial conditions of the earlier revised evaluation. It adds 3,840 original-interface episodes and reuses 3,840 revised episodes without rerunning them. The two batches were scheduled separately. The original interface was tested on these starts only after the revised results were known. The [dated protocol](protocol.md) records the order and the estimands. For anonymous review we omitted the location in its heading. The plan below the heading is unchanged. The accounting script checks the digest of this copy. This record is internal and carries no external timestamp certification.
 
 ## Run the analysis
 
@@ -15,6 +15,7 @@ python3 -IB paired/tasks.py
 python3 -IB paired/diagnostics.py
 python3 -IB paired/accounting.py
 python3 -IB paired/timing_split.py
+python3 -IB paired/conditions.py
 python3 -B paired/figures.py plots
 ~~~
 
@@ -48,3 +49,12 @@ The optional [extractor](extract.py) checks separately held original log directo
 - **independent.py** uses an independent row reader, integer contrast vectors, exact convolution over task totals and a second bootstrap implementation. It checks the two planned contrasts and two selection checks, both with and without the four affected reset labels.
 
 The paper reports the full comparison and adverse cases. The analyses cannot separate individual components of the execution rule, random batching effects or the impact of a single first pick on later task success.
+
+## Where does the image gain occur?
+
+`python3 -IB paired/conditions.py` checks the two Gemma interfaces and revised Qwen on the existing Fresh resets. Its rows for the task, ambiguity, target and linkage tables can be printed with `--tex tasks`, `--tex split`, `--tex picks` and `--tex links`. The checks use strict completion. No row is added to an experiment.
+
+* The ordinary Gemma interaction is the difference of two image gains on each reset. Under switched recommendations the same arithmetic also captures changes in later decisions. For their exploratory average, both recommendations share a start and task. Each resample retains the two outcomes together.
+* The paired split uses the union of ambiguity reports in ordinary text and show within each study. The pick table uses each arm's own events. After an ambiguity, the first accepted target may be a remaining goal, an identified non-goal or unknown. Acceptance does not confirm a lift. The partitions depend on behavior. They provide neither a prespecified subgroup test nor evidence of mediation.
+* For the exploratory comparison of the two revised models, estimate B on the intersection of their four-condition matched starts, then compare the within-start contributions. Each model initially uses its own ordered object pair. The stricter check retains identical pairs across all eight trajectories. The all-start Gemma sensitivity check uses a separate indicator in each trajectory, zero if the event is absent.
+* Exact tests count the two-sided tail of signed task totals by integer convolution. Task intervals use 10,000 whole-task resamples, seed 0, with the pooled ratio in each resample. No cross-model comparison changes the original Qwen decision. The raw and released versions of the study plan have not been rewritten to include these additional diagnostics.

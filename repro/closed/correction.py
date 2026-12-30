@@ -7,6 +7,10 @@ sys.path.insert(0,str(here))
 import audit as a
 def study(name):
     t=a.load(here/(name+'.jsonl.gz'),name)
+    return summarize_table(t)
+
+
+def summarize_table(t):
     keys=sorted(t['text'])
     primary=a.matched(t,keys)
     others=sorted(set(keys)-set(primary))

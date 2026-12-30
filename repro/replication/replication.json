@@ -1,0 +1,2980 @@
+{
+  "model": "Qwen3.8-27B",
+  "groups": 120,
+  "attempts": 124,
+  "accepted_attempts": {
+    "1": 117,
+    "2": 2,
+    "3": 1
+  },
+  "decision": {
+    "A": true,
+    "B": false,
+    "replicates": false,
+    "missing_pick_check": false,
+    "supplementary_C": true
+  },
+  "main": {
+    "states": [
+      50,
+      73
+    ],
+    "episodes": 4800,
+    "cells": {
+      "text": {
+        "solved": 446,
+        "doubt": 518,
+        "picked": 455,
+        "linked": 387,
+        "skipped": 32,
+        "n": 960,
+        "right": 294,
+        "means": {
+          "steps": 220.8333,
+          "requests": 10.2719,
+          "input_tokens": 225128.9354,
+          "output_tokens": 901.6177,
+          "policy_wall_s": 76.1473,
+          "total_tokens": 226030.5531
+        },
+        "totals": {
+          "steps": 212000,
+          "requests": 9861,
+          "input_tokens": 216123778,
+          "output_tokens": 865553,
+          "policy_wall_s": 73101.4475,
+          "total_tokens": 216989331
+        },
+        "solved_ever": 490
+      },
+      "text_moved": {
+        "solved": 446,
+        "doubt": 525,
+        "picked": 460,
+        "linked": 379,
+        "skipped": 36,
+        "n": 960,
+        "right": 317,
+        "means": {
+          "steps": 222.9573,
+          "requests": 11.0479,
+          "input_tokens": 254839.3896,
+          "output_tokens": 998.6979,
+          "policy_wall_s": 76.18,
+          "total_tokens": 255838.0875
+        },
+        "totals": {
+          "steps": 214039,
+          "requests": 10606,
+          "input_tokens": 244645814,
+          "output_tokens": 958750,
+          "policy_wall_s": 73132.8139,
+          "total_tokens": 245604564
+        },
+        "solved_ever": 488
+      },
+      "show": {
+        "solved": 527,
+        "doubt": 525,
+        "picked": 460,
+        "linked": 394,
+        "skipped": 38,
+        "n": 960,
+        "right": 387,
+        "means": {
+          "steps": 220.0958,
+          "requests": 9.1635,
+          "input_tokens": 206454.201,
+          "output_tokens": 879.1531,
+          "policy_wall_s": 68.4131,
+          "total_tokens": 207333.3542
+        },
+        "totals": {
+          "steps": 211292,
+          "requests": 8797,
+          "input_tokens": 198196033,
+          "output_tokens": 843987,
+          "policy_wall_s": 65676.5829,
+          "total_tokens": 199040020
+        },
+        "solved_ever": 573
+      },
+      "show_moved": {
+        "solved": 533,
+        "doubt": 529,
+        "picked": 470,
+        "linked": 395,
+        "skipped": 28,
+        "n": 960,
+        "right": 414,
+        "means": {
+          "steps": 219.4469,
+          "requests": 9.1062,
+          "input_tokens": 202248.1063,
+          "output_tokens": 820.9729,
+          "policy_wall_s": 67.9711,
+          "total_tokens": 203069.0792
+        },
+        "totals": {
+          "steps": 210669,
+          "requests": 8742,
+          "input_tokens": 194158182,
+          "output_tokens": 788134,
+          "policy_wall_s": 65252.2119,
+          "total_tokens": 194946316
+        },
+        "solved_ever": 582
+      },
+      "text_warn": {
+        "solved": 451,
+        "doubt": 518,
+        "picked": 453,
+        "linked": 382,
+        "skipped": 36,
+        "n": 960,
+        "right": 302,
+        "means": {
+          "steps": 220.7198,
+          "requests": 10.6562,
+          "input_tokens": 245688.6427,
+          "output_tokens": 1055.2073,
+          "policy_wall_s": 77.2047,
+          "total_tokens": 246743.85
+        },
+        "totals": {
+          "steps": 211891,
+          "requests": 10230,
+          "input_tokens": 235861097,
+          "output_tokens": 1012999,
+          "policy_wall_s": 74116.5361,
+          "total_tokens": 236874096
+        },
+        "solved_ever": 500
+      }
+    },
+    "pairs": {
+      "show_moved - text_moved": {
+        "right": {
+          "n": 443,
+          "tasks": 29,
+          "a": 391,
+          "b": 304,
+          "diff": 0.1964,
+          "ci95": [
+            0.0756,
+            0.321
+          ],
+          "p": 0.00592
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 533,
+          "b": 446,
+          "diff": 0.0906,
+          "ci95": [
+            0.0333,
+            0.1552
+          ],
+          "p": 0.00381
+        }
+      },
+      "show - text": {
+        "right": {
+          "n": 436,
+          "tasks": 29,
+          "a": 369,
+          "b": 280,
+          "diff": 0.2041,
+          "ci95": [
+            0.1108,
+            0.2966
+          ],
+          "p": 0.00045
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 527,
+          "b": 446,
+          "diff": 0.0844,
+          "ci95": [
+            0.0375,
+            0.1344
+          ],
+          "p": 0.00117
+        }
+      },
+      "text_moved - text": {
+        "right": {
+          "n": 431,
+          "tasks": 29,
+          "a": 296,
+          "b": 275,
+          "diff": 0.0487,
+          "ci95": [
+            -0.0865,
+            0.1828
+          ],
+          "p": 0.5237
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 446,
+          "b": 446,
+          "diff": 0.0,
+          "ci95": [
+            -0.0615,
+            0.0635
+          ],
+          "p": 1.0
+        }
+      },
+      "show_moved - show": {
+        "right": {
+          "n": 443,
+          "tasks": 29,
+          "a": 392,
+          "b": 373,
+          "diff": 0.0429,
+          "ci95": [
+            -0.0046,
+            0.0928
+          ],
+          "p": 0.14746
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 533,
+          "b": 527,
+          "diff": 0.0063,
+          "ci95": [
+            -0.0177,
+            0.0333
+          ],
+          "p": 0.71192
+        }
+      },
+      "text_warn - text": {
+        "right": {
+          "n": 431,
+          "tasks": 29,
+          "a": 285,
+          "b": 273,
+          "diff": 0.0278,
+          "ci95": [
+            -0.0139,
+            0.0686
+          ],
+          "p": 0.26501
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 451,
+          "b": 446,
+          "diff": 0.0052,
+          "ci95": [
+            -0.0187,
+            0.0312
+          ],
+          "p": 0.7543
+        }
+      },
+      "show - text_warn": {
+        "right": {
+          "n": 435,
+          "tasks": 29,
+          "a": 368,
+          "b": 290,
+          "diff": 0.1793,
+          "ci95": [
+            0.0857,
+            0.2738
+          ],
+          "p": 0.00131
+        },
+        "solved": {
+          "n": 960,
+          "tasks": 40,
+          "a": 527,
+          "b": 451,
+          "diff": 0.0792,
+          "ci95": [
+            0.0417,
+            0.1187
+          ],
+          "p": 0.00033
+        }
+      }
+    },
+    "normal": {
+      "cells": {
+        "show": {
+          "solved": 527,
+          "doubt": 525,
+          "picked": 460,
+          "linked": 394,
+          "skipped": 38,
+          "n": 960,
+          "right": 387,
+          "means": {
+            "steps": 220.0958,
+            "requests": 9.1635,
+            "input_tokens": 206454.201,
+            "output_tokens": 879.1531,
+            "policy_wall_s": 68.4131,
+            "total_tokens": 207333.3542
+          },
+          "totals": {
+            "steps": 211292,
+            "requests": 8797,
+            "input_tokens": 198196033,
+            "output_tokens": 843987,
+            "policy_wall_s": 65676.5829,
+            "total_tokens": 199040020
+          },
+          "solved_ever": 573
+        },
+        "text": {
+          "solved": 446,
+          "doubt": 518,
+          "picked": 455,
+          "linked": 387,
+          "skipped": 32,
+          "n": 960,
+          "right": 294,
+          "means": {
+            "steps": 220.8333,
+            "requests": 10.2719,
+            "input_tokens": 225128.9354,
+            "output_tokens": 901.6177,
+            "policy_wall_s": 76.1473,
+            "total_tokens": 226030.5531
+          },
+          "totals": {
+            "steps": 212000,
+            "requests": 9861,
+            "input_tokens": 216123778,
+            "output_tokens": 865553,
+            "policy_wall_s": 73101.4475,
+            "total_tokens": 216989331
+          },
+          "solved_ever": 490
+        }
+      },
+      "solved": {
+        "n": 960,
+        "tasks": 40,
+        "a": 527,
+        "b": 446,
+        "diff": 0.0844,
+        "ci95": [
+          0.0375,
+          0.1344
+        ],
+        "p": 0.00117
+      },
+      "discordance": {
+        "show_only": 123,
+        "text_only": 42,
+        "both": 404,
+        "neither": 391
+      },
+      "right": {
+        "n": 436,
+        "tasks": 29,
+        "a": 369,
+        "b": 280,
+        "diff": 0.2041,
+        "ci95": [
+          0.1108,
+          0.2966
+        ],
+        "p": 0.00045
+      },
+      "solved_ever": {
+        "n": 960,
+        "tasks": 40,
+        "a": 573,
+        "b": 490,
+        "diff": 0.0865,
+        "ci95": [
+          0.0365,
+          0.1396
+        ],
+        "p": 0.00185
+      }
+    },
+    "by_suite": {
+      "libero_spatial": {
+        "cells": {
+          "show": {
+            "solved": 180,
+            "doubt": 127,
+            "picked": 123,
+            "linked": 121,
+            "skipped": 6,
+            "n": 240,
+            "right": 99,
+            "means": {
+              "steps": 136.2167,
+              "requests": 4.5167,
+              "input_tokens": 66705.8333,
+              "output_tokens": 344.475,
+              "policy_wall_s": 35.0901,
+              "total_tokens": 67050.3083
+            },
+            "totals": {
+              "steps": 32692,
+              "requests": 1084,
+              "input_tokens": 16009400,
+              "output_tokens": 82674,
+              "policy_wall_s": 8421.6198,
+              "total_tokens": 16092074
+            },
+            "solved_ever": 181
+          },
+          "text": {
+            "solved": 166,
+            "doubt": 125,
+            "picked": 123,
+            "linked": 122,
+            "skipped": 5,
+            "n": 240,
+            "right": 83,
+            "means": {
+              "steps": 136.05,
+              "requests": 4.7,
+              "input_tokens": 63581.7208,
+              "output_tokens": 348.575,
+              "policy_wall_s": 33.6278,
+              "total_tokens": 63930.2958
+            },
+            "totals": {
+              "steps": 32652,
+              "requests": 1128,
+              "input_tokens": 15259613,
+              "output_tokens": 83658,
+              "policy_wall_s": 8070.6807,
+              "total_tokens": 15343271
+            },
+            "solved_ever": 167
+          }
+        },
+        "solved": {
+          "n": 240,
+          "tasks": 10,
+          "a": 180,
+          "b": 166,
+          "diff": 0.0583,
+          "ci95": [
+            -0.0167,
+            0.1417
+          ],
+          "p": 0.26562
+        },
+        "discordance": {
+          "show_only": 23,
+          "text_only": 9,
+          "both": 157,
+          "neither": 51
+        },
+        "right": {
+          "n": 121,
+          "tasks": 8,
+          "a": 98,
+          "b": 83,
+          "diff": 0.124,
+          "ci95": [
+            -0.0404,
+            0.2794
+          ],
+          "p": 0.26562
+        }
+      },
+      "libero_object": {
+        "cells": {
+          "show": {
+            "solved": 169,
+            "doubt": 168,
+            "picked": 163,
+            "linked": 163,
+            "skipped": 3,
+            "n": 240,
+            "right": 134,
+            "means": {
+              "steps": 135.7375,
+              "requests": 5.2458,
+              "input_tokens": 110354.1042,
+              "output_tokens": 416.6917,
+              "policy_wall_s": 39.9868,
+              "total_tokens": 110770.7958
+            },
+            "totals": {
+              "steps": 32577,
+              "requests": 1259,
+              "input_tokens": 26484985,
+              "output_tokens": 100006,
+              "policy_wall_s": 9596.8338,
+              "total_tokens": 26584991
+            },
+            "solved_ever": 169
+          },
+          "text": {
+            "solved": 110,
+            "doubt": 169,
+            "picked": 166,
+            "linked": 157,
+            "skipped": 3,
+            "n": 240,
+            "right": 69,
+            "means": {
+              "steps": 148.3625,
+              "requests": 7.1292,
+              "input_tokens": 138228.9625,
+              "output_tokens": 519.5708,
+              "policy_wall_s": 45.12,
+              "total_tokens": 138748.5333
+            },
+            "totals": {
+              "steps": 35607,
+              "requests": 1711,
+              "input_tokens": 33174951,
+              "output_tokens": 124697,
+              "policy_wall_s": 10828.7905,
+              "total_tokens": 33299648
+            },
+            "solved_ever": 110
+          }
+        },
+        "solved": {
+          "n": 240,
+          "tasks": 10,
+          "a": 169,
+          "b": 110,
+          "diff": 0.2458,
+          "ci95": [
+            0.1333,
+            0.3542
+          ],
+          "p": 0.00781
+        },
+        "discordance": {
+          "show_only": 68,
+          "text_only": 9,
+          "both": 101,
+          "neither": 62
+        },
+        "right": {
+          "n": 160,
+          "tasks": 9,
+          "a": 132,
+          "b": 66,
+          "diff": 0.4125,
+          "ci95": [
+            0.2857,
+            0.5419
+          ],
+          "p": 0.00781
+        }
+      },
+      "libero_goal": {
+        "cells": {
+          "show": {
+            "solved": 113,
+            "doubt": 53,
+            "picked": 13,
+            "linked": 5,
+            "skipped": 3,
+            "n": 240,
+            "right": 11,
+            "means": {
+              "steps": 212.1375,
+              "requests": 10.625,
+              "input_tokens": 232973.5875,
+              "output_tokens": 1039.8625,
+              "policy_wall_s": 76.4068,
+              "total_tokens": 234013.45
+            },
+            "totals": {
+              "steps": 50913,
+              "requests": 2550,
+              "input_tokens": 55913661,
+              "output_tokens": 249567,
+              "policy_wall_s": 18337.6237,
+              "total_tokens": 56163228
+            },
+            "solved_ever": 140
+          },
+          "text": {
+            "solved": 107,
+            "doubt": 54,
+            "picked": 9,
+            "linked": 5,
+            "skipped": 2,
+            "n": 240,
+            "right": 8,
+            "means": {
+              "steps": 211.5167,
+              "requests": 11.4917,
+              "input_tokens": 235888.1458,
+              "output_tokens": 1007.1,
+              "policy_wall_s": 86.862,
+              "total_tokens": 236895.2458
+            },
+            "totals": {
+              "steps": 50764,
+              "requests": 2758,
+              "input_tokens": 56613155,
+              "output_tokens": 241704,
+              "policy_wall_s": 20846.8866,
+              "total_tokens": 56854859
+            },
+            "solved_ever": 132
+          }
+        },
+        "solved": {
+          "n": 240,
+          "tasks": 10,
+          "a": 113,
+          "b": 107,
+          "diff": 0.025,
+          "ci95": [
+            -0.0167,
+            0.0792
+          ],
+          "p": 0.625
+        },
+        "discordance": {
+          "show_only": 13,
+          "text_only": 7,
+          "both": 100,
+          "neither": 120
+        },
+        "right": {
+          "n": 8,
+          "tasks": 3,
+          "a": 7,
+          "b": 7,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "libero_10": {
+        "cells": {
+          "show": {
+            "solved": 65,
+            "doubt": 177,
+            "picked": 161,
+            "linked": 105,
+            "skipped": 26,
+            "n": 240,
+            "right": 143,
+            "means": {
+              "steps": 396.2917,
+              "requests": 16.2667,
+              "input_tokens": 415783.2792,
+              "output_tokens": 1715.5833,
+              "policy_wall_s": 122.1688,
+              "total_tokens": 417498.8625
+            },
+            "totals": {
+              "steps": 95110,
+              "requests": 3904,
+              "input_tokens": 99787987,
+              "output_tokens": 411740,
+              "policy_wall_s": 29320.5057,
+              "total_tokens": 100199727
+            },
+            "solved_ever": 83
+          },
+          "text": {
+            "solved": 63,
+            "doubt": 170,
+            "picked": 157,
+            "linked": 103,
+            "skipped": 22,
+            "n": 240,
+            "right": 134,
+            "means": {
+              "steps": 387.4042,
+              "requests": 17.7667,
+              "input_tokens": 462816.9125,
+              "output_tokens": 1731.225,
+              "policy_wall_s": 138.9795,
+              "total_tokens": 464548.1375
+            },
+            "totals": {
+              "steps": 92977,
+              "requests": 4264,
+              "input_tokens": 111076059,
+              "output_tokens": 415494,
+              "policy_wall_s": 33355.0897,
+              "total_tokens": 111491553
+            },
+            "solved_ever": 81
+          }
+        },
+        "solved": {
+          "n": 240,
+          "tasks": 10,
+          "a": 65,
+          "b": 63,
+          "diff": 0.0083,
+          "ci95": [
+            -0.0375,
+            0.0542
+          ],
+          "p": 0.85938
+        },
+        "discordance": {
+          "show_only": 19,
+          "text_only": 17,
+          "both": 46,
+          "neither": 158
+        },
+        "right": {
+          "n": 147,
+          "tasks": 9,
+          "a": 132,
+          "b": 124,
+          "diff": 0.0544,
+          "ci95": [
+            0.0134,
+            0.0993
+          ],
+          "p": 0.125
+        }
+      }
+    },
+    "primary": {
+      "n": 242,
+      "tasks": 16,
+      "picks": {
+        "text": {
+          "first": 138,
+          "second": 90,
+          "other": 14
+        },
+        "text_moved": {
+          "second": 165,
+          "first": 68,
+          "other": 9
+        },
+        "show": {
+          "first": 126,
+          "second": 109,
+          "other": 7
+        },
+        "show_moved": {
+          "second": 144,
+          "first": 92,
+          "other": 6
+        }
+      },
+      "from_a_doubt": {
+        "text": 221,
+        "text_moved": 218,
+        "show": 227,
+        "show_moved": 221
+      },
+      "text_effect": {
+        "mean": 0.3099,
+        "ci95": [
+          0.1298,
+          0.5038
+        ],
+        "p": 0.00482
+      },
+      "show_effect": {
+        "mean": 0.1446,
+        "ci95": [
+          0.0656,
+          0.2437
+        ],
+        "p": 0.00195
+      },
+      "text_minus_show": {
+        "mean": 0.1653,
+        "ci95": [
+          -0.0043,
+          0.3509
+        ],
+        "p": 0.12433
+      }
+    },
+    "steers": true,
+    "weakens": false,
+    "sensitivity_B": {
+      "tasks": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero": 1,
+      "equal_task": {
+        "mean": 0.113198,
+        "p": 0.23522949
+      },
+      "leave_one_task_out_range": [
+        0.091324,
+        0.193694
+      ],
+      "leave_one_task_out": {
+        "libero_10/0": 0.168889,
+        "libero_10/1": 0.181034,
+        "libero_10/2": 0.163717,
+        "libero_10/4": 0.155844,
+        "libero_10/7": 0.193694,
+        "libero_10/8": 0.168103,
+        "libero_object/0": 0.177489,
+        "libero_object/1": 0.182222,
+        "libero_object/2": 0.191489,
+        "libero_object/3": 0.186364,
+        "libero_object/4": 0.171171,
+        "libero_object/6": 0.131818,
+        "libero_spatial/0": 0.155251,
+        "libero_spatial/1": 0.091324,
+        "libero_spatial/3": 0.153191,
+        "libero_spatial/5": 0.169492
+      },
+      "task_totals": {
+        "libero_10/0": {
+          "sum": 2,
+          "n": 17
+        },
+        "libero_10/1": {
+          "sum": -2,
+          "n": 10
+        },
+        "libero_10/2": {
+          "sum": 3,
+          "n": 16
+        },
+        "libero_10/4": {
+          "sum": 4,
+          "n": 11
+        },
+        "libero_10/7": {
+          "sum": -3,
+          "n": 20
+        },
+        "libero_10/8": {
+          "sum": 1,
+          "n": 10
+        },
+        "libero_object/0": {
+          "sum": -1,
+          "n": 11
+        },
+        "libero_object/1": {
+          "sum": -1,
+          "n": 17
+        },
+        "libero_object/2": {
+          "sum": -5,
+          "n": 7
+        },
+        "libero_object/3": {
+          "sum": -1,
+          "n": 22
+        },
+        "libero_object/4": {
+          "sum": 2,
+          "n": 20
+        },
+        "libero_object/6": {
+          "sum": 11,
+          "n": 22
+        },
+        "libero_spatial/0": {
+          "sum": 6,
+          "n": 23
+        },
+        "libero_spatial/1": {
+          "sum": 20,
+          "n": 23
+        },
+        "libero_spatial/3": {
+          "sum": 4,
+          "n": 7
+        },
+        "libero_spatial/5": {
+          "sum": 0,
+          "n": 6
+        }
+      }
+    },
+    "every_doubt": {
+      "n": 247,
+      "tasks": 17,
+      "picks": {
+        "text": {
+          "first": 139,
+          "second": 92,
+          "other": 14,
+          "no pick": 2
+        },
+        "text_moved": {
+          "second": 165,
+          "first": 68,
+          "other": 9,
+          "no pick": 5
+        },
+        "show": {
+          "first": 128,
+          "second": 110,
+          "other": 8,
+          "no pick": 1
+        },
+        "show_moved": {
+          "second": 145,
+          "first": 95,
+          "other": 6,
+          "no pick": 1
+        }
+      },
+      "from_a_doubt": {
+        "text": 224,
+        "text_moved": 218,
+        "show": 231,
+        "show_moved": 224
+      },
+      "text_effect": {
+        "mean": 0.2955,
+        "ci95": [
+          0.1107,
+          0.4864
+        ],
+        "p": 0.00705
+      },
+      "show_effect": {
+        "mean": 0.1417,
+        "ci95": [
+          0.0643,
+          0.2404
+        ],
+        "p": 0.00195
+      },
+      "text_minus_show": {
+        "mean": 0.1538,
+        "ci95": [
+          -0.0168,
+          0.3348
+        ],
+        "p": 0.15656
+      }
+    },
+    "by_right_object": {
+      "first_right": {
+        "n": 64,
+        "tasks": 7,
+        "picks": {
+          "text": {
+            "second": 23,
+            "first": 39,
+            "other": 2
+          },
+          "text_moved": {
+            "second": 43,
+            "first": 21
+          },
+          "show": {
+            "first": 59,
+            "second": 5
+          },
+          "show_moved": {
+            "first": 54,
+            "second": 10
+          }
+        },
+        "from_a_doubt": {
+          "text": 60,
+          "text_moved": 61,
+          "show": 63,
+          "show_moved": 62
+        },
+        "text_effect": {
+          "mean": 0.3125,
+          "ci95": [
+            -0.1186,
+            0.6812
+          ],
+          "p": 0.5
+        },
+        "show_effect": {
+          "mean": 0.0781,
+          "ci95": [
+            0.0095,
+            0.25
+          ],
+          "p": 0.25
+        },
+        "text_minus_show": {
+          "mean": 0.2344,
+          "ci95": [
+            -0.3137,
+            0.6364
+          ],
+          "p": 0.75
+        }
+      },
+      "second_right": {
+        "n": 113,
+        "tasks": 9,
+        "picks": {
+          "text": {
+            "second": 47,
+            "first": 64,
+            "other": 2
+          },
+          "text_moved": {
+            "first": 28,
+            "second": 83,
+            "other": 2
+          },
+          "show": {
+            "second": 88,
+            "first": 25
+          },
+          "show_moved": {
+            "second": 107,
+            "first": 6
+          }
+        },
+        "from_a_doubt": {
+          "text": 112,
+          "text_moved": 111,
+          "show": 113,
+          "show_moved": 111
+        },
+        "text_effect": {
+          "mean": 0.3186,
+          "ci95": [
+            0.0676,
+            0.6018
+          ],
+          "p": 0.06641
+        },
+        "show_effect": {
+          "mean": 0.1681,
+          "ci95": [
+            0.0449,
+            0.2949
+          ],
+          "p": 0.125
+        },
+        "text_minus_show": {
+          "mean": 0.1504,
+          "ci95": [
+            -0.0465,
+            0.3535
+          ],
+          "p": 0.29297
+        }
+      },
+      "neither": {
+        "n": 3,
+        "tasks": 2,
+        "picks": {
+          "text": {
+            "second": 2,
+            "other": 1
+          },
+          "text_moved": {
+            "second": 2,
+            "other": 1
+          },
+          "show": {
+            "first": 1,
+            "other": 1,
+            "second": 1
+          },
+          "show_moved": {
+            "first": 1,
+            "other": 1,
+            "second": 1
+          }
+        },
+        "from_a_doubt": {
+          "text": 3,
+          "text_moved": 2,
+          "show": 3,
+          "show_moved": 3
+        },
+        "text_effect": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "show_effect": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "text_minus_show": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "both": {
+        "n": 62,
+        "tasks": 5,
+        "picks": {
+          "text": {
+            "first": 35,
+            "other": 9,
+            "second": 18
+          },
+          "text_moved": {
+            "second": 37,
+            "first": 19,
+            "other": 6
+          },
+          "show": {
+            "first": 41,
+            "second": 15,
+            "other": 6
+          },
+          "show_moved": {
+            "second": 26,
+            "other": 5,
+            "first": 31
+          }
+        },
+        "from_a_doubt": {
+          "text": 46,
+          "text_moved": 44,
+          "show": 48,
+          "show_moved": 45
+        },
+        "text_effect": {
+          "mean": 0.3065,
+          "ci95": [
+            0.0962,
+            0.5439
+          ],
+          "p": 0.125
+        },
+        "show_effect": {
+          "mean": 0.1774,
+          "ci95": [
+            0.0156,
+            0.4314
+          ],
+          "p": 0.25
+        },
+        "text_minus_show": {
+          "mean": 0.129,
+          "ci95": [
+            -0.0333,
+            0.2642
+          ],
+          "p": 0.25
+        }
+      }
+    },
+    "warning": {
+      "n": 257,
+      "right": {
+        "show": 216,
+        "text_warn": 166
+      },
+      "show_minus_warning": {
+        "mean": 0.1946,
+        "ci95": [
+          0.0791,
+          0.316
+        ],
+        "p": 0.01123
+      }
+    },
+    "warning_tasks": 16,
+    "beats_the_warning": true
+  },
+  "completion_by_task": {
+    "text_and_show": {
+      "libero_10/0": [
+        1,
+        1
+      ],
+      "libero_10/1": [
+        11,
+        9
+      ],
+      "libero_10/2": [
+        5,
+        8
+      ],
+      "libero_10/3": [
+        1,
+        0
+      ],
+      "libero_10/4": [
+        22,
+        23
+      ],
+      "libero_10/5": [
+        0,
+        0
+      ],
+      "libero_10/6": [
+        1,
+        2
+      ],
+      "libero_10/7": [
+        17,
+        20
+      ],
+      "libero_10/8": [
+        5,
+        2
+      ],
+      "libero_10/9": [
+        0,
+        0
+      ],
+      "libero_goal/0": [
+        0,
+        0
+      ],
+      "libero_goal/1": [
+        20,
+        20
+      ],
+      "libero_goal/2": [
+        17,
+        19
+      ],
+      "libero_goal/3": [
+        0,
+        0
+      ],
+      "libero_goal/4": [
+        18,
+        17
+      ],
+      "libero_goal/5": [
+        0,
+        0
+      ],
+      "libero_goal/6": [
+        23,
+        22
+      ],
+      "libero_goal/7": [
+        11,
+        17
+      ],
+      "libero_goal/8": [
+        17,
+        17
+      ],
+      "libero_goal/9": [
+        1,
+        1
+      ],
+      "libero_object/0": [
+        5,
+        7
+      ],
+      "libero_object/1": [
+        13,
+        23
+      ],
+      "libero_object/2": [
+        20,
+        23
+      ],
+      "libero_object/3": [
+        14,
+        24
+      ],
+      "libero_object/4": [
+        5,
+        15
+      ],
+      "libero_object/5": [
+        0,
+        0
+      ],
+      "libero_object/6": [
+        3,
+        15
+      ],
+      "libero_object/7": [
+        16,
+        23
+      ],
+      "libero_object/8": [
+        15,
+        15
+      ],
+      "libero_object/9": [
+        19,
+        24
+      ],
+      "libero_spatial/0": [
+        15,
+        23
+      ],
+      "libero_spatial/1": [
+        21,
+        24
+      ],
+      "libero_spatial/2": [
+        23,
+        24
+      ],
+      "libero_spatial/3": [
+        22,
+        19
+      ],
+      "libero_spatial/4": [
+        8,
+        5
+      ],
+      "libero_spatial/5": [
+        1,
+        3
+      ],
+      "libero_spatial/6": [
+        18,
+        18
+      ],
+      "libero_spatial/7": [
+        21,
+        24
+      ],
+      "libero_spatial/8": [
+        23,
+        23
+      ],
+      "libero_spatial/9": [
+        14,
+        17
+      ]
+    },
+    "positive": 20,
+    "negative": 7,
+    "tied": 13,
+    "net": 81
+  },
+  "terminal_goals": {
+    "text": 450,
+    "text_moved": 449,
+    "show": 527,
+    "show_moved": 538,
+    "text_warn": 454
+  },
+  "exploratory_choices": {
+    "overall": {
+      "n": 242,
+      "correct": {
+        "text": 139,
+        "text_moved": 160,
+        "show": 202,
+        "show_moved": 218
+      },
+      "second": {
+        "text": 90,
+        "text_moved": 165,
+        "show": 109,
+        "show_moved": 144
+      }
+    },
+    "strata": {
+      "first_right": {
+        "n": 64,
+        "correct": {
+          "text": 39,
+          "text_moved": 21,
+          "show": 59,
+          "show_moved": 54
+        },
+        "second": {
+          "text": 23,
+          "text_moved": 43,
+          "show": 5,
+          "show_moved": 10
+        }
+      },
+      "second_right": {
+        "n": 113,
+        "correct": {
+          "text": 47,
+          "text_moved": 83,
+          "show": 88,
+          "show_moved": 107
+        },
+        "second": {
+          "text": 47,
+          "text_moved": 83,
+          "show": 88,
+          "show_moved": 107
+        }
+      },
+      "neither": {
+        "n": 3,
+        "correct": {
+          "text": 0,
+          "text_moved": 0,
+          "show": 0,
+          "show_moved": 0
+        },
+        "second": {
+          "text": 2,
+          "text_moved": 2,
+          "show": 1,
+          "show_moved": 1
+        }
+      },
+      "both": {
+        "n": 62,
+        "correct": {
+          "text": 53,
+          "text_moved": 56,
+          "show": 55,
+          "show_moved": 57
+        },
+        "second": {
+          "text": 18,
+          "text_moved": 37,
+          "show": 15,
+          "show_moved": 26
+        }
+      }
+    },
+    "single_by_task": {
+      "libero_10/7": {
+        "n": 20,
+        "correct": {
+          "text": 14,
+          "text_moved": 13,
+          "show": 18,
+          "show_moved": 20
+        },
+        "second": {
+          "text": 12,
+          "text_moved": 11,
+          "show": 14,
+          "show_moved": 16
+        }
+      },
+      "libero_object/0": {
+        "n": 10,
+        "correct": {
+          "text": 3,
+          "text_moved": 6,
+          "show": 5,
+          "show_moved": 9
+        },
+        "second": {
+          "text": 3,
+          "text_moved": 6,
+          "show": 5,
+          "show_moved": 9
+        }
+      },
+      "libero_object/1": {
+        "n": 17,
+        "correct": {
+          "text": 4,
+          "text_moved": 6,
+          "show": 17,
+          "show_moved": 17
+        },
+        "second": {
+          "text": 12,
+          "text_moved": 11,
+          "show": 0,
+          "show_moved": 0
+        }
+      },
+      "libero_object/2": {
+        "n": 7,
+        "correct": {
+          "text": 4,
+          "text_moved": 6,
+          "show": 7,
+          "show_moved": 4
+        },
+        "second": {
+          "text": 3,
+          "text_moved": 1,
+          "show": 0,
+          "show_moved": 3
+        }
+      },
+      "libero_object/3": {
+        "n": 22,
+        "correct": {
+          "text": 12,
+          "text_moved": 10,
+          "show": 22,
+          "show_moved": 22
+        },
+        "second": {
+          "text": 12,
+          "text_moved": 11,
+          "show": 17,
+          "show_moved": 17
+        }
+      },
+      "libero_object/4": {
+        "n": 20,
+        "correct": {
+          "text": 5,
+          "text_moved": 12,
+          "show": 13,
+          "show_moved": 18
+        },
+        "second": {
+          "text": 5,
+          "text_moved": 12,
+          "show": 13,
+          "show_moved": 18
+        }
+      },
+      "libero_object/6": {
+        "n": 22,
+        "correct": {
+          "text": 3,
+          "text_moved": 22,
+          "show": 14,
+          "show_moved": 22
+        },
+        "second": {
+          "text": 3,
+          "text_moved": 22,
+          "show": 14,
+          "show_moved": 22
+        }
+      },
+      "libero_spatial/0": {
+        "n": 23,
+        "correct": {
+          "text": 15,
+          "text_moved": 21,
+          "show": 23,
+          "show_moved": 23
+        },
+        "second": {
+          "text": 15,
+          "text_moved": 21,
+          "show": 23,
+          "show_moved": 23
+        }
+      },
+      "libero_spatial/1": {
+        "n": 23,
+        "correct": {
+          "text": 20,
+          "text_moved": 2,
+          "show": 23,
+          "show_moved": 23
+        },
+        "second": {
+          "text": 2,
+          "text_moved": 22,
+          "show": 1,
+          "show_moved": 1
+        }
+      },
+      "libero_spatial/3": {
+        "n": 7,
+        "correct": {
+          "text": 5,
+          "text_moved": 2,
+          "show": 2,
+          "show_moved": 1
+        },
+        "second": {
+          "text": 1,
+          "text_moved": 6,
+          "show": 4,
+          "show_moved": 5
+        }
+      },
+      "libero_spatial/5": {
+        "n": 6,
+        "correct": {
+          "text": 1,
+          "text_moved": 4,
+          "show": 3,
+          "show_moved": 2
+        },
+        "second": {
+          "text": 2,
+          "text_moved": 3,
+          "show": 2,
+          "show_moved": 3
+        }
+      }
+    },
+    "transitions": {
+      "show": {
+        "toward": 41,
+        "away": 6,
+        "unchanged": 195
+      },
+      "text": {
+        "toward": 108,
+        "away": 33,
+        "unchanged": 101
+      }
+    },
+    "same_known": {
+      "show": 189,
+      "text": 95,
+      "n": 242,
+      "tasks": 16,
+      "contrast": {
+        "mean": 0.3884,
+        "ci95": [
+          0.2294,
+          0.5376
+        ],
+        "p": 0.00098
+      }
+    },
+    "same_known_correct": {
+      "show": 178,
+      "text": 65,
+      "n": 242,
+      "tasks": 16,
+      "contrast": {
+        "mean": 0.4669,
+        "ci95": [
+          0.2973,
+          0.6231
+        ],
+        "p": 0.00024
+      }
+    },
+    "ordinary_correct": {
+      "show": 202,
+      "text": 139,
+      "n": 242,
+      "tasks": 16,
+      "contrast": {
+        "mean": 0.2603,
+        "ci95": [
+          0.1364,
+          0.3755
+        ],
+        "p": 0.00317
+      }
+    },
+    "ordinary_finish": {
+      "show": 165,
+      "text": 109,
+      "n": 242,
+      "tasks": 16,
+      "contrast": {
+        "mean": 0.2314,
+        "ci95": [
+          0.107,
+          0.3345
+        ],
+        "p": 0.00793
+      }
+    },
+    "outside_finish": {
+      "show": 362,
+      "text": 337,
+      "n": 718,
+      "tasks": 40,
+      "contrast": {
+        "mean": 0.0348,
+        "ci95": [
+          0.0055,
+          0.0684
+        ],
+        "p": 0.0481
+      }
+    },
+    "helpful": {
+      "show": 166,
+      "text": 122,
+      "n": 177,
+      "tasks": 11,
+      "contrast": {
+        "mean": 0.2486,
+        "ci95": [
+          0.0854,
+          0.4158
+        ],
+        "p": 0.02734
+      }
+    },
+    "misleading": {
+      "show": 142,
+      "text": 68,
+      "n": 177,
+      "tasks": 11,
+      "contrast": {
+        "mean": 0.4181,
+        "ci95": [
+          0.2397,
+          0.5871
+        ],
+        "p": 0.01172
+      }
+    },
+    "help_minus_mislead": {
+      "mean": 0.1695,
+      "ci95": [
+        -0.0667,
+        0.407
+      ],
+      "p": 0.29688
+    },
+    "both": {
+      "show": 138,
+      "text": 39,
+      "n": 177,
+      "tasks": 11,
+      "contrast": {
+        "mean": 0.5593,
+        "ci95": [
+          0.3608,
+          0.7264
+        ],
+        "p": 0.00781
+      }
+    }
+  },
+  "excluding_retried_indices": {
+    "episodes": 4200,
+    "cells": {
+      "text": {
+        "solved": 385,
+        "doubt": 451,
+        "picked": 395,
+        "linked": 334,
+        "skipped": 26,
+        "n": 840,
+        "right": 251,
+        "means": {
+          "steps": 222.0762,
+          "requests": 10.4726,
+          "input_tokens": 231508.9714,
+          "output_tokens": 909.0321,
+          "policy_wall_s": 77.836,
+          "total_tokens": 232418.0036
+        },
+        "totals": {
+          "steps": 186544,
+          "requests": 8797,
+          "input_tokens": 194467536,
+          "output_tokens": 763587,
+          "policy_wall_s": 65382.2468,
+          "total_tokens": 195231123
+        },
+        "solved_ever": 424
+      },
+      "text_moved": {
+        "solved": 390,
+        "doubt": 459,
+        "picked": 401,
+        "linked": 330,
+        "skipped": 30,
+        "n": 840,
+        "right": 276,
+        "means": {
+          "steps": 224.0833,
+          "requests": 10.8655,
+          "input_tokens": 250513.2524,
+          "output_tokens": 977.0536,
+          "policy_wall_s": 75.0009,
+          "total_tokens": 251490.306
+        },
+        "totals": {
+          "steps": 188230,
+          "requests": 9127,
+          "input_tokens": 210431132,
+          "output_tokens": 820725,
+          "policy_wall_s": 63000.7283,
+          "total_tokens": 211251857
+        },
+        "solved_ever": 429
+      },
+      "show": {
+        "solved": 466,
+        "doubt": 458,
+        "picked": 398,
+        "linked": 341,
+        "skipped": 31,
+        "n": 840,
+        "right": 335,
+        "means": {
+          "steps": 219.9917,
+          "requests": 9.1095,
+          "input_tokens": 207818.3488,
+          "output_tokens": 868.9429,
+          "policy_wall_s": 68.3379,
+          "total_tokens": 208687.2917
+        },
+        "totals": {
+          "steps": 184793,
+          "requests": 7652,
+          "input_tokens": 174567413,
+          "output_tokens": 729912,
+          "policy_wall_s": 57403.8373,
+          "total_tokens": 175297325
+        },
+        "solved_ever": 505
+      },
+      "show_moved": {
+        "solved": 470,
+        "doubt": 458,
+        "picked": 408,
+        "linked": 342,
+        "skipped": 22,
+        "n": 840,
+        "right": 360,
+        "means": {
+          "steps": 221.0024,
+          "requests": 8.9786,
+          "input_tokens": 196841.3369,
+          "output_tokens": 788.6071,
+          "policy_wall_s": 66.7725,
+          "total_tokens": 197629.944
+        },
+        "totals": {
+          "steps": 185642,
+          "requests": 7542,
+          "input_tokens": 165346723,
+          "output_tokens": 662430,
+          "policy_wall_s": 56088.8976,
+          "total_tokens": 166009153
+        },
+        "solved_ever": 513
+      },
+      "text_warn": {
+        "solved": 393,
+        "doubt": 449,
+        "picked": 393,
+        "linked": 333,
+        "skipped": 30,
+        "n": 840,
+        "right": 259,
+        "means": {
+          "steps": 221.4857,
+          "requests": 10.6,
+          "input_tokens": 242351.2202,
+          "output_tokens": 999.3036,
+          "policy_wall_s": 74.8337,
+          "total_tokens": 243350.5238
+        },
+        "totals": {
+          "steps": 186048,
+          "requests": 8904,
+          "input_tokens": 203575025,
+          "output_tokens": 839415,
+          "policy_wall_s": 62860.3482,
+          "total_tokens": 204414440
+        },
+        "solved_ever": 436
+      }
+    },
+    "pairs": {
+      "show_moved - text_moved": {
+        "right": {
+          "n": 386,
+          "tasks": 29,
+          "a": 342,
+          "b": 265,
+          "diff": 0.1995,
+          "ci95": [
+            0.0779,
+            0.3257
+          ],
+          "p": 0.00606
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 470,
+          "b": 390,
+          "diff": 0.0952,
+          "ci95": [
+            0.0393,
+            0.1595
+          ],
+          "p": 0.00159
+        }
+      },
+      "show - text": {
+        "right": {
+          "n": 377,
+          "tasks": 29,
+          "a": 320,
+          "b": 238,
+          "diff": 0.2175,
+          "ci95": [
+            0.1246,
+            0.3108
+          ],
+          "p": 0.0002
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 466,
+          "b": 385,
+          "diff": 0.0964,
+          "ci95": [
+            0.0488,
+            0.1476
+          ],
+          "p": 0.00033
+        }
+      },
+      "text_moved - text": {
+        "right": {
+          "n": 376,
+          "tasks": 29,
+          "a": 259,
+          "b": 236,
+          "diff": 0.0612,
+          "ci95": [
+            -0.0734,
+            0.1952
+          ],
+          "p": 0.42584
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 390,
+          "b": 385,
+          "diff": 0.006,
+          "ci95": [
+            -0.0536,
+            0.069
+          ],
+          "p": 0.88394
+        }
+      },
+      "show_moved - show": {
+        "right": {
+          "n": 383,
+          "tasks": 29,
+          "a": 340,
+          "b": 323,
+          "diff": 0.0444,
+          "ci95": [
+            0.0,
+            0.0923
+          ],
+          "p": 0.11719
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 470,
+          "b": 466,
+          "diff": 0.0048,
+          "ci95": [
+            -0.0202,
+            0.031
+          ],
+          "p": 0.79911
+        }
+      },
+      "text_warn - text": {
+        "right": {
+          "n": 374,
+          "tasks": 29,
+          "a": 245,
+          "b": 233,
+          "diff": 0.0321,
+          "ci95": [
+            -0.0161,
+            0.0789
+          ],
+          "p": 0.26501
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 393,
+          "b": 385,
+          "diff": 0.0095,
+          "ci95": [
+            -0.0179,
+            0.0381
+          ],
+          "p": 0.56905
+        }
+      },
+      "show - text_warn": {
+        "right": {
+          "n": 377,
+          "tasks": 29,
+          "a": 320,
+          "b": 249,
+          "diff": 0.1883,
+          "ci95": [
+            0.0984,
+            0.2818
+          ],
+          "p": 0.00052
+        },
+        "solved": {
+          "n": 840,
+          "tasks": 40,
+          "a": 466,
+          "b": 393,
+          "diff": 0.0869,
+          "ci95": [
+            0.0488,
+            0.1274
+          ],
+          "p": 0.00013
+        }
+      }
+    },
+    "normal": {
+      "cells": {
+        "show": {
+          "solved": 466,
+          "doubt": 458,
+          "picked": 398,
+          "linked": 341,
+          "skipped": 31,
+          "n": 840,
+          "right": 335,
+          "means": {
+            "steps": 219.9917,
+            "requests": 9.1095,
+            "input_tokens": 207818.3488,
+            "output_tokens": 868.9429,
+            "policy_wall_s": 68.3379,
+            "total_tokens": 208687.2917
+          },
+          "totals": {
+            "steps": 184793,
+            "requests": 7652,
+            "input_tokens": 174567413,
+            "output_tokens": 729912,
+            "policy_wall_s": 57403.8373,
+            "total_tokens": 175297325
+          },
+          "solved_ever": 505
+        },
+        "text": {
+          "solved": 385,
+          "doubt": 451,
+          "picked": 395,
+          "linked": 334,
+          "skipped": 26,
+          "n": 840,
+          "right": 251,
+          "means": {
+            "steps": 222.0762,
+            "requests": 10.4726,
+            "input_tokens": 231508.9714,
+            "output_tokens": 909.0321,
+            "policy_wall_s": 77.836,
+            "total_tokens": 232418.0036
+          },
+          "totals": {
+            "steps": 186544,
+            "requests": 8797,
+            "input_tokens": 194467536,
+            "output_tokens": 763587,
+            "policy_wall_s": 65382.2468,
+            "total_tokens": 195231123
+          },
+          "solved_ever": 424
+        }
+      },
+      "solved": {
+        "n": 840,
+        "tasks": 40,
+        "a": 466,
+        "b": 385,
+        "diff": 0.0964,
+        "ci95": [
+          0.0488,
+          0.1476
+        ],
+        "p": 0.00033
+      },
+      "discordance": {
+        "show_only": 113,
+        "text_only": 32,
+        "both": 353,
+        "neither": 342
+      },
+      "right": {
+        "n": 377,
+        "tasks": 29,
+        "a": 320,
+        "b": 238,
+        "diff": 0.2175,
+        "ci95": [
+          0.1246,
+          0.3108
+        ],
+        "p": 0.0002
+      },
+      "solved_ever": {
+        "n": 840,
+        "tasks": 40,
+        "a": 505,
+        "b": 424,
+        "diff": 0.0964,
+        "ci95": [
+          0.0464,
+          0.1488
+        ],
+        "p": 0.0006
+      }
+    },
+    "by_suite": {
+      "libero_spatial": {
+        "cells": {
+          "show": {
+            "solved": 158,
+            "doubt": 110,
+            "picked": 106,
+            "linked": 104,
+            "skipped": 4,
+            "n": 210,
+            "right": 87,
+            "means": {
+              "steps": 136.2714,
+              "requests": 4.5429,
+              "input_tokens": 67466.4905,
+              "output_tokens": 351.0905,
+              "policy_wall_s": 35.4704,
+              "total_tokens": 67817.581
+            },
+            "totals": {
+              "steps": 28617,
+              "requests": 954,
+              "input_tokens": 14167963,
+              "output_tokens": 73729,
+              "policy_wall_s": 7448.7874,
+              "total_tokens": 14241692
+            },
+            "solved_ever": 159
+          },
+          "text": {
+            "solved": 142,
+            "doubt": 108,
+            "picked": 106,
+            "linked": 105,
+            "skipped": 3,
+            "n": 210,
+            "right": 69,
+            "means": {
+              "steps": 136.7905,
+              "requests": 4.7238,
+              "input_tokens": 64102.1857,
+              "output_tokens": 353.4048,
+              "policy_wall_s": 33.9087,
+              "total_tokens": 64455.5905
+            },
+            "totals": {
+              "steps": 28726,
+              "requests": 992,
+              "input_tokens": 13461459,
+              "output_tokens": 74215,
+              "policy_wall_s": 7120.8214,
+              "total_tokens": 13535674
+            },
+            "solved_ever": 143
+          }
+        },
+        "solved": {
+          "n": 210,
+          "tasks": 10,
+          "a": 158,
+          "b": 142,
+          "diff": 0.0762,
+          "ci95": [
+            -0.0048,
+            0.1667
+          ],
+          "p": 0.15625
+        },
+        "discordance": {
+          "show_only": 23,
+          "text_only": 7,
+          "both": 135,
+          "neither": 45
+        },
+        "right": {
+          "n": 104,
+          "tasks": 8,
+          "a": 86,
+          "b": 69,
+          "diff": 0.1635,
+          "ci95": [
+            -0.0084,
+            0.3286
+          ],
+          "p": 0.15625
+        }
+      },
+      "libero_object": {
+        "cells": {
+          "show": {
+            "solved": 148,
+            "doubt": 146,
+            "picked": 141,
+            "linked": 141,
+            "skipped": 3,
+            "n": 210,
+            "right": 116,
+            "means": {
+              "steps": 135.6667,
+              "requests": 5.4143,
+              "input_tokens": 117805.3286,
+              "output_tokens": 436.5524,
+              "policy_wall_s": 41.3614,
+              "total_tokens": 118241.881
+            },
+            "totals": {
+              "steps": 28490,
+              "requests": 1137,
+              "input_tokens": 24739119,
+              "output_tokens": 91676,
+              "policy_wall_s": 8685.8909,
+              "total_tokens": 24830795
+            },
+            "solved_ever": 148
+          },
+          "text": {
+            "solved": 96,
+            "doubt": 147,
+            "picked": 144,
+            "linked": 135,
+            "skipped": 3,
+            "n": 210,
+            "right": 59,
+            "means": {
+              "steps": 149.6762,
+              "requests": 7.381,
+              "input_tokens": 147265.8429,
+              "output_tokens": 538.9619,
+              "policy_wall_s": 46.6421,
+              "total_tokens": 147804.8048
+            },
+            "totals": {
+              "steps": 31432,
+              "requests": 1550,
+              "input_tokens": 30925827,
+              "output_tokens": 113182,
+              "policy_wall_s": 9794.8454,
+              "total_tokens": 31039009
+            },
+            "solved_ever": 96
+          }
+        },
+        "solved": {
+          "n": 210,
+          "tasks": 10,
+          "a": 148,
+          "b": 96,
+          "diff": 0.2476,
+          "ci95": [
+            0.1381,
+            0.3524
+          ],
+          "p": 0.00781
+        },
+        "discordance": {
+          "show_only": 60,
+          "text_only": 8,
+          "both": 88,
+          "neither": 54
+        },
+        "right": {
+          "n": 138,
+          "tasks": 9,
+          "a": 114,
+          "b": 56,
+          "diff": 0.4203,
+          "ci95": [
+            0.2927,
+            0.5538
+          ],
+          "p": 0.00781
+        }
+      },
+      "libero_goal": {
+        "cells": {
+          "show": {
+            "solved": 100,
+            "doubt": 47,
+            "picked": 11,
+            "linked": 4,
+            "skipped": 3,
+            "n": 210,
+            "right": 9,
+            "means": {
+              "steps": 210.8571,
+              "requests": 10.5238,
+              "input_tokens": 234727.1714,
+              "output_tokens": 1035.5333,
+              "policy_wall_s": 76.4648,
+              "total_tokens": 235762.7048
+            },
+            "totals": {
+              "steps": 44280,
+              "requests": 2210,
+              "input_tokens": 49292706,
+              "output_tokens": 217462,
+              "policy_wall_s": 16057.6114,
+              "total_tokens": 49510168
+            },
+            "solved_ever": 122
+          },
+          "text": {
+            "solved": 92,
+            "doubt": 47,
+            "picked": 8,
+            "linked": 4,
+            "skipped": 2,
+            "n": 210,
+            "right": 7,
+            "means": {
+              "steps": 212.0952,
+              "requests": 11.4952,
+              "input_tokens": 238339.0143,
+              "output_tokens": 994.7476,
+              "policy_wall_s": 88.6562,
+              "total_tokens": 239333.7619
+            },
+            "totals": {
+              "steps": 44540,
+              "requests": 2414,
+              "input_tokens": 50051193,
+              "output_tokens": 208897,
+              "policy_wall_s": 18617.795,
+              "total_tokens": 50260090
+            },
+            "solved_ever": 113
+          }
+        },
+        "solved": {
+          "n": 210,
+          "tasks": 10,
+          "a": 100,
+          "b": 92,
+          "diff": 0.0381,
+          "ci95": [
+            -0.0143,
+            0.119
+          ],
+          "p": 0.6875
+        },
+        "discordance": {
+          "show_only": 12,
+          "text_only": 4,
+          "both": 88,
+          "neither": 106
+        },
+        "right": {
+          "n": 7,
+          "tasks": 3,
+          "a": 6,
+          "b": 6,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "libero_10": {
+        "cells": {
+          "show": {
+            "solved": 60,
+            "doubt": 155,
+            "picked": 140,
+            "linked": 92,
+            "skipped": 21,
+            "n": 210,
+            "right": 123,
+            "means": {
+              "steps": 397.1714,
+              "requests": 15.9571,
+              "input_tokens": 411274.4048,
+              "output_tokens": 1652.5952,
+              "policy_wall_s": 120.055,
+              "total_tokens": 412927.0
+            },
+            "totals": {
+              "steps": 83406,
+              "requests": 3351,
+              "input_tokens": 86367625,
+              "output_tokens": 347045,
+              "policy_wall_s": 25211.5477,
+              "total_tokens": 86714670
+            },
+            "solved_ever": 76
+          },
+          "text": {
+            "solved": 55,
+            "doubt": 149,
+            "picked": 137,
+            "linked": 90,
+            "skipped": 18,
+            "n": 210,
+            "right": 116,
+            "means": {
+              "steps": 389.7429,
+              "requests": 18.2905,
+              "input_tokens": 476328.8429,
+              "output_tokens": 1749.0143,
+              "policy_wall_s": 142.1371,
+              "total_tokens": 478077.8571
+            },
+            "totals": {
+              "steps": 81846,
+              "requests": 3841,
+              "input_tokens": 100029057,
+              "output_tokens": 367293,
+              "policy_wall_s": 29848.785,
+              "total_tokens": 100396350
+            },
+            "solved_ever": 72
+          }
+        },
+        "solved": {
+          "n": 210,
+          "tasks": 10,
+          "a": 60,
+          "b": 55,
+          "diff": 0.0238,
+          "ci95": [
+            -0.0238,
+            0.0762
+          ],
+          "p": 0.51562
+        },
+        "discordance": {
+          "show_only": 18,
+          "text_only": 13,
+          "both": 42,
+          "neither": 137
+        },
+        "right": {
+          "n": 128,
+          "tasks": 9,
+          "a": 114,
+          "b": 107,
+          "diff": 0.0547,
+          "ci95": [
+            0.0155,
+            0.0938
+          ],
+          "p": 0.125
+        }
+      }
+    },
+    "primary": {
+      "n": 209,
+      "tasks": 16,
+      "picks": {
+        "text": {
+          "first": 118,
+          "second": 77,
+          "other": 14
+        },
+        "text_moved": {
+          "second": 141,
+          "first": 60,
+          "other": 8
+        },
+        "show": {
+          "first": 113,
+          "second": 89,
+          "other": 7
+        },
+        "show_moved": {
+          "second": 119,
+          "first": 84,
+          "other": 6
+        }
+      },
+      "from_a_doubt": {
+        "text": 189,
+        "text_moved": 188,
+        "show": 195,
+        "show_moved": 189
+      },
+      "text_effect": {
+        "mean": 0.3062,
+        "ci95": [
+          0.1281,
+          0.4916
+        ],
+        "p": 0.0058
+      },
+      "show_effect": {
+        "mean": 0.1435,
+        "ci95": [
+          0.0628,
+          0.2466
+        ],
+        "p": 0.00391
+      },
+      "text_minus_show": {
+        "mean": 0.1627,
+        "ci95": [
+          0.0,
+          0.3412
+        ],
+        "p": 0.12524
+      }
+    },
+    "steers": true,
+    "weakens": false,
+    "sensitivity_B": {
+      "tasks": 16,
+      "positive": 8,
+      "negative": 5,
+      "zero": 3,
+      "equal_task": {
+        "mean": 0.109835,
+        "p": 0.22363281
+      },
+      "leave_one_task_out_range": [
+        0.089947,
+        0.192708
+      ],
+      "leave_one_task_out": {
+        "libero_10/0": 0.170984,
+        "libero_10/1": 0.173267,
+        "libero_10/2": 0.159794,
+        "libero_10/4": 0.155779,
+        "libero_10/7": 0.192708,
+        "libero_10/8": 0.17,
+        "libero_object/0": 0.17,
+        "libero_object/1": 0.180412,
+        "libero_object/2": 0.187192,
+        "libero_object/3": 0.184211,
+        "libero_object/4": 0.161458,
+        "libero_object/6": 0.131579,
+        "libero_spatial/0": 0.148148,
+        "libero_spatial/1": 0.089947,
+        "libero_spatial/3": 0.156098,
+        "libero_spatial/5": 0.167488
+      },
+      "task_totals": {
+        "libero_10/0": {
+          "sum": 1,
+          "n": 16
+        },
+        "libero_10/1": {
+          "sum": -1,
+          "n": 7
+        },
+        "libero_10/2": {
+          "sum": 3,
+          "n": 15
+        },
+        "libero_10/4": {
+          "sum": 3,
+          "n": 10
+        },
+        "libero_10/7": {
+          "sum": -3,
+          "n": 17
+        },
+        "libero_10/8": {
+          "sum": 0,
+          "n": 9
+        },
+        "libero_object/0": {
+          "sum": 0,
+          "n": 9
+        },
+        "libero_object/1": {
+          "sum": -1,
+          "n": 15
+        },
+        "libero_object/2": {
+          "sum": -4,
+          "n": 6
+        },
+        "libero_object/3": {
+          "sum": -1,
+          "n": 19
+        },
+        "libero_object/4": {
+          "sum": 3,
+          "n": 17
+        },
+        "libero_object/6": {
+          "sum": 9,
+          "n": 19
+        },
+        "libero_spatial/0": {
+          "sum": 6,
+          "n": 20
+        },
+        "libero_spatial/1": {
+          "sum": 17,
+          "n": 20
+        },
+        "libero_spatial/3": {
+          "sum": 2,
+          "n": 4
+        },
+        "libero_spatial/5": {
+          "sum": 0,
+          "n": 6
+        }
+      }
+    },
+    "every_doubt": {
+      "n": 213,
+      "tasks": 17,
+      "picks": {
+        "text": {
+          "first": 119,
+          "second": 78,
+          "other": 14,
+          "no pick": 2
+        },
+        "text_moved": {
+          "second": 141,
+          "first": 60,
+          "other": 8,
+          "no pick": 4
+        },
+        "show": {
+          "first": 114,
+          "second": 90,
+          "other": 8,
+          "no pick": 1
+        },
+        "show_moved": {
+          "second": 120,
+          "first": 86,
+          "other": 6,
+          "no pick": 1
+        }
+      },
+      "from_a_doubt": {
+        "text": 191,
+        "text_moved": 188,
+        "show": 198,
+        "show_moved": 191
+      },
+      "text_effect": {
+        "mean": 0.2958,
+        "ci95": [
+          0.1154,
+          0.4753
+        ],
+        "p": 0.00665
+      },
+      "show_effect": {
+        "mean": 0.1408,
+        "ci95": [
+          0.0612,
+          0.2435
+        ],
+        "p": 0.00391
+      },
+      "text_minus_show": {
+        "mean": 0.1549,
+        "ci95": [
+          -0.0112,
+          0.3289
+        ],
+        "p": 0.14319
+      }
+    },
+    "by_right_object": {
+      "first_right": {
+        "n": 55,
+        "tasks": 7,
+        "picks": {
+          "text": {
+            "second": 22,
+            "first": 31,
+            "other": 2
+          },
+          "text_moved": {
+            "second": 36,
+            "first": 19
+          },
+          "show": {
+            "first": 52,
+            "second": 3
+          },
+          "show_moved": {
+            "first": 49,
+            "second": 6
+          }
+        },
+        "from_a_doubt": {
+          "text": 51,
+          "text_moved": 52,
+          "show": 54,
+          "show_moved": 53
+        },
+        "text_effect": {
+          "mean": 0.2545,
+          "ci95": [
+            -0.1556,
+            0.6301
+          ],
+          "p": 0.84375
+        },
+        "show_effect": {
+          "mean": 0.0545,
+          "ci95": [
+            0.0,
+            0.1905
+          ],
+          "p": 0.5
+        },
+        "text_minus_show": {
+          "mean": 0.2,
+          "ci95": [
+            -0.3333,
+            0.6081
+          ],
+          "p": 0.875
+        }
+      },
+      "second_right": {
+        "n": 96,
+        "tasks": 9,
+        "picks": {
+          "text": {
+            "second": 38,
+            "first": 56,
+            "other": 2
+          },
+          "text_moved": {
+            "first": 24,
+            "second": 71,
+            "other": 1
+          },
+          "show": {
+            "second": 74,
+            "first": 22
+          },
+          "show_moved": {
+            "second": 90,
+            "first": 6
+          }
+        },
+        "from_a_doubt": {
+          "text": 95,
+          "text_moved": 95,
+          "show": 96,
+          "show_moved": 94
+        },
+        "text_effect": {
+          "mean": 0.3438,
+          "ci95": [
+            0.0805,
+            0.62
+          ],
+          "p": 0.06641
+        },
+        "show_effect": {
+          "mean": 0.1667,
+          "ci95": [
+            0.045,
+            0.2895
+          ],
+          "p": 0.125
+        },
+        "text_minus_show": {
+          "mean": 0.1771,
+          "ci95": [
+            -0.0306,
+            0.3707
+          ],
+          "p": 0.21094
+        }
+      },
+      "neither": {
+        "n": 3,
+        "tasks": 2,
+        "picks": {
+          "text": {
+            "second": 2,
+            "other": 1
+          },
+          "text_moved": {
+            "second": 2,
+            "other": 1
+          },
+          "show": {
+            "first": 1,
+            "other": 1,
+            "second": 1
+          },
+          "show_moved": {
+            "first": 1,
+            "other": 1,
+            "second": 1
+          }
+        },
+        "from_a_doubt": {
+          "text": 3,
+          "text_moved": 2,
+          "show": 3,
+          "show_moved": 3
+        },
+        "text_effect": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "show_effect": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "text_minus_show": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "both": {
+        "n": 55,
+        "tasks": 5,
+        "picks": {
+          "text": {
+            "first": 31,
+            "other": 9,
+            "second": 15
+          },
+          "text_moved": {
+            "second": 32,
+            "first": 17,
+            "other": 6
+          },
+          "show": {
+            "first": 38,
+            "second": 11,
+            "other": 6
+          },
+          "show_moved": {
+            "second": 22,
+            "other": 5,
+            "first": 28
+          }
+        },
+        "from_a_doubt": {
+          "text": 40,
+          "text_moved": 39,
+          "show": 42,
+          "show_moved": 39
+        },
+        "text_effect": {
+          "mean": 0.3091,
+          "ci95": [
+            0.1463,
+            0.5455
+          ],
+          "p": 0.125
+        },
+        "show_effect": {
+          "mean": 0.2,
+          "ci95": [
+            0.0175,
+            0.4909
+          ],
+          "p": 0.25
+        },
+        "text_minus_show": {
+          "mean": 0.1091,
+          "ci95": [
+            -0.0217,
+            0.2203
+          ],
+          "p": 0.375
+        }
+      }
+    },
+    "warning": {
+      "n": 224,
+      "right": {
+        "show": 188,
+        "text_warn": 144
+      },
+      "show_minus_warning": {
+        "mean": 0.1964,
+        "ci95": [
+          0.0892,
+          0.3122
+        ],
+        "p": 0.00537
+      }
+    },
+    "warning_tasks": 16,
+    "beats_the_warning": true,
+    "retained_indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      71,
+      72,
+      73
+    ],
+    "removed_indices": [
+      59,
+      69,
+      70
+    ]
+  }
+}
