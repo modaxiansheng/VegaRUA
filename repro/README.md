@@ -1,19 +1,23 @@
 # VegaRUA replication materials
 
-The 31 December 2026 release adds the revised Qwen experiment and paired interface tests to the earlier public data. The [inventory check](release_check.py) reads the episode tables and verifies that every study has the expected conditions and unique keys.
+The 1 January 2027 release includes [five-benchmark results](benchmarks/README.md), [the full-grid Gemma evaluations](scale/README.md), [the three external task studies](external/README.md), [fixed rule policies](benchmarks/controllers/README.md) and [a corrected RoboTwin pilot](benchmarks/robotwin/README.md). The [English](benchmarks/results.csv) and [Chinese](benchmarks/results.zh.csv) tables have the same 23 endpoint rows. They overlap with the 31 December inventory and include reused episodes.
+
+The 31 December 2026 release added the revised Qwen experiment and paired interface tests to the earlier public data. The [inventory check](release_check.py) reads the episode tables and verifies that every study has the expected conditions and unique keys.
 
 ## Run the audit
 
 On Linux with Python 3.12, Bash and GNU patch, run the following in this directory.
 
 ```sh
+python3 -m pip install -r requirements.txt
+python3 -IB benchmarks/check.py
 python3 -IB release_check.py
 bash verify.sh
 ```
 
-The first command checks coverage, the ordinary-condition counts, the reuse of earlier Qwen completions and the recorded replication decision. The second recomputes the statistical reports, checks reference outputs, rebuilds the two interface variants and reruns the inventory check. These CPU checks require no network, weights, inference server or simulator. The image and interface demos have [additional dependencies](interface/requirements.txt).
+Install the [analysis packages](requirements.txt) in an isolated environment. The benchmark check reconstructs the 23 rows. The release check verifies the earlier 34,240-episode inventory, its condition counts and the reuse of Qwen completions. The shell command runs both checks and all statistical reports, rebuilds interface variants and tests synthetic controls. These CPU checks require no network, weights, inference server or simulator once the dependencies are installed.
 
-## Which episodes enter the count?
+## Which episodes enter the 31 December inventory?
 
 | Directory | New episodes in this directory | What to inspect |
 |---|---:|---|

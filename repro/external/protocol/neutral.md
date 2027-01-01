@@ -1,0 +1,21 @@
+# Supplementary study of neutral external outlines on blocks
+
+## Why and when
+
+Color changes on a block may interfere with a task that names the block's color. This supplementary study was decided after the main external experiments had launched and before looking at their scores. All original choices, tests and figures retain the original image arm V. N is a separate no-training intervention that changes the geometry and color of the display only. Its effects can be in either direction.
+
+## Assignment
+
+Reuse every eligible start and both checkpoints of the existing four RoboTwin block tasks and both RoboDojo stack tasks. Use only the same four explicitly excluded RoboTwin development starts and the two final RoboDojo development layouts for technical checks. No other starts. Obtain the recorded public scene and initial masks or calibration from the base study. On RoboTwin reuse each policy's immutable language-only layout decision via the cached request hash. A missing or different answer blocks the new trial. Do not ask the policy to repeat that choice. On RoboDojo the only permitted arrangement is the original bottom-up controller. The initial screen, valid states, instruction, current sensor feedback, prompts, seeds, question grammar, model files, horizon, motion, final criteria and exclusion rules are unchanged.
+
+Use only two NEW image conditions per model, scene and simulator. N0 and N1 correspond exactly to V0 and V1 in the original task. Store their internal arm keys as V0 and V1 in their own roots ntwin and ndojo to preserve ordering, seeds, and message construction. Never consume duplicate T, P, W, X or original V trials. Begin only after the related original starts have durable acknowledgements for both policies. Protect new arms by exclusive partition locks and immutable motion marks. Neither project can modify the other's receipts.
+
+## Rendering change
+
+Preserve all task images, texts and image sizes. In N all labels use white digits on a black patch with a thin white rim. The marked scene uses external black and white outlines. Never overwrite a pixel within any valid candidate mask. Place each number on unoccupied background as near as possible to the candidate, with placement fixed by physical identity before a switch. A number that cannot fit without covering an object or another number is left off the scene and retained on the crop sheet. Report this exceptional count. On the montage use the corresponding monochrome label and exactly the same image crops as V, in the same order. Verify byte equality of object pixels and input dimensions. Do not change the ordinary colors in the prespecified V or X conditions.
+
+## Scope and analysis
+
+For the three color-based RoboTwin tasks together and the ordered RoboDojo task, evaluate secondary contrasts B_N = D_T minus D_N, C_N comparing correct first selections under N0 and W0, and U_N comparing native success under N0 and T0. Also report their paired differences against B, C and U of the original colored arm. The resulting two groups of six are adjusted together as twelve two-sided tests by Holm at .05. Average over the two policies within each start. Use the same identity criteria and task- or bank-stratified 10,000-draw percentile intervals and exact sign flip test over starts as the parent studies. Require at least 20 starts, at least two contributing color tasks for RoboTwin, both banks and at least 36 complete layouts for ordered RoboDojo. Do not claim robustness of a positive base result just because the direct comparison is inconclusive. Report single-policy, all-four-task, size-only, free-order, repeated-image and strict-choice sensitivity checks descriptively. Do not define C on a free stack.
+
+A malformed reply is a missing choice and contributes zero to choice indicators. For B_N and its difference contrast, repeat on cases where T0 T1 P0 P1 V0 V1 N0 N1 were all parsed for both policies. C and U keep the parent denominators. An unrepairable pre-action gap excludes the paired layout in this additional comparison only. Report the coverage and reasons. A new rendering is a robustness check and cannot supersede a failed prespecified test. A detached assessment of either display is inadequate to infer an effect of color alone or the causal effect of a pause.

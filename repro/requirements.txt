@@ -1,0 +1,4 @@
+# Offline verification on Linux with CPython 3.12. Simulator and inference dependencies are separate.
+numpy==1.26.4
+Pillow==10.2.0
+scipy==1.11.4

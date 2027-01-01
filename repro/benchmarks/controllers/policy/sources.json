@@ -1,0 +1,198 @@
+{
+  "adapter.py": {
+    "extraction": true,
+    "released": "271c1793f34686c16337d0829f3b74a689764b63e0f10f3f11895a8ae0671246"
+  },
+  "baseline200.py": {
+    "released": "d7eded282bb9e79225521d698e6efc15369d6afbc87e9053da9a6a0d3e4ac8dd",
+    "source": "d7eded282bb9e79225521d698e6efc15369d6afbc87e9053da9a6a0d3e4ac8dd"
+  },
+  "candidate200.py": {
+    "released": "51328933999aa014889372a3af00937edba2850e90e3663752446c2828d803d6",
+    "source": "51328933999aa014889372a3af00937edba2850e90e3663752446c2828d803d6"
+  },
+  "clearance.py": {
+    "released": "f2e95fd3a4a7991b1c43a10856654799e62b42976b98f0d393f01e98daf33611",
+    "source": "576f57219b0e558c566a2980567b388a6a5986986ad59b43f9a174e4a54ced54"
+  },
+  "compact_lex.py": {
+    "released": "43e8fcdb2252d33342ee030f7ac285b4ccd7f2d43befe6e7d0d42cdb98c6c823",
+    "source": "8f5bd551c57e256612a7c1aced7712deca540145da5267cf6c5b311600b24757"
+  },
+  "compete.py": {
+    "released": "f0113ede958743a02a3b2b300b88311f6d15ead1ea16abb2f4d05b9c85785bff",
+    "source": "e744289a3499c6d869633e62bba5a148c387d7cdd8fa7e4b6081ad590f4c5012"
+  },
+  "composed_b.py": {
+    "released": "56a5771a7ecb01a7a26d37488eb407a1a77506b773bf3cae187090bf1ffbf508",
+    "source": "56a5771a7ecb01a7a26d37488eb407a1a77506b773bf3cae187090bf1ffbf508"
+  },
+  "composed_h.py": {
+    "released": "6caa0233e948d4f6d8868aca24dcba440451c9a0ca3165d384122efc8e3cc97a",
+    "source": "6caa0233e948d4f6d8868aca24dcba440451c9a0ca3165d384122efc8e3cc97a"
+  },
+  "food130.py": {
+    "released": "747a9b5c654bb7783c093e99153d0f473a2822e68e3119e67fe71309228f4f35",
+    "source": "51ff7ab51f7053388de2c5153327b1e45f11f4f030c94cbfe2474b21a3f756f7"
+  },
+  "food_family.py": {
+    "released": "943b0dfbd741825f9dbad1fd9cdc4d94605cd16936f2f0c18d796161aacb6601",
+    "source": "066a1fee7e2e10b11a6f9bbabb83c26368eb4b6dd263b16de731a56506573002"
+  },
+  "frozen_food.py": {
+    "released": "84f1789241978a12b343da6ae2fadb47215b1c664b98bf878c0e18cd4598d8d1",
+    "source": "e23f7e4f96b92235562bde8ae8a989a429780b042e8e50da6c9e373f83c8a39f"
+  },
+  "furniture.py": {
+    "released": "84449401a91974f829d3415f9b623f3f1fb0dba7f66f65ab64b4b68a4a5df226",
+    "source": "afff482e1b59361d4f43eff54fefca963c150c291dd50ad01254bc2259b2c033"
+  },
+  "kitchen130.py": {
+    "released": "a96e45114389531c9ee5e4699c5bbdcd6724145e976115b9c4b7088cefcd8227",
+    "source": "a96e45114389531c9ee5e4699c5bbdcd6724145e976115b9c4b7088cefcd8227"
+  },
+  "kitchen39.py": {
+    "released": "73f5960c9931094a08e5b2f76206c9f2a0b4d323a427880bc449008c009ca6f7",
+    "source": "73f5960c9931094a08e5b2f76206c9f2a0b4d323a427880bc449008c009ca6f7"
+  },
+  "oven120.py": {
+    "released": "34210621fbd22b1c4ae027b554e393a725e968a308c7d32be1250a9c28151485",
+    "source": "34210621fbd22b1c4ae027b554e393a725e968a308c7d32be1250a9c28151485"
+  },
+  "oven39.py": {
+    "released": "92432922779cf9ef2d6ca2318c1412f51f8e45bd68c00ef49d498eef0f1b4411",
+    "source": "92432922779cf9ef2d6ca2318c1412f51f8e45bd68c00ef49d498eef0f1b4411"
+  },
+  "oven_c.py": {
+    "released": "04df12fe817c6f0068b86d38e1637ef5296c5b98c89551c78d533f0a82f5e446",
+    "source": "04df12fe817c6f0068b86d38e1637ef5296c5b98c89551c78d533f0a82f5e446"
+  },
+  "placement125.py": {
+    "released": "2c19a8445e02680182960a65b8a0216cd64b26453242126c1301c4f96fda3330",
+    "source": "2c19a8445e02680182960a65b8a0216cd64b26453242126c1301c4f96fda3330"
+  },
+  "placement130.py": {
+    "released": "90346f1b5734e646f19f783ee425bb2100ad5cfa7d786f21c9f00dedbffd535c",
+    "source": "90346f1b5734e646f19f783ee425bb2100ad5cfa7d786f21c9f00dedbffd535c"
+  },
+  "prodev/fold_text.py": {
+    "released": "45b45282a4257f9aca7450a4ec1d5d09812721eba95fcc1b89e2aac6cdf97168",
+    "source": "45b45282a4257f9aca7450a4ec1d5d09812721eba95fcc1b89e2aac6cdf97168"
+  },
+  "prodev/p1_relations.py": {
+    "released": "9709adb24a585d4bc470dbeaf68dbaf24001f1aa9926d0596af05049fedbc2e5",
+    "source": "a32a2b6c852bd78ed0031b1ea00f5ff52e1b43c70ed19026974df3d274e4e524"
+  },
+  "prodev/p1_sensing.py": {
+    "released": "3fc9a5e3b0a7be0b138cca265640d109d8eb2aa7fffddf40eae4e11645a76022",
+    "source": "3fc9a5e3b0a7be0b138cca265640d109d8eb2aa7fffddf40eae4e11645a76022"
+  },
+  "prodev/p1_spatial.py": {
+    "released": "a5a8613b1177f89b7e09664b64723b8f7104bc521c07347945359ccb2dec14b9",
+    "source": "a5a8613b1177f89b7e09664b64723b8f7104bc521c07347945359ccb2dec14b9"
+  },
+  "prodev/p2_basket.py": {
+    "released": "776689d9ac9e15f8424c9d54ce6f14827b027d302e98ace084d25390052a2369",
+    "source": "776689d9ac9e15f8424c9d54ce6f14827b027d302e98ace084d25390052a2369"
+  },
+  "prodev/p2_kitchen.py": {
+    "released": "9efaaf51da2092e7d7b9a15ae47b09fab94c79bbd9faff5883806cc734369baa",
+    "source": "9efaaf51da2092e7d7b9a15ae47b09fab94c79bbd9faff5883806cc734369baa"
+  },
+  "prodev/p2_oven.py": {
+    "released": "4a32ed057115e23c94de95804771be72d6379d5a256aa0da3eacaf86c299896a",
+    "source": "4a32ed057115e23c94de95804771be72d6379d5a256aa0da3eacaf86c299896a"
+  },
+  "prodev/p2_policy.py": {
+    "released": "38217db3a05c995da1e1503d45ba795c94235ce3e785308a4b51264fcb25786b",
+    "source": "38217db3a05c995da1e1503d45ba795c94235ce3e785308a4b51264fcb25786b"
+  },
+  "prodev/p2_sequence.py": {
+    "released": "47ae893689b693b87a7e44b8a296a027a690003fd691605af966cec9600d43a9",
+    "source": "47ae893689b693b87a7e44b8a296a027a690003fd691605af966cec9600d43a9"
+  },
+  "prodev/packaging_prior.py": {
+    "released": "7f4df51a6545281452ad5076e82484f5ab48039fdfe3e31eb90118e5ce368f78",
+    "source": "7f4df51a6545281452ad5076e82484f5ab48039fdfe3e31eb90118e5ce368f78"
+  },
+  "prodev/policy.py": {
+    "released": "48c2481bf33e4a68610f6b841d8e25034e546de27a501b7cc94afc16eef20e80",
+    "source": "48c2481bf33e4a68610f6b841d8e25034e546de27a501b7cc94afc16eef20e80"
+  },
+  "prodev/pro_basket.py": {
+    "released": "1d3c4436a9b384719d4c190ce7834242abbe605e5472ba8b5232e941b5ebca69",
+    "source": "1d3c4436a9b384719d4c190ce7834242abbe605e5472ba8b5232e941b5ebca69"
+  },
+  "prodev/pro_kitchen.py": {
+    "released": "462e3f2d6c2575f87067c0ee90810a6ae25ab3231eb149449b5aac1444fe844c",
+    "source": "462e3f2d6c2575f87067c0ee90810a6ae25ab3231eb149449b5aac1444fe844c"
+  },
+  "prodev/pro_sequence.py": {
+    "released": "ca804b6b890c27ddf8cc0a17c61ee8c51c4ac52a02a63ffa1fb874c031f54859",
+    "source": "ca804b6b890c27ddf8cc0a17c61ee8c51c4ac52a02a63ffa1fb874c031f54859"
+  },
+  "prodev/pro_spatial.py": {
+    "released": "bf8fd9a4ca5ec1d44b934c146163f6a49a68ae85cfecd2c6cda3b391fc7260cc",
+    "source": "bf8fd9a4ca5ec1d44b934c146163f6a49a68ae85cfecd2c6cda3b391fc7260cc"
+  },
+  "prodev/relief.py": {
+    "released": "5fff3e186110ab0a211fe3917085133a2710fc29e8d87635ae228a328e02578f",
+    "source": "5fff3e186110ab0a211fe3917085133a2710fc29e8d87635ae228a328e02578f"
+  },
+  "read_labels.py": {
+    "released": "60aafa87e918888df4e8ff040edf6c5dfc3a8e6b10206df8b9e2a1772ee74f4b",
+    "source": "4bd79d5881e6a746eeede1a6f321eff755137f607150b12c27d6620eb670ff54"
+  },
+  "recipe.py": {
+    "extraction": true,
+    "released": "fa0e49ed321be55f70312adb55d7fdd0e6fbbcab5e0380c2c83cba12f867c0af"
+  },
+  "relations.py": {
+    "released": "f76e88522fea65ea6720542a5fe1b46fb5ea46eff9c7dc0ac1b2d64b2d05eb96",
+    "source": "448b25cecb6e57b3be195052a4b778535477c7922b9340a6aa5d920456646b7a"
+  },
+  "retrieve.py": {
+    "released": "c32feba47543e3b92ab4efc407cfa1a70337442706e39e381b8f9bcc2b07a771",
+    "source": "fc99191fcf453f1cf5dffa712cf6c4e2a2de9b43ebe42069fce87456b27e8c5e"
+  },
+  "rgbd.py": {
+    "released": "2520a8e0c44e044bf1b989327e2b691fb4013ce221f54ddc2043fa8888217a5e",
+    "source": "5fb619705f1045cee57c35107ab33a57383255da5900208b8175c4f6f6b73075"
+  },
+  "rims.py": {
+    "released": "9e2f33f5878c3be20da5010b2ae925f5ec200d3c82ea5b208a9ac5e0d3dc287b",
+    "source": "64604fc12836a3e2e89d5dfffa9984f517dfd53fd3641f6ae50baf1bfb1e31a6"
+  },
+  "sensing.py": {
+    "released": "553d94b0de4084b83de2a0384da470411610b80bc480c67194a2cf3495dd83a7",
+    "source": "553d94b0de4084b83de2a0384da470411610b80bc480c67194a2cf3495dd83a7"
+  },
+  "sequence130.py": {
+    "released": "2e532cb827582bd3dc44ec3255272017eff5bae1c0fc8c79db12d9e1ebc8a0dd",
+    "source": "2e532cb827582bd3dc44ec3255272017eff5bae1c0fc8c79db12d9e1ebc8a0dd"
+  },
+  "sequence_d.py": {
+    "released": "e2d76e92518a3f822bbe089d0b3ab113ec1db51bd975eba36deca19efe6f3e43",
+    "source": "e2d76e92518a3f822bbe089d0b3ab113ec1db51bd975eba36deca19efe6f3e43"
+  },
+  "spatial120.py": {
+    "released": "ff9eb2e91689c5d49b227c200e83747f8fd54892c40d7fa89ca35b4963889d80",
+    "source": "ff9eb2e91689c5d49b227c200e83747f8fd54892c40d7fa89ca35b4963889d80"
+  },
+  "support120.py": {
+    "released": "81f0289f3a0407276896a23d6b15c3ff39ec1d0498e00a214743c3c59a2e9363",
+    "source": "81f0289f3a0407276896a23d6b15c3ff39ec1d0498e00a214743c3c59a2e9363"
+  },
+  "updated200.py": {
+    "released": "18f298678d9994dc6334d8b79abaf60ad881dd63a631dea4c442f192c6f5f752",
+    "source": "18f298678d9994dc6334d8b79abaf60ad881dd63a631dea4c442f192c6f5f752"
+  },
+  "utensils.py": {
+    "released": "693994a836c3697183da6a6d52c38b49505d7d95f266336826400e95e31a387e",
+    "source": "693994a836c3697183da6a6d52c38b49505d7d95f266336826400e95e31a387e"
+  },
+  "v200_route.py": {
+    "released": "66c87f9e4d160e3a7fe8ee46d6d15fae75674d16e250466279024d3de0b35614",
+    "source": "66c87f9e4d160e3a7fe8ee46d6d15fae75674d16e250466279024d3de0b35614"
+  }
+}

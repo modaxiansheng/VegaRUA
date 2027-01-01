@@ -1,0 +1,774 @@
+{
+ "by_perturbation": {
+  "env": {
+   "finish": {
+    "ci": [
+     0.3835,
+     0.642
+    ],
+    "mean": 0.513,
+    "observed": 0.513,
+    "success": 1026,
+    "upper": 0.513
+   },
+   "measured": 2000,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.414,
+     0.664
+    ],
+    "mean": 0.539,
+    "observed": 0.539,
+    "success": 1078,
+    "upper": 0.539
+   },
+   "reused": 0,
+   "tasks": 40,
+   "unobserved": 0
+  },
+  "lan": {
+   "finish": {
+    "ci": [
+     0.3735,
+     0.598
+    ],
+    "mean": 0.486,
+    "observed": 0.4864864864864865,
+    "success": 972,
+    "upper": 0.487
+   },
+   "measured": 1998,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.4225,
+     0.6385
+    ],
+    "mean": 0.5325,
+    "observed": 0.5330330330330331,
+    "success": 1065,
+    "upper": 0.5335
+   },
+   "reused": 200,
+   "tasks": 40,
+   "unobserved": 2
+  },
+  "lib": {
+   "finish": {
+    "ci": [
+     0.385,
+     0.6305
+    ],
+    "mean": 0.5085,
+    "observed": 0.5085,
+    "success": 1017,
+    "upper": 0.5085
+   },
+   "measured": 2000,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.424,
+     0.6585
+    ],
+    "mean": 0.5415,
+    "observed": 0.5415,
+    "success": 1083,
+    "upper": 0.5415
+   },
+   "reused": 0,
+   "tasks": 40,
+   "unobserved": 0
+  },
+  "object": {
+   "finish": {
+    "ci": [
+     0.3285,
+     0.577
+    ],
+    "mean": 0.453,
+    "observed": 0.4532266133066533,
+    "success": 906,
+    "upper": 0.4535
+   },
+   "measured": 1999,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.3535,
+     0.599
+    ],
+    "mean": 0.477,
+    "observed": 0.47723861930965483,
+    "success": 954,
+    "upper": 0.4775
+   },
+   "reused": 200,
+   "tasks": 40,
+   "unobserved": 1
+  },
+  "swap": {
+   "finish": {
+    "ci": [
+     0.375,
+     0.616
+    ],
+    "mean": 0.497,
+    "observed": 0.497,
+    "success": 994,
+    "upper": 0.497
+   },
+   "measured": 2000,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.421,
+     0.652
+    ],
+    "mean": 0.5375,
+    "observed": 0.5375,
+    "success": 1075,
+    "upper": 0.5375
+   },
+   "reused": 200,
+   "tasks": 40,
+   "unobserved": 0
+  },
+  "task": {
+   "finish": {
+    "ci": [
+     0.421,
+     0.6835
+    ],
+    "mean": 0.5535,
+    "observed": 0.5535,
+    "success": 1107,
+    "upper": 0.5535
+   },
+   "measured": 2000,
+   "n": 2000,
+   "native": {
+    "ci": [
+     0.432,
+     0.6915
+    ],
+    "mean": 0.5625,
+    "observed": 0.5625,
+    "success": 1125,
+    "upper": 0.5625
+   },
+   "reused": 200,
+   "tasks": 40,
+   "unobserved": 0
+  }
+ },
+ "by_suite": {
+  "env-libero_10": {
+   "finish": {
+    "mean": 0.198,
+    "observed": 0.198,
+    "success": 99,
+    "upper": 0.198
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.22,
+    "observed": 0.22,
+    "success": 110,
+    "upper": 0.22
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "env-libero_goal": {
+   "finish": {
+    "mean": 0.386,
+    "observed": 0.386,
+    "success": 193,
+    "upper": 0.386
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.466,
+    "observed": 0.466,
+    "success": 233,
+    "upper": 0.466
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "env-libero_object": {
+   "finish": {
+    "mean": 0.708,
+    "observed": 0.708,
+    "success": 354,
+    "upper": 0.708
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.708,
+    "observed": 0.708,
+    "success": 354,
+    "upper": 0.708
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "env-libero_spatial": {
+   "finish": {
+    "mean": 0.76,
+    "observed": 0.76,
+    "success": 380,
+    "upper": 0.76
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.762,
+    "observed": 0.762,
+    "success": 381,
+    "upper": 0.762
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lan-libero_10": {
+   "finish": {
+    "mean": 0.18,
+    "observed": 0.18072289156626506,
+    "success": 90,
+    "upper": 0.184
+   },
+   "measured": 498,
+   "n": 500,
+   "native": {
+    "mean": 0.272,
+    "observed": 0.27309236947791166,
+    "success": 136,
+    "upper": 0.276
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 2
+  },
+  "lan-libero_goal": {
+   "finish": {
+    "mean": 0.368,
+    "observed": 0.368,
+    "success": 184,
+    "upper": 0.368
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.452,
+    "observed": 0.452,
+    "success": 226,
+    "upper": 0.452
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lan-libero_object": {
+   "finish": {
+    "mean": 0.728,
+    "observed": 0.728,
+    "success": 364,
+    "upper": 0.728
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.736,
+    "observed": 0.736,
+    "success": 368,
+    "upper": 0.736
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lan-libero_spatial": {
+   "finish": {
+    "mean": 0.668,
+    "observed": 0.668,
+    "success": 334,
+    "upper": 0.668
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.67,
+    "observed": 0.67,
+    "success": 335,
+    "upper": 0.67
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lib-libero_10": {
+   "finish": {
+    "mean": 0.17,
+    "observed": 0.17,
+    "success": 85,
+    "upper": 0.17
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.216,
+    "observed": 0.216,
+    "success": 108,
+    "upper": 0.216
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lib-libero_goal": {
+   "finish": {
+    "mean": 0.378,
+    "observed": 0.378,
+    "success": 189,
+    "upper": 0.378
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.46,
+    "observed": 0.46,
+    "success": 230,
+    "upper": 0.46
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lib-libero_object": {
+   "finish": {
+    "mean": 0.768,
+    "observed": 0.768,
+    "success": 384,
+    "upper": 0.768
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.772,
+    "observed": 0.772,
+    "success": 386,
+    "upper": 0.772
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "lib-libero_spatial": {
+   "finish": {
+    "mean": 0.718,
+    "observed": 0.718,
+    "success": 359,
+    "upper": 0.718
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.718,
+    "observed": 0.718,
+    "success": 359,
+    "upper": 0.718
+   },
+   "reused": 0,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "object-libero_10": {
+   "finish": {
+    "mean": 0.186,
+    "observed": 0.18637274549098196,
+    "success": 93,
+    "upper": 0.188
+   },
+   "measured": 499,
+   "n": 500,
+   "native": {
+    "mean": 0.206,
+    "observed": 0.20641282565130262,
+    "success": 103,
+    "upper": 0.208
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 1
+  },
+  "object-libero_goal": {
+   "finish": {
+    "mean": 0.356,
+    "observed": 0.356,
+    "success": 178,
+    "upper": 0.356
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.426,
+    "observed": 0.426,
+    "success": 213,
+    "upper": 0.426
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "object-libero_object": {
+   "finish": {
+    "mean": 0.562,
+    "observed": 0.562,
+    "success": 281,
+    "upper": 0.562
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.568,
+    "observed": 0.568,
+    "success": 284,
+    "upper": 0.568
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "object-libero_spatial": {
+   "finish": {
+    "mean": 0.708,
+    "observed": 0.708,
+    "success": 354,
+    "upper": 0.708
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.708,
+    "observed": 0.708,
+    "success": 354,
+    "upper": 0.708
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "swap-libero_10": {
+   "finish": {
+    "mean": 0.114,
+    "observed": 0.114,
+    "success": 57,
+    "upper": 0.114
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.172,
+    "observed": 0.172,
+    "success": 86,
+    "upper": 0.172
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "swap-libero_goal": {
+   "finish": {
+    "mean": 0.344,
+    "observed": 0.344,
+    "success": 172,
+    "upper": 0.344
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.428,
+    "observed": 0.428,
+    "success": 214,
+    "upper": 0.428
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "swap-libero_object": {
+   "finish": {
+    "mean": 0.808,
+    "observed": 0.808,
+    "success": 404,
+    "upper": 0.808
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.82,
+    "observed": 0.82,
+    "success": 410,
+    "upper": 0.82
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "swap-libero_spatial": {
+   "finish": {
+    "mean": 0.722,
+    "observed": 0.722,
+    "success": 361,
+    "upper": 0.722
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.73,
+    "observed": 0.73,
+    "success": 365,
+    "upper": 0.73
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "task-libero_10": {
+   "finish": {
+    "mean": 0.18,
+    "observed": 0.18,
+    "success": 90,
+    "upper": 0.18
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.192,
+    "observed": 0.192,
+    "success": 96,
+    "upper": 0.192
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "task-libero_goal": {
+   "finish": {
+    "mean": 0.384,
+    "observed": 0.384,
+    "success": 192,
+    "upper": 0.384
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.392,
+    "observed": 0.392,
+    "success": 196,
+    "upper": 0.392
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "task-libero_object": {
+   "finish": {
+    "mean": 0.77,
+    "observed": 0.77,
+    "success": 385,
+    "upper": 0.77
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.778,
+    "observed": 0.778,
+    "success": 389,
+    "upper": 0.778
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  },
+  "task-libero_spatial": {
+   "finish": {
+    "mean": 0.88,
+    "observed": 0.88,
+    "success": 440,
+    "upper": 0.88
+   },
+   "measured": 500,
+   "n": 500,
+   "native": {
+    "mean": 0.888,
+    "observed": 0.888,
+    "success": 444,
+    "upper": 0.888
+   },
+   "reused": 50,
+   "tasks": 10,
+   "unobserved": 0
+  }
+ },
+ "cost": {
+  "libero": {
+   "input_tokens": 217064178,
+   "output_tokens": 1302750,
+   "requests": 10566,
+   "steps": 382139,
+   "wall_s": 242177.48531081993
+  },
+  "pro_earlier": {
+   "input_tokens": 103185927,
+   "output_tokens": 652272,
+   "requests": 4741,
+   "steps": 152032,
+   "wall_s": 99169.66641150508
+  },
+  "pro_new": {
+   "input_tokens": 1082725755,
+   "output_tokens": 6938670,
+   "requests": 52015,
+   "steps": 1785354,
+   "wall_s": 1073802.9683388192
+  }
+ },
+ "env_changed": {
+  "finish": {
+   "ci": [
+    0.4005714285714286,
+    0.6737142857142857
+   ],
+   "mean": 0.5377142857142857,
+   "observed": 0.5377142857142857,
+   "success": 941,
+   "upper": 0.5377142857142857
+  },
+  "measured": 1750,
+  "n": 1750,
+  "native": {
+   "ci": [
+    0.43485714285714283,
+    0.6994285714285714
+   ],
+   "mean": 0.5668571428571428,
+   "observed": 0.5668571428571428,
+   "success": 992,
+   "upper": 0.5668571428571428
+  },
+  "reused": 0,
+  "tasks": 35,
+  "unobserved": 0
+ },
+ "libero": {
+  "finish": {
+   "ci": [
+    0.385,
+    0.6305
+   ],
+   "mean": 0.5085,
+   "observed": 0.5085,
+   "success": 1017,
+   "upper": 0.5085
+  },
+  "measured": 2000,
+  "n": 2000,
+  "native": {
+   "ci": [
+    0.424,
+    0.6585
+   ],
+   "mean": 0.5415,
+   "observed": 0.5415,
+   "success": 1083,
+   "upper": 0.5415
+  },
+  "reused": 0,
+  "tasks": 40,
+  "unobserved": 0
+ },
+ "old": {
+  "finish": {
+   "mean": 0.4825,
+   "observed": 0.4825,
+   "success": 386,
+   "upper": 0.4825
+  },
+  "measured": 800,
+  "n": 800,
+  "native": {
+   "mean": 0.51,
+   "observed": 0.51,
+   "success": 408,
+   "upper": 0.51
+  },
+  "reused": 800,
+  "tasks": 40,
+  "unobserved": 0
+ },
+ "pro": {
+  "finish": {
+   "ci": [
+    0.3966,
+    0.6022
+   ],
+   "mean": 0.5005,
+   "observed": 0.5006501950585176,
+   "success": 5005,
+   "upper": 0.5008
+  },
+  "measured": 9997,
+  "n": 10000,
+  "native": {
+   "ci": [
+    0.4289,
+    0.6288
+   ],
+   "mean": 0.5297,
+   "observed": 0.5298589576873062,
+   "success": 5297,
+   "upper": 0.53
+  },
+  "reused": 800,
+  "tasks": 40,
+  "unobserved": 3
+ },
+ "pro_new": {
+  "finish": {
+   "ci": [
+    0.39804347826086955,
+    0.6042391304347826
+   ],
+   "mean": 0.5020652173913044,
+   "observed": 0.5022289877133848,
+   "success": 4619,
+   "upper": 0.5023913043478261
+  },
+  "measured": 9197,
+  "n": 9200,
+  "native": {
+   "ci": [
+    0.43076086956521736,
+    0.6308695652173913
+   ],
+   "mean": 0.5314130434782609,
+   "observed": 0.5315863868652821,
+   "success": 4889,
+   "upper": 0.5317391304347826
+  },
+  "reused": 0,
+  "tasks": 40,
+  "unobserved": 3
+ }
+}

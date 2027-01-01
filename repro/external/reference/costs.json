@@ -1,0 +1,58 @@
+{
+  "blocks": {
+    "finished": 64,
+    "hours": 47.2006,
+    "interrupted": 0,
+    "interrupted_seconds": 0,
+    "jobs": 64,
+    "seconds": 169922
+  },
+  "dtower": {
+    "finished": 40,
+    "hours": 33.6947,
+    "interrupted": 0,
+    "interrupted_seconds": 0,
+    "jobs": 40,
+    "seconds": 121301
+  },
+  "neutral": {
+    "finished": 72,
+    "hours": 22.7561,
+    "interrupted": 0,
+    "interrupted_seconds": 0,
+    "jobs": 72,
+    "seconds": 81922
+  },
+  "program": {
+    "finished": 240,
+    "hours": 467.9494,
+    "interrupted": 22,
+    "interrupted_seconds": 70428,
+    "jobs": 262,
+    "seconds": 1684618
+  },
+  "rcg": {
+    "finished": 8,
+    "hours": 1.2022,
+    "interrupted": 0,
+    "interrupted_seconds": 0,
+    "jobs": 8,
+    "seconds": 4328
+  },
+  "total": {
+    "finished": 538,
+    "hours": 629.0189,
+    "interrupted": 22,
+    "interrupted_seconds": 70428,
+    "jobs": 560,
+    "seconds": 2264468
+  },
+  "x3": {
+    "finished": 114,
+    "hours": 56.2158,
+    "interrupted": 0,
+    "interrupted_seconds": 0,
+    "jobs": 114,
+    "seconds": 202377
+  }
+}

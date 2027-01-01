@@ -1,0 +1,4367 @@
+{
+  "gemma": {
+    "blocks": {
+      "P0": {
+        "calls": 672,
+        "native": 256,
+        "ticks": 71047,
+        "transfers": 1039
+      },
+      "T0": {
+        "calls": 674,
+        "native": 223,
+        "ticks": 73033,
+        "transfers": 1053
+      },
+      "V0": {
+        "calls": 671,
+        "native": 238,
+        "ticks": 55950,
+        "transfers": 824
+      },
+      "V0-P0": {
+        "V_only": 35,
+        "baseline_only": 53,
+        "both": 203,
+        "n": 391,
+        "neither": 100,
+        "net": -18,
+        "partition": {
+          "corrected": {
+            "V_only": 9,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 26,
+            "neither": 17,
+            "net": 9
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 26,
+            "baseline_only": 53,
+            "both": 203,
+            "n": 360,
+            "neither": 78,
+            "net": -27
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 61,
+        "baseline_only": 46,
+        "both": 177,
+        "n": 391,
+        "neither": 107,
+        "net": 15,
+        "partition": {
+          "corrected": {
+            "V_only": 7,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 22,
+            "neither": 15,
+            "net": 7
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 54,
+            "baseline_only": 46,
+            "both": 177,
+            "n": 364,
+            "neither": 87,
+            "net": 8
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 58,
+        "baseline_only": 55,
+        "both": 180,
+        "n": 391,
+        "neither": 98,
+        "net": 3,
+        "partition": {
+          "corrected": {
+            "V_only": 11,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 27,
+            "neither": 16,
+            "net": 11
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 47,
+            "baseline_only": 55,
+            "both": 180,
+            "n": 359,
+            "neither": 77,
+            "net": -8
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 125,
+        "baseline_only": 3,
+        "both": 113,
+        "n": 391,
+        "neither": 150,
+        "net": 122,
+        "partition": {
+          "corrected": {
+            "V_only": 53,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 94,
+            "neither": 41,
+            "net": 53
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 1,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 72,
+            "baseline_only": 3,
+            "both": 113,
+            "n": 291,
+            "neither": 103,
+            "net": 69
+          }
+        }
+      },
+      "W0": {
+        "calls": 674,
+        "native": 235,
+        "ticks": 72462,
+        "transfers": 1049
+      },
+      "X0": {
+        "calls": 671,
+        "native": 116,
+        "ticks": 63676,
+        "transfers": 893
+      },
+      "paired": 391,
+      "starts": 391
+    },
+    "expert": {
+      "all": {
+        "P0": 1653,
+        "T0": 1665,
+        "V0": 1745,
+        "V0-P0": {
+          "V_only": 108,
+          "baseline_only": 16,
+          "both": 1637,
+          "n": 1900,
+          "neither": 139,
+          "net": 92
+        },
+        "V0-T0": {
+          "V_only": 102,
+          "baseline_only": 22,
+          "both": 1643,
+          "n": 1900,
+          "neither": 133,
+          "net": 80
+        },
+        "V0-W0": {
+          "V_only": 115,
+          "baseline_only": 29,
+          "both": 1630,
+          "n": 1900,
+          "neither": 126,
+          "net": 86
+        },
+        "V0-X0": {
+          "V_only": 479,
+          "baseline_only": 69,
+          "both": 1266,
+          "n": 1900,
+          "neither": 86,
+          "net": 410
+        },
+        "W0": 1659,
+        "X0": 1335,
+        "n": 1900,
+        "rank": 1470
+      },
+      "rank_correct": {
+        "P0": 1442,
+        "T0": 1446,
+        "V0": 1447,
+        "V0-P0": {
+          "V_only": 12,
+          "baseline_only": 7,
+          "both": 1435,
+          "n": 1470,
+          "neither": 16,
+          "net": 5
+        },
+        "V0-T0": {
+          "V_only": 11,
+          "baseline_only": 10,
+          "both": 1436,
+          "n": 1470,
+          "neither": 13,
+          "net": 1
+        },
+        "V0-W0": {
+          "V_only": 19,
+          "baseline_only": 13,
+          "both": 1428,
+          "n": 1470,
+          "neither": 10,
+          "net": 6
+        },
+        "V0-X0": {
+          "V_only": 272,
+          "baseline_only": 10,
+          "both": 1175,
+          "n": 1470,
+          "neither": 13,
+          "net": 262
+        },
+        "W0": 1441,
+        "X0": 1185,
+        "n": 1470,
+        "rank": 1470
+      },
+      "rank_wrong": {
+        "P0": 211,
+        "T0": 219,
+        "V0": 298,
+        "V0-P0": {
+          "V_only": 96,
+          "baseline_only": 9,
+          "both": 202,
+          "n": 430,
+          "neither": 123,
+          "net": 87
+        },
+        "V0-T0": {
+          "V_only": 91,
+          "baseline_only": 12,
+          "both": 207,
+          "n": 430,
+          "neither": 120,
+          "net": 79
+        },
+        "V0-W0": {
+          "V_only": 96,
+          "baseline_only": 16,
+          "both": 202,
+          "n": 430,
+          "neither": 116,
+          "net": 80
+        },
+        "V0-X0": {
+          "V_only": 207,
+          "baseline_only": 59,
+          "both": 91,
+          "n": 430,
+          "neither": 73,
+          "net": 148
+        },
+        "W0": 218,
+        "X0": 150,
+        "n": 430,
+        "rank": 0
+      }
+    },
+    "free": {
+      "P0": {
+        "calls": 108,
+        "native": 8,
+        "ticks": 14486,
+        "transfers": 165
+      },
+      "T0": {
+        "calls": 99,
+        "native": 6,
+        "ticks": 13389,
+        "transfers": 153
+      },
+      "V0": {
+        "calls": 109,
+        "native": 9,
+        "ticks": 13353,
+        "transfers": 154
+      },
+      "V0-P0": {
+        "V_only": 5,
+        "baseline_only": 4,
+        "both": 4,
+        "n": 40,
+        "neither": 27,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 5,
+            "baseline_only": 4,
+            "both": 4,
+            "n": 40,
+            "neither": 27,
+            "net": 1
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 6,
+        "baseline_only": 3,
+        "both": 3,
+        "n": 40,
+        "neither": 28,
+        "net": 3,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 6,
+            "baseline_only": 3,
+            "both": 3,
+            "n": 40,
+            "neither": 28,
+            "net": 3
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 5,
+        "baseline_only": 6,
+        "both": 4,
+        "n": 40,
+        "neither": 25,
+        "net": -1,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 5,
+            "baseline_only": 6,
+            "both": 4,
+            "n": 40,
+            "neither": 25,
+            "net": -1
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 5,
+        "baseline_only": 5,
+        "both": 4,
+        "n": 40,
+        "neither": 26,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 5,
+            "baseline_only": 5,
+            "both": 4,
+            "n": 40,
+            "neither": 26,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 98,
+        "native": 10,
+        "ticks": 13936,
+        "transfers": 160
+      },
+      "X0": {
+        "calls": 110,
+        "native": 9,
+        "ticks": 12897,
+        "transfers": 150
+      },
+      "paired": 40,
+      "starts": 40
+    },
+    "icon-casa": {
+      "all": {
+        "P0": 270,
+        "T0": 270,
+        "V0": 343,
+        "V0-P0": {
+          "V_only": 86,
+          "baseline_only": 13,
+          "both": 257,
+          "n": 415,
+          "neither": 59,
+          "net": 73
+        },
+        "V0-T0": {
+          "V_only": 87,
+          "baseline_only": 14,
+          "both": 256,
+          "n": 415,
+          "neither": 58,
+          "net": 73
+        },
+        "V0-W0": {
+          "V_only": 89,
+          "baseline_only": 15,
+          "both": 254,
+          "n": 415,
+          "neither": 57,
+          "net": 74
+        },
+        "V0-X0": {
+          "V_only": 249,
+          "baseline_only": 40,
+          "both": 94,
+          "n": 415,
+          "neither": 32,
+          "net": 209
+        },
+        "W0": 269,
+        "X0": 134,
+        "n": 415,
+        "rank": 208
+      },
+      "rank_correct": {
+        "P0": 175,
+        "T0": 184,
+        "V0": 189,
+        "V0-P0": {
+          "V_only": 22,
+          "baseline_only": 8,
+          "both": 167,
+          "n": 208,
+          "neither": 11,
+          "net": 14
+        },
+        "V0-T0": {
+          "V_only": 14,
+          "baseline_only": 9,
+          "both": 175,
+          "n": 208,
+          "neither": 10,
+          "net": 5
+        },
+        "V0-W0": {
+          "V_only": 14,
+          "baseline_only": 10,
+          "both": 175,
+          "n": 208,
+          "neither": 9,
+          "net": 4
+        },
+        "V0-X0": {
+          "V_only": 129,
+          "baseline_only": 13,
+          "both": 60,
+          "n": 208,
+          "neither": 6,
+          "net": 116
+        },
+        "W0": 185,
+        "X0": 73,
+        "n": 208,
+        "rank": 208
+      },
+      "rank_wrong": {
+        "P0": 95,
+        "T0": 86,
+        "V0": 154,
+        "V0-P0": {
+          "V_only": 64,
+          "baseline_only": 5,
+          "both": 90,
+          "n": 207,
+          "neither": 48,
+          "net": 59
+        },
+        "V0-T0": {
+          "V_only": 73,
+          "baseline_only": 5,
+          "both": 81,
+          "n": 207,
+          "neither": 48,
+          "net": 68
+        },
+        "V0-W0": {
+          "V_only": 75,
+          "baseline_only": 5,
+          "both": 79,
+          "n": 207,
+          "neither": 48,
+          "net": 70
+        },
+        "V0-X0": {
+          "V_only": 120,
+          "baseline_only": 27,
+          "both": 34,
+          "n": 207,
+          "neither": 26,
+          "net": 93
+        },
+        "W0": 84,
+        "X0": 61,
+        "n": 207,
+        "rank": 0
+      }
+    },
+    "icon-dojo": {
+      "all": {
+        "P0": 405,
+        "T0": 392,
+        "V0": 484,
+        "V0-P0": {
+          "V_only": 101,
+          "baseline_only": 22,
+          "both": 383,
+          "n": 555,
+          "neither": 49,
+          "net": 79
+        },
+        "V0-T0": {
+          "V_only": 115,
+          "baseline_only": 23,
+          "both": 369,
+          "n": 555,
+          "neither": 48,
+          "net": 92
+        },
+        "V0-W0": {
+          "V_only": 113,
+          "baseline_only": 18,
+          "both": 371,
+          "n": 555,
+          "neither": 53,
+          "net": 95
+        },
+        "V0-X0": {
+          "V_only": 313,
+          "baseline_only": 39,
+          "both": 171,
+          "n": 555,
+          "neither": 32,
+          "net": 274
+        },
+        "W0": 389,
+        "X0": 210,
+        "n": 555,
+        "rank": 279
+      },
+      "rank_correct": {
+        "P0": 245,
+        "T0": 250,
+        "V0": 260,
+        "V0-P0": {
+          "V_only": 27,
+          "baseline_only": 12,
+          "both": 233,
+          "n": 279,
+          "neither": 7,
+          "net": 15
+        },
+        "V0-T0": {
+          "V_only": 22,
+          "baseline_only": 12,
+          "both": 238,
+          "n": 279,
+          "neither": 7,
+          "net": 10
+        },
+        "V0-W0": {
+          "V_only": 24,
+          "baseline_only": 11,
+          "both": 236,
+          "n": 279,
+          "neither": 8,
+          "net": 13
+        },
+        "V0-X0": {
+          "V_only": 146,
+          "baseline_only": 11,
+          "both": 114,
+          "n": 279,
+          "neither": 8,
+          "net": 135
+        },
+        "W0": 247,
+        "X0": 125,
+        "n": 279,
+        "rank": 279
+      },
+      "rank_wrong": {
+        "P0": 160,
+        "T0": 142,
+        "V0": 224,
+        "V0-P0": {
+          "V_only": 74,
+          "baseline_only": 10,
+          "both": 150,
+          "n": 276,
+          "neither": 42,
+          "net": 64
+        },
+        "V0-T0": {
+          "V_only": 93,
+          "baseline_only": 11,
+          "both": 131,
+          "n": 276,
+          "neither": 41,
+          "net": 82
+        },
+        "V0-W0": {
+          "V_only": 89,
+          "baseline_only": 7,
+          "both": 135,
+          "n": 276,
+          "neither": 45,
+          "net": 82
+        },
+        "V0-X0": {
+          "V_only": 167,
+          "baseline_only": 28,
+          "both": 57,
+          "n": 276,
+          "neither": 24,
+          "net": 139
+        },
+        "W0": 142,
+        "X0": 85,
+        "n": 276,
+        "rank": 0
+      }
+    },
+    "icon-twin": {
+      "all": {
+        "P0": 432,
+        "T0": 427,
+        "V0": 453,
+        "V0-P0": {
+          "V_only": 24,
+          "baseline_only": 3,
+          "both": 429,
+          "n": 470,
+          "neither": 14,
+          "net": 21
+        },
+        "V0-T0": {
+          "V_only": 30,
+          "baseline_only": 4,
+          "both": 423,
+          "n": 470,
+          "neither": 13,
+          "net": 26
+        },
+        "V0-W0": {
+          "V_only": 24,
+          "baseline_only": 4,
+          "both": 429,
+          "n": 470,
+          "neither": 13,
+          "net": 20
+        },
+        "V0-X0": {
+          "V_only": 121,
+          "baseline_only": 4,
+          "both": 332,
+          "n": 470,
+          "neither": 13,
+          "net": 117
+        },
+        "W0": 433,
+        "X0": 336,
+        "n": 470,
+        "rank": 229
+      },
+      "rank_correct": {
+        "P0": 224,
+        "T0": 224,
+        "V0": 225,
+        "V0-P0": {
+          "V_only": 2,
+          "baseline_only": 1,
+          "both": 223,
+          "n": 229,
+          "neither": 3,
+          "net": 1
+        },
+        "V0-T0": {
+          "V_only": 4,
+          "baseline_only": 3,
+          "both": 221,
+          "n": 229,
+          "neither": 1,
+          "net": 1
+        },
+        "V0-W0": {
+          "V_only": 4,
+          "baseline_only": 2,
+          "both": 221,
+          "n": 229,
+          "neither": 2,
+          "net": 2
+        },
+        "V0-X0": {
+          "V_only": 48,
+          "baseline_only": 0,
+          "both": 177,
+          "n": 229,
+          "neither": 4,
+          "net": 48
+        },
+        "W0": 223,
+        "X0": 177,
+        "n": 229,
+        "rank": 229
+      },
+      "rank_wrong": {
+        "P0": 208,
+        "T0": 203,
+        "V0": 228,
+        "V0-P0": {
+          "V_only": 22,
+          "baseline_only": 2,
+          "both": 206,
+          "n": 241,
+          "neither": 11,
+          "net": 20
+        },
+        "V0-T0": {
+          "V_only": 26,
+          "baseline_only": 1,
+          "both": 202,
+          "n": 241,
+          "neither": 12,
+          "net": 25
+        },
+        "V0-W0": {
+          "V_only": 20,
+          "baseline_only": 2,
+          "both": 208,
+          "n": 241,
+          "neither": 11,
+          "net": 18
+        },
+        "V0-X0": {
+          "V_only": 73,
+          "baseline_only": 4,
+          "both": 155,
+          "n": 241,
+          "neither": 9,
+          "net": 69
+        },
+        "W0": 210,
+        "X0": 159,
+        "n": 241,
+        "rank": 0
+      }
+    },
+    "ordered": {
+      "P0": {
+        "calls": 108,
+        "native": 3,
+        "ticks": 11673,
+        "transfers": 141
+      },
+      "T0": {
+        "calls": 107,
+        "native": 0,
+        "ticks": 13321,
+        "transfers": 165
+      },
+      "V0": {
+        "calls": 100,
+        "native": 3,
+        "ticks": 8107,
+        "transfers": 96
+      },
+      "V0-P0": {
+        "V_only": 3,
+        "baseline_only": 3,
+        "both": 0,
+        "n": 40,
+        "neither": 34,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 6,
+            "neither": 6,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 3,
+            "baseline_only": 3,
+            "both": 0,
+            "n": 34,
+            "neither": 28,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 3,
+        "baseline_only": 0,
+        "both": 0,
+        "n": 40,
+        "neither": 37,
+        "net": 3,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 4,
+            "neither": 4,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 3,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 36,
+            "neither": 33,
+            "net": 3
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 2,
+        "baseline_only": 1,
+        "both": 1,
+        "n": 40,
+        "neither": 36,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 4,
+            "neither": 4,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 2,
+            "baseline_only": 1,
+            "both": 1,
+            "n": 36,
+            "neither": 32,
+            "net": 1
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 3,
+        "baseline_only": 0,
+        "both": 0,
+        "n": 40,
+        "neither": 37,
+        "net": 3,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 13,
+            "neither": 13,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 3,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 27,
+            "neither": 24,
+            "net": 3
+          }
+        }
+      },
+      "W0": {
+        "calls": 114,
+        "native": 2,
+        "ticks": 13188,
+        "transfers": 162
+      },
+      "X0": {
+        "calls": 106,
+        "native": 0,
+        "ticks": 10411,
+        "transfers": 127
+      },
+      "paired": 40,
+      "starts": 40
+    },
+    "rcg": {
+      "P0": {
+        "calls": 78,
+        "ever": 81,
+        "native": 81,
+        "ticks": 16462,
+        "transfers": 116
+      },
+      "T0": {
+        "calls": 78,
+        "ever": 82,
+        "native": 82,
+        "ticks": 16450,
+        "transfers": 116
+      },
+      "V0": {
+        "calls": 78,
+        "ever": 82,
+        "native": 82,
+        "ticks": 16450,
+        "transfers": 116
+      },
+      "V0-P0": {
+        "V_only": 1,
+        "baseline_only": 0,
+        "both": 81,
+        "n": 120,
+        "neither": 38,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 0,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 57,
+            "n": 77,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 0,
+        "baseline_only": 0,
+        "both": 82,
+        "n": 120,
+        "neither": 38,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 58,
+            "n": 78,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 0,
+        "baseline_only": 0,
+        "both": 82,
+        "n": 120,
+        "neither": 38,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 58,
+            "n": 78,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 13,
+        "baseline_only": 0,
+        "both": 69,
+        "n": 120,
+        "neither": 38,
+        "net": 13,
+        "partition": {
+          "corrected": {
+            "V_only": 13,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 19,
+            "neither": 6,
+            "net": 13
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 2,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 45,
+            "n": 57,
+            "neither": 12,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 78,
+        "ever": 82,
+        "native": 82,
+        "ticks": 16450,
+        "transfers": 116
+      },
+      "X0": {
+        "calls": 78,
+        "ever": 69,
+        "native": 69,
+        "ticks": 16355,
+        "transfers": 116
+      },
+      "ceiling": {
+        "ever": 84,
+        "native": 84
+      },
+      "direction": {
+        "ever": 82,
+        "native": 82
+      },
+      "paired": 120,
+      "rank": {
+        "ever": 64,
+        "native": 64
+      },
+      "starts": 120
+    }
+  },
+  "pooled": {
+    "blocks": {
+      "P0": {
+        "calls": 1332,
+        "native": 429,
+        "ticks": 139981,
+        "transfers": 2033
+      },
+      "T0": {
+        "calls": 1344,
+        "native": 410,
+        "ticks": 144829,
+        "transfers": 2090
+      },
+      "V0": {
+        "calls": 1342,
+        "native": 499,
+        "ticks": 127164,
+        "transfers": 1875
+      },
+      "V0-P0": {
+        "V_only": 140,
+        "baseline_only": 70,
+        "both": 359,
+        "n": 782,
+        "neither": 213,
+        "net": 70,
+        "partition": {
+          "corrected": {
+            "V_only": 64,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 94,
+            "neither": 30,
+            "net": 64
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 3,
+            "neither": 3,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 2,
+            "both": 0,
+            "n": 3,
+            "neither": 1,
+            "net": -2
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 10,
+            "neither": 10,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 76,
+            "baseline_only": 68,
+            "both": 359,
+            "n": 672,
+            "neither": 169,
+            "net": 8
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 160,
+        "baseline_only": 71,
+        "both": 339,
+        "n": 782,
+        "neither": 212,
+        "net": 89,
+        "partition": {
+          "corrected": {
+            "V_only": 63,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 89,
+            "neither": 26,
+            "net": 63
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 2,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 1,
+            "both": 0,
+            "n": 3,
+            "neither": 2,
+            "net": -1
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 10,
+            "neither": 10,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 97,
+            "baseline_only": 70,
+            "both": 339,
+            "n": 678,
+            "neither": 172,
+            "net": 27
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 155,
+        "baseline_only": 84,
+        "both": 344,
+        "n": 782,
+        "neither": 199,
+        "net": 71,
+        "partition": {
+          "corrected": {
+            "V_only": 59,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 84,
+            "neither": 25,
+            "net": 59
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 1,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 1,
+            "both": 0,
+            "n": 5,
+            "neither": 4,
+            "net": -1
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 10,
+            "neither": 10,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 96,
+            "baseline_only": 83,
+            "both": 344,
+            "n": 682,
+            "neither": 159,
+            "net": 13
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 306,
+        "baseline_only": 8,
+        "both": 193,
+        "n": 782,
+        "neither": 275,
+        "net": 298,
+        "partition": {
+          "corrected": {
+            "V_only": 185,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 273,
+            "neither": 88,
+            "net": 185
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 3,
+            "neither": 3,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 2,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 10,
+            "neither": 10,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 121,
+            "baseline_only": 8,
+            "both": 193,
+            "n": 494,
+            "neither": 172,
+            "net": 113
+          }
+        }
+      },
+      "W0": {
+        "calls": 1349,
+        "native": 428,
+        "ticks": 145272,
+        "transfers": 2100
+      },
+      "X0": {
+        "calls": 1342,
+        "native": 201,
+        "ticks": 138391,
+        "transfers": 1940
+      },
+      "paired": 782,
+      "starts": 391
+    },
+    "expert": {
+      "all": {
+        "P0": 3375,
+        "T0": 3386,
+        "V0": 3498,
+        "V0-P0": {
+          "V_only": 179,
+          "baseline_only": 56,
+          "both": 3319,
+          "n": 3800,
+          "neither": 246,
+          "net": 123
+        },
+        "V0-T0": {
+          "V_only": 192,
+          "baseline_only": 80,
+          "both": 3306,
+          "n": 3800,
+          "neither": 222,
+          "net": 112
+        },
+        "V0-W0": {
+          "V_only": 203,
+          "baseline_only": 88,
+          "both": 3295,
+          "n": 3800,
+          "neither": 214,
+          "net": 115
+        },
+        "V0-X0": {
+          "V_only": 1065,
+          "baseline_only": 136,
+          "both": 2433,
+          "n": 3800,
+          "neither": 166,
+          "net": 929
+        },
+        "W0": 3383,
+        "X0": 2569,
+        "n": 3800,
+        "rank": 2940
+      },
+      "rank_correct": {
+        "P0": 2857,
+        "T0": 2836,
+        "V0": 2879,
+        "V0-P0": {
+          "V_only": 44,
+          "baseline_only": 22,
+          "both": 2835,
+          "n": 2940,
+          "neither": 39,
+          "net": 22
+        },
+        "V0-T0": {
+          "V_only": 65,
+          "baseline_only": 22,
+          "both": 2814,
+          "n": 2940,
+          "neither": 39,
+          "net": 43
+        },
+        "V0-W0": {
+          "V_only": 73,
+          "baseline_only": 22,
+          "both": 2806,
+          "n": 2940,
+          "neither": 39,
+          "net": 51
+        },
+        "V0-X0": {
+          "V_only": 675,
+          "baseline_only": 27,
+          "both": 2204,
+          "n": 2940,
+          "neither": 34,
+          "net": 648
+        },
+        "W0": 2828,
+        "X0": 2231,
+        "n": 2940,
+        "rank": 2940
+      },
+      "rank_wrong": {
+        "P0": 518,
+        "T0": 550,
+        "V0": 619,
+        "V0-P0": {
+          "V_only": 135,
+          "baseline_only": 34,
+          "both": 484,
+          "n": 860,
+          "neither": 207,
+          "net": 101
+        },
+        "V0-T0": {
+          "V_only": 127,
+          "baseline_only": 58,
+          "both": 492,
+          "n": 860,
+          "neither": 183,
+          "net": 69
+        },
+        "V0-W0": {
+          "V_only": 130,
+          "baseline_only": 66,
+          "both": 489,
+          "n": 860,
+          "neither": 175,
+          "net": 64
+        },
+        "V0-X0": {
+          "V_only": 390,
+          "baseline_only": 109,
+          "both": 229,
+          "n": 860,
+          "neither": 132,
+          "net": 281
+        },
+        "W0": 555,
+        "X0": 338,
+        "n": 860,
+        "rank": 0
+      }
+    },
+    "free": {
+      "P0": {
+        "calls": 211,
+        "native": 16,
+        "ticks": 27839,
+        "transfers": 318
+      },
+      "T0": {
+        "calls": 217,
+        "native": 17,
+        "ticks": 27434,
+        "transfers": 315
+      },
+      "V0": {
+        "calls": 219,
+        "native": 21,
+        "ticks": 25963,
+        "transfers": 304
+      },
+      "V0-P0": {
+        "V_only": 11,
+        "baseline_only": 6,
+        "both": 10,
+        "n": 80,
+        "neither": 53,
+        "net": 5,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 11,
+            "baseline_only": 6,
+            "both": 10,
+            "n": 80,
+            "neither": 53,
+            "net": 5
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 12,
+        "baseline_only": 8,
+        "both": 9,
+        "n": 80,
+        "neither": 51,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 12,
+            "baseline_only": 8,
+            "both": 9,
+            "n": 80,
+            "neither": 51,
+            "net": 4
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 10,
+        "baseline_only": 8,
+        "both": 11,
+        "n": 80,
+        "neither": 51,
+        "net": 2,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 10,
+            "baseline_only": 8,
+            "both": 11,
+            "n": 80,
+            "neither": 51,
+            "net": 2
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 10,
+        "baseline_only": 8,
+        "both": 11,
+        "n": 80,
+        "neither": 51,
+        "net": 2,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 10,
+            "baseline_only": 8,
+            "both": 11,
+            "n": 80,
+            "neither": 51,
+            "net": 2
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 207,
+        "native": 19,
+        "ticks": 27460,
+        "transfers": 317
+      },
+      "X0": {
+        "calls": 238,
+        "native": 19,
+        "ticks": 27646,
+        "transfers": 320
+      },
+      "paired": 80,
+      "starts": 40
+    },
+    "icon-casa": {
+      "all": {
+        "P0": 578,
+        "T0": 574,
+        "V0": 707,
+        "V0-P0": {
+          "V_only": 161,
+          "baseline_only": 32,
+          "both": 546,
+          "n": 830,
+          "neither": 91,
+          "net": 129
+        },
+        "V0-T0": {
+          "V_only": 164,
+          "baseline_only": 31,
+          "both": 543,
+          "n": 830,
+          "neither": 92,
+          "net": 133
+        },
+        "V0-W0": {
+          "V_only": 174,
+          "baseline_only": 31,
+          "both": 533,
+          "n": 830,
+          "neither": 92,
+          "net": 143
+        },
+        "V0-X0": {
+          "V_only": 439,
+          "baseline_only": 64,
+          "both": 268,
+          "n": 830,
+          "neither": 59,
+          "net": 375
+        },
+        "W0": 564,
+        "X0": 332,
+        "n": 830,
+        "rank": 416
+      },
+      "rank_correct": {
+        "P0": 355,
+        "T0": 354,
+        "V0": 384,
+        "V0-P0": {
+          "V_only": 45,
+          "baseline_only": 16,
+          "both": 339,
+          "n": 416,
+          "neither": 16,
+          "net": 29
+        },
+        "V0-T0": {
+          "V_only": 45,
+          "baseline_only": 15,
+          "both": 339,
+          "n": 416,
+          "neither": 17,
+          "net": 30
+        },
+        "V0-W0": {
+          "V_only": 54,
+          "baseline_only": 16,
+          "both": 330,
+          "n": 416,
+          "neither": 16,
+          "net": 38
+        },
+        "V0-X0": {
+          "V_only": 204,
+          "baseline_only": 16,
+          "both": 180,
+          "n": 416,
+          "neither": 16,
+          "net": 188
+        },
+        "W0": 346,
+        "X0": 196,
+        "n": 416,
+        "rank": 416
+      },
+      "rank_wrong": {
+        "P0": 223,
+        "T0": 220,
+        "V0": 323,
+        "V0-P0": {
+          "V_only": 116,
+          "baseline_only": 16,
+          "both": 207,
+          "n": 414,
+          "neither": 75,
+          "net": 100
+        },
+        "V0-T0": {
+          "V_only": 119,
+          "baseline_only": 16,
+          "both": 204,
+          "n": 414,
+          "neither": 75,
+          "net": 103
+        },
+        "V0-W0": {
+          "V_only": 120,
+          "baseline_only": 15,
+          "both": 203,
+          "n": 414,
+          "neither": 76,
+          "net": 105
+        },
+        "V0-X0": {
+          "V_only": 235,
+          "baseline_only": 48,
+          "both": 88,
+          "n": 414,
+          "neither": 43,
+          "net": 187
+        },
+        "W0": 218,
+        "X0": 136,
+        "n": 414,
+        "rank": 0
+      }
+    },
+    "icon-dojo": {
+      "all": {
+        "P0": 827,
+        "T0": 822,
+        "V0": 989,
+        "V0-P0": {
+          "V_only": 199,
+          "baseline_only": 37,
+          "both": 790,
+          "n": 1110,
+          "neither": 84,
+          "net": 162
+        },
+        "V0-T0": {
+          "V_only": 208,
+          "baseline_only": 41,
+          "both": 781,
+          "n": 1110,
+          "neither": 80,
+          "net": 167
+        },
+        "V0-W0": {
+          "V_only": 208,
+          "baseline_only": 35,
+          "both": 781,
+          "n": 1110,
+          "neither": 86,
+          "net": 173
+        },
+        "V0-X0": {
+          "V_only": 549,
+          "baseline_only": 57,
+          "both": 440,
+          "n": 1110,
+          "neither": 64,
+          "net": 492
+        },
+        "W0": 816,
+        "X0": 497,
+        "n": 1110,
+        "rank": 558
+      },
+      "rank_correct": {
+        "P0": 483,
+        "T0": 487,
+        "V0": 521,
+        "V0-P0": {
+          "V_only": 58,
+          "baseline_only": 20,
+          "both": 463,
+          "n": 558,
+          "neither": 17,
+          "net": 38
+        },
+        "V0-T0": {
+          "V_only": 55,
+          "baseline_only": 21,
+          "both": 466,
+          "n": 558,
+          "neither": 16,
+          "net": 34
+        },
+        "V0-W0": {
+          "V_only": 63,
+          "baseline_only": 19,
+          "both": 458,
+          "n": 558,
+          "neither": 18,
+          "net": 44
+        },
+        "V0-X0": {
+          "V_only": 233,
+          "baseline_only": 20,
+          "both": 288,
+          "n": 558,
+          "neither": 17,
+          "net": 213
+        },
+        "W0": 477,
+        "X0": 308,
+        "n": 558,
+        "rank": 558
+      },
+      "rank_wrong": {
+        "P0": 344,
+        "T0": 335,
+        "V0": 468,
+        "V0-P0": {
+          "V_only": 141,
+          "baseline_only": 17,
+          "both": 327,
+          "n": 552,
+          "neither": 67,
+          "net": 124
+        },
+        "V0-T0": {
+          "V_only": 153,
+          "baseline_only": 20,
+          "both": 315,
+          "n": 552,
+          "neither": 64,
+          "net": 133
+        },
+        "V0-W0": {
+          "V_only": 145,
+          "baseline_only": 16,
+          "both": 323,
+          "n": 552,
+          "neither": 68,
+          "net": 129
+        },
+        "V0-X0": {
+          "V_only": 316,
+          "baseline_only": 37,
+          "both": 152,
+          "n": 552,
+          "neither": 47,
+          "net": 279
+        },
+        "W0": 339,
+        "X0": 189,
+        "n": 552,
+        "rank": 0
+      }
+    },
+    "icon-twin": {
+      "all": {
+        "P0": 857,
+        "T0": 848,
+        "V0": 905,
+        "V0-P0": {
+          "V_only": 58,
+          "baseline_only": 10,
+          "both": 847,
+          "n": 940,
+          "neither": 25,
+          "net": 48
+        },
+        "V0-T0": {
+          "V_only": 67,
+          "baseline_only": 10,
+          "both": 838,
+          "n": 940,
+          "neither": 25,
+          "net": 57
+        },
+        "V0-W0": {
+          "V_only": 64,
+          "baseline_only": 11,
+          "both": 841,
+          "n": 940,
+          "neither": 24,
+          "net": 53
+        },
+        "V0-X0": {
+          "V_only": 216,
+          "baseline_only": 9,
+          "both": 689,
+          "n": 940,
+          "neither": 26,
+          "net": 207
+        },
+        "W0": 852,
+        "X0": 698,
+        "n": 940,
+        "rank": 458
+      },
+      "rank_correct": {
+        "P0": 450,
+        "T0": 443,
+        "V0": 454,
+        "V0-P0": {
+          "V_only": 5,
+          "baseline_only": 1,
+          "both": 449,
+          "n": 458,
+          "neither": 3,
+          "net": 4
+        },
+        "V0-T0": {
+          "V_only": 14,
+          "baseline_only": 3,
+          "both": 440,
+          "n": 458,
+          "neither": 1,
+          "net": 11
+        },
+        "V0-W0": {
+          "V_only": 16,
+          "baseline_only": 2,
+          "both": 438,
+          "n": 458,
+          "neither": 2,
+          "net": 14
+        },
+        "V0-X0": {
+          "V_only": 69,
+          "baseline_only": 0,
+          "both": 385,
+          "n": 458,
+          "neither": 4,
+          "net": 69
+        },
+        "W0": 440,
+        "X0": 385,
+        "n": 458,
+        "rank": 458
+      },
+      "rank_wrong": {
+        "P0": 407,
+        "T0": 405,
+        "V0": 451,
+        "V0-P0": {
+          "V_only": 53,
+          "baseline_only": 9,
+          "both": 398,
+          "n": 482,
+          "neither": 22,
+          "net": 44
+        },
+        "V0-T0": {
+          "V_only": 53,
+          "baseline_only": 7,
+          "both": 398,
+          "n": 482,
+          "neither": 24,
+          "net": 46
+        },
+        "V0-W0": {
+          "V_only": 48,
+          "baseline_only": 9,
+          "both": 403,
+          "n": 482,
+          "neither": 22,
+          "net": 39
+        },
+        "V0-X0": {
+          "V_only": 147,
+          "baseline_only": 9,
+          "both": 304,
+          "n": 482,
+          "neither": 22,
+          "net": 138
+        },
+        "W0": 412,
+        "X0": 313,
+        "n": 482,
+        "rank": 0
+      }
+    },
+    "ordered": {
+      "P0": {
+        "calls": 213,
+        "native": 5,
+        "ticks": 23410,
+        "transfers": 287
+      },
+      "T0": {
+        "calls": 217,
+        "native": 1,
+        "ticks": 26115,
+        "transfers": 322
+      },
+      "V0": {
+        "calls": 210,
+        "native": 9,
+        "ticks": 20987,
+        "transfers": 255
+      },
+      "V0-P0": {
+        "V_only": 8,
+        "baseline_only": 4,
+        "both": 1,
+        "n": 80,
+        "neither": 67,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 15,
+            "neither": 14,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 7,
+            "baseline_only": 4,
+            "both": 1,
+            "n": 65,
+            "neither": 53,
+            "net": 3
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 8,
+        "baseline_only": 0,
+        "both": 1,
+        "n": 80,
+        "neither": 71,
+        "net": 8,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 10,
+            "neither": 9,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 7,
+            "baseline_only": 0,
+            "both": 1,
+            "n": 70,
+            "neither": 62,
+            "net": 7
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 6,
+        "baseline_only": 1,
+        "both": 3,
+        "n": 80,
+        "neither": 70,
+        "net": 5,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 9,
+            "neither": 8,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 5,
+            "baseline_only": 1,
+            "both": 3,
+            "n": 71,
+            "neither": 62,
+            "net": 4
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 7,
+        "baseline_only": 0,
+        "both": 2,
+        "n": 80,
+        "neither": 71,
+        "net": 7,
+        "partition": {
+          "corrected": {
+            "V_only": 2,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 30,
+            "neither": 28,
+            "net": 2
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 5,
+            "baseline_only": 0,
+            "both": 2,
+            "n": 50,
+            "neither": 43,
+            "net": 5
+          }
+        }
+      },
+      "W0": {
+        "calls": 231,
+        "native": 4,
+        "ticks": 26067,
+        "transfers": 319
+      },
+      "X0": {
+        "calls": 214,
+        "native": 2,
+        "ticks": 21170,
+        "transfers": 261
+      },
+      "paired": 80,
+      "starts": 40
+    },
+    "rcg": {
+      "P0": {
+        "calls": 156,
+        "ever": 162,
+        "native": 162,
+        "ticks": 32924,
+        "transfers": 232
+      },
+      "T0": {
+        "calls": 156,
+        "ever": 163,
+        "native": 163,
+        "ticks": 32912,
+        "transfers": 232
+      },
+      "V0": {
+        "calls": 156,
+        "ever": 164,
+        "native": 164,
+        "ticks": 32900,
+        "transfers": 232
+      },
+      "V0-P0": {
+        "V_only": 2,
+        "baseline_only": 0,
+        "both": 162,
+        "n": 240,
+        "neither": 76,
+        "net": 2,
+        "partition": {
+          "corrected": {
+            "V_only": 2,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 0,
+            "net": 2
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 48,
+            "n": 84,
+            "neither": 36,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 114,
+            "n": 154,
+            "neither": 40,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 1,
+        "baseline_only": 0,
+        "both": 163,
+        "n": 240,
+        "neither": 76,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 0,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 48,
+            "n": 84,
+            "neither": 36,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 115,
+            "n": 155,
+            "neither": 40,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 0,
+        "baseline_only": 0,
+        "both": 164,
+        "n": 240,
+        "neither": 76,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 48,
+            "n": 84,
+            "neither": 36,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 116,
+            "n": 156,
+            "neither": 40,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 26,
+        "baseline_only": 0,
+        "both": 138,
+        "n": 240,
+        "neither": 76,
+        "net": 26,
+        "partition": {
+          "corrected": {
+            "V_only": 26,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 39,
+            "neither": 13,
+            "net": 26
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 4,
+            "neither": 4,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 48,
+            "n": 84,
+            "neither": 36,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 90,
+            "n": 113,
+            "neither": 23,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 156,
+        "ever": 164,
+        "native": 164,
+        "ticks": 32900,
+        "transfers": 232
+      },
+      "X0": {
+        "calls": 156,
+        "ever": 138,
+        "native": 138,
+        "ticks": 32740,
+        "transfers": 232
+      },
+      "ceiling": {
+        "ever": 84,
+        "native": 84
+      },
+      "direction": {
+        "ever": 82,
+        "native": 82
+      },
+      "paired": 240,
+      "rank": {
+        "ever": 64,
+        "native": 64
+      },
+      "starts": 120
+    }
+  },
+  "qwen": {
+    "blocks": {
+      "P0": {
+        "calls": 660,
+        "native": 173,
+        "ticks": 68934,
+        "transfers": 994
+      },
+      "T0": {
+        "calls": 670,
+        "native": 187,
+        "ticks": 71796,
+        "transfers": 1037
+      },
+      "V0": {
+        "calls": 671,
+        "native": 261,
+        "ticks": 71214,
+        "transfers": 1051
+      },
+      "V0-P0": {
+        "V_only": 105,
+        "baseline_only": 17,
+        "both": 156,
+        "n": 391,
+        "neither": 113,
+        "net": 88,
+        "partition": {
+          "corrected": {
+            "V_only": 55,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 68,
+            "neither": 13,
+            "net": 55
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 3,
+            "neither": 3,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 2,
+            "both": 0,
+            "n": 3,
+            "neither": 1,
+            "net": -2
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 50,
+            "baseline_only": 15,
+            "both": 156,
+            "n": 312,
+            "neither": 91,
+            "net": 35
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 99,
+        "baseline_only": 25,
+        "both": 162,
+        "n": 391,
+        "neither": 105,
+        "net": 74,
+        "partition": {
+          "corrected": {
+            "V_only": 56,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 67,
+            "neither": 11,
+            "net": 56
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 2,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 1,
+            "both": 0,
+            "n": 3,
+            "neither": 2,
+            "net": -1
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 43,
+            "baseline_only": 24,
+            "both": 162,
+            "n": 314,
+            "neither": 85,
+            "net": 19
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 97,
+        "baseline_only": 29,
+        "both": 164,
+        "n": 391,
+        "neither": 101,
+        "net": 68,
+        "partition": {
+          "corrected": {
+            "V_only": 48,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 57,
+            "neither": 9,
+            "net": 48
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 1,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 1,
+            "both": 0,
+            "n": 5,
+            "neither": 4,
+            "net": -1
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 49,
+            "baseline_only": 28,
+            "both": 164,
+            "n": 323,
+            "neither": 82,
+            "net": 21
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 181,
+        "baseline_only": 5,
+        "both": 80,
+        "n": 391,
+        "neither": 125,
+        "net": 176,
+        "partition": {
+          "corrected": {
+            "V_only": 132,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 179,
+            "neither": 47,
+            "net": 132
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 3,
+            "neither": 3,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 1,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 5,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 49,
+            "baseline_only": 5,
+            "both": 80,
+            "n": 203,
+            "neither": 69,
+            "net": 44
+          }
+        }
+      },
+      "W0": {
+        "calls": 675,
+        "native": 193,
+        "ticks": 72810,
+        "transfers": 1051
+      },
+      "X0": {
+        "calls": 671,
+        "native": 85,
+        "ticks": 74715,
+        "transfers": 1047
+      },
+      "paired": 391,
+      "starts": 391
+    },
+    "expert": {
+      "all": {
+        "P0": 1722,
+        "T0": 1721,
+        "V0": 1753,
+        "V0-P0": {
+          "V_only": 71,
+          "baseline_only": 40,
+          "both": 1682,
+          "n": 1900,
+          "neither": 107,
+          "net": 31
+        },
+        "V0-T0": {
+          "V_only": 90,
+          "baseline_only": 58,
+          "both": 1663,
+          "n": 1900,
+          "neither": 89,
+          "net": 32
+        },
+        "V0-W0": {
+          "V_only": 88,
+          "baseline_only": 59,
+          "both": 1665,
+          "n": 1900,
+          "neither": 88,
+          "net": 29
+        },
+        "V0-X0": {
+          "V_only": 586,
+          "baseline_only": 67,
+          "both": 1167,
+          "n": 1900,
+          "neither": 80,
+          "net": 519
+        },
+        "W0": 1724,
+        "X0": 1234,
+        "n": 1900,
+        "rank": 1470
+      },
+      "rank_correct": {
+        "P0": 1415,
+        "T0": 1390,
+        "V0": 1432,
+        "V0-P0": {
+          "V_only": 32,
+          "baseline_only": 15,
+          "both": 1400,
+          "n": 1470,
+          "neither": 23,
+          "net": 17
+        },
+        "V0-T0": {
+          "V_only": 54,
+          "baseline_only": 12,
+          "both": 1378,
+          "n": 1470,
+          "neither": 26,
+          "net": 42
+        },
+        "V0-W0": {
+          "V_only": 54,
+          "baseline_only": 9,
+          "both": 1378,
+          "n": 1470,
+          "neither": 29,
+          "net": 45
+        },
+        "V0-X0": {
+          "V_only": 403,
+          "baseline_only": 17,
+          "both": 1029,
+          "n": 1470,
+          "neither": 21,
+          "net": 386
+        },
+        "W0": 1387,
+        "X0": 1046,
+        "n": 1470,
+        "rank": 1470
+      },
+      "rank_wrong": {
+        "P0": 307,
+        "T0": 331,
+        "V0": 321,
+        "V0-P0": {
+          "V_only": 39,
+          "baseline_only": 25,
+          "both": 282,
+          "n": 430,
+          "neither": 84,
+          "net": 14
+        },
+        "V0-T0": {
+          "V_only": 36,
+          "baseline_only": 46,
+          "both": 285,
+          "n": 430,
+          "neither": 63,
+          "net": -10
+        },
+        "V0-W0": {
+          "V_only": 34,
+          "baseline_only": 50,
+          "both": 287,
+          "n": 430,
+          "neither": 59,
+          "net": -16
+        },
+        "V0-X0": {
+          "V_only": 183,
+          "baseline_only": 50,
+          "both": 138,
+          "n": 430,
+          "neither": 59,
+          "net": 133
+        },
+        "W0": 337,
+        "X0": 188,
+        "n": 430,
+        "rank": 0
+      }
+    },
+    "free": {
+      "P0": {
+        "calls": 103,
+        "native": 8,
+        "ticks": 13353,
+        "transfers": 153
+      },
+      "T0": {
+        "calls": 118,
+        "native": 11,
+        "ticks": 14045,
+        "transfers": 162
+      },
+      "V0": {
+        "calls": 110,
+        "native": 12,
+        "ticks": 12610,
+        "transfers": 150
+      },
+      "V0-P0": {
+        "V_only": 6,
+        "baseline_only": 2,
+        "both": 6,
+        "n": 40,
+        "neither": 26,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 6,
+            "baseline_only": 2,
+            "both": 6,
+            "n": 40,
+            "neither": 26,
+            "net": 4
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 6,
+        "baseline_only": 5,
+        "both": 6,
+        "n": 40,
+        "neither": 23,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 6,
+            "baseline_only": 5,
+            "both": 6,
+            "n": 40,
+            "neither": 23,
+            "net": 1
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 5,
+        "baseline_only": 2,
+        "both": 7,
+        "n": 40,
+        "neither": 26,
+        "net": 3,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 5,
+            "baseline_only": 2,
+            "both": 7,
+            "n": 40,
+            "neither": 26,
+            "net": 3
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 5,
+        "baseline_only": 3,
+        "both": 7,
+        "n": 40,
+        "neither": 25,
+        "net": 2,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 5,
+            "baseline_only": 3,
+            "both": 7,
+            "n": 40,
+            "neither": 25,
+            "net": 2
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 109,
+        "native": 9,
+        "ticks": 13524,
+        "transfers": 157
+      },
+      "X0": {
+        "calls": 128,
+        "native": 10,
+        "ticks": 14749,
+        "transfers": 170
+      },
+      "paired": 40,
+      "starts": 40
+    },
+    "icon-casa": {
+      "all": {
+        "P0": 308,
+        "T0": 304,
+        "V0": 364,
+        "V0-P0": {
+          "V_only": 75,
+          "baseline_only": 19,
+          "both": 289,
+          "n": 415,
+          "neither": 32,
+          "net": 56
+        },
+        "V0-T0": {
+          "V_only": 77,
+          "baseline_only": 17,
+          "both": 287,
+          "n": 415,
+          "neither": 34,
+          "net": 60
+        },
+        "V0-W0": {
+          "V_only": 85,
+          "baseline_only": 16,
+          "both": 279,
+          "n": 415,
+          "neither": 35,
+          "net": 69
+        },
+        "V0-X0": {
+          "V_only": 190,
+          "baseline_only": 24,
+          "both": 174,
+          "n": 415,
+          "neither": 27,
+          "net": 166
+        },
+        "W0": 295,
+        "X0": 198,
+        "n": 415,
+        "rank": 208
+      },
+      "rank_correct": {
+        "P0": 180,
+        "T0": 170,
+        "V0": 195,
+        "V0-P0": {
+          "V_only": 23,
+          "baseline_only": 8,
+          "both": 172,
+          "n": 208,
+          "neither": 5,
+          "net": 15
+        },
+        "V0-T0": {
+          "V_only": 31,
+          "baseline_only": 6,
+          "both": 164,
+          "n": 208,
+          "neither": 7,
+          "net": 25
+        },
+        "V0-W0": {
+          "V_only": 40,
+          "baseline_only": 6,
+          "both": 155,
+          "n": 208,
+          "neither": 7,
+          "net": 34
+        },
+        "V0-X0": {
+          "V_only": 75,
+          "baseline_only": 3,
+          "both": 120,
+          "n": 208,
+          "neither": 10,
+          "net": 72
+        },
+        "W0": 161,
+        "X0": 123,
+        "n": 208,
+        "rank": 208
+      },
+      "rank_wrong": {
+        "P0": 128,
+        "T0": 134,
+        "V0": 169,
+        "V0-P0": {
+          "V_only": 52,
+          "baseline_only": 11,
+          "both": 117,
+          "n": 207,
+          "neither": 27,
+          "net": 41
+        },
+        "V0-T0": {
+          "V_only": 46,
+          "baseline_only": 11,
+          "both": 123,
+          "n": 207,
+          "neither": 27,
+          "net": 35
+        },
+        "V0-W0": {
+          "V_only": 45,
+          "baseline_only": 10,
+          "both": 124,
+          "n": 207,
+          "neither": 28,
+          "net": 35
+        },
+        "V0-X0": {
+          "V_only": 115,
+          "baseline_only": 21,
+          "both": 54,
+          "n": 207,
+          "neither": 17,
+          "net": 94
+        },
+        "W0": 134,
+        "X0": 75,
+        "n": 207,
+        "rank": 0
+      }
+    },
+    "icon-dojo": {
+      "all": {
+        "P0": 422,
+        "T0": 430,
+        "V0": 505,
+        "V0-P0": {
+          "V_only": 98,
+          "baseline_only": 15,
+          "both": 407,
+          "n": 555,
+          "neither": 35,
+          "net": 83
+        },
+        "V0-T0": {
+          "V_only": 93,
+          "baseline_only": 18,
+          "both": 412,
+          "n": 555,
+          "neither": 32,
+          "net": 75
+        },
+        "V0-W0": {
+          "V_only": 95,
+          "baseline_only": 17,
+          "both": 410,
+          "n": 555,
+          "neither": 33,
+          "net": 78
+        },
+        "V0-X0": {
+          "V_only": 236,
+          "baseline_only": 18,
+          "both": 269,
+          "n": 555,
+          "neither": 32,
+          "net": 218
+        },
+        "W0": 427,
+        "X0": 287,
+        "n": 555,
+        "rank": 279
+      },
+      "rank_correct": {
+        "P0": 238,
+        "T0": 237,
+        "V0": 261,
+        "V0-P0": {
+          "V_only": 31,
+          "baseline_only": 8,
+          "both": 230,
+          "n": 279,
+          "neither": 10,
+          "net": 23
+        },
+        "V0-T0": {
+          "V_only": 33,
+          "baseline_only": 9,
+          "both": 228,
+          "n": 279,
+          "neither": 9,
+          "net": 24
+        },
+        "V0-W0": {
+          "V_only": 39,
+          "baseline_only": 8,
+          "both": 222,
+          "n": 279,
+          "neither": 10,
+          "net": 31
+        },
+        "V0-X0": {
+          "V_only": 87,
+          "baseline_only": 9,
+          "both": 174,
+          "n": 279,
+          "neither": 9,
+          "net": 78
+        },
+        "W0": 230,
+        "X0": 183,
+        "n": 279,
+        "rank": 279
+      },
+      "rank_wrong": {
+        "P0": 184,
+        "T0": 193,
+        "V0": 244,
+        "V0-P0": {
+          "V_only": 67,
+          "baseline_only": 7,
+          "both": 177,
+          "n": 276,
+          "neither": 25,
+          "net": 60
+        },
+        "V0-T0": {
+          "V_only": 60,
+          "baseline_only": 9,
+          "both": 184,
+          "n": 276,
+          "neither": 23,
+          "net": 51
+        },
+        "V0-W0": {
+          "V_only": 56,
+          "baseline_only": 9,
+          "both": 188,
+          "n": 276,
+          "neither": 23,
+          "net": 47
+        },
+        "V0-X0": {
+          "V_only": 149,
+          "baseline_only": 9,
+          "both": 95,
+          "n": 276,
+          "neither": 23,
+          "net": 140
+        },
+        "W0": 197,
+        "X0": 104,
+        "n": 276,
+        "rank": 0
+      }
+    },
+    "icon-twin": {
+      "all": {
+        "P0": 425,
+        "T0": 421,
+        "V0": 452,
+        "V0-P0": {
+          "V_only": 34,
+          "baseline_only": 7,
+          "both": 418,
+          "n": 470,
+          "neither": 11,
+          "net": 27
+        },
+        "V0-T0": {
+          "V_only": 37,
+          "baseline_only": 6,
+          "both": 415,
+          "n": 470,
+          "neither": 12,
+          "net": 31
+        },
+        "V0-W0": {
+          "V_only": 40,
+          "baseline_only": 7,
+          "both": 412,
+          "n": 470,
+          "neither": 11,
+          "net": 33
+        },
+        "V0-X0": {
+          "V_only": 95,
+          "baseline_only": 5,
+          "both": 357,
+          "n": 470,
+          "neither": 13,
+          "net": 90
+        },
+        "W0": 419,
+        "X0": 362,
+        "n": 470,
+        "rank": 229
+      },
+      "rank_correct": {
+        "P0": 226,
+        "T0": 219,
+        "V0": 229,
+        "V0-P0": {
+          "V_only": 3,
+          "baseline_only": 0,
+          "both": 226,
+          "n": 229,
+          "neither": 0,
+          "net": 3
+        },
+        "V0-T0": {
+          "V_only": 10,
+          "baseline_only": 0,
+          "both": 219,
+          "n": 229,
+          "neither": 0,
+          "net": 10
+        },
+        "V0-W0": {
+          "V_only": 12,
+          "baseline_only": 0,
+          "both": 217,
+          "n": 229,
+          "neither": 0,
+          "net": 12
+        },
+        "V0-X0": {
+          "V_only": 21,
+          "baseline_only": 0,
+          "both": 208,
+          "n": 229,
+          "neither": 0,
+          "net": 21
+        },
+        "W0": 217,
+        "X0": 208,
+        "n": 229,
+        "rank": 229
+      },
+      "rank_wrong": {
+        "P0": 199,
+        "T0": 202,
+        "V0": 223,
+        "V0-P0": {
+          "V_only": 31,
+          "baseline_only": 7,
+          "both": 192,
+          "n": 241,
+          "neither": 11,
+          "net": 24
+        },
+        "V0-T0": {
+          "V_only": 27,
+          "baseline_only": 6,
+          "both": 196,
+          "n": 241,
+          "neither": 12,
+          "net": 21
+        },
+        "V0-W0": {
+          "V_only": 28,
+          "baseline_only": 7,
+          "both": 195,
+          "n": 241,
+          "neither": 11,
+          "net": 21
+        },
+        "V0-X0": {
+          "V_only": 74,
+          "baseline_only": 5,
+          "both": 149,
+          "n": 241,
+          "neither": 13,
+          "net": 69
+        },
+        "W0": 202,
+        "X0": 154,
+        "n": 241,
+        "rank": 0
+      }
+    },
+    "ordered": {
+      "P0": {
+        "calls": 105,
+        "native": 2,
+        "ticks": 11737,
+        "transfers": 146
+      },
+      "T0": {
+        "calls": 110,
+        "native": 1,
+        "ticks": 12794,
+        "transfers": 157
+      },
+      "V0": {
+        "calls": 110,
+        "native": 6,
+        "ticks": 12880,
+        "transfers": 159
+      },
+      "V0-P0": {
+        "V_only": 5,
+        "baseline_only": 1,
+        "both": 1,
+        "n": 40,
+        "neither": 33,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 9,
+            "neither": 8,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 4,
+            "baseline_only": 1,
+            "both": 1,
+            "n": 31,
+            "neither": 25,
+            "net": 3
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 5,
+        "baseline_only": 0,
+        "both": 1,
+        "n": 40,
+        "neither": 34,
+        "net": 5,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 6,
+            "neither": 5,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 4,
+            "baseline_only": 0,
+            "both": 1,
+            "n": 34,
+            "neither": 29,
+            "net": 4
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 4,
+        "baseline_only": 0,
+        "both": 2,
+        "n": 40,
+        "neither": 34,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 5,
+            "neither": 4,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 3,
+            "baseline_only": 0,
+            "both": 2,
+            "n": 35,
+            "neither": 30,
+            "net": 3
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 4,
+        "baseline_only": 0,
+        "both": 2,
+        "n": 40,
+        "neither": 34,
+        "net": 4,
+        "partition": {
+          "corrected": {
+            "V_only": 2,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 17,
+            "neither": 15,
+            "net": 2
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 2,
+            "baseline_only": 0,
+            "both": 2,
+            "n": 23,
+            "neither": 19,
+            "net": 2
+          }
+        }
+      },
+      "W0": {
+        "calls": 117,
+        "native": 2,
+        "ticks": 12879,
+        "transfers": 157
+      },
+      "X0": {
+        "calls": 108,
+        "native": 2,
+        "ticks": 10759,
+        "transfers": 134
+      },
+      "paired": 40,
+      "starts": 40
+    },
+    "rcg": {
+      "P0": {
+        "calls": 78,
+        "ever": 81,
+        "native": 81,
+        "ticks": 16462,
+        "transfers": 116
+      },
+      "T0": {
+        "calls": 78,
+        "ever": 81,
+        "native": 81,
+        "ticks": 16462,
+        "transfers": 116
+      },
+      "V0": {
+        "calls": 78,
+        "ever": 82,
+        "native": 82,
+        "ticks": 16450,
+        "transfers": 116
+      },
+      "V0-P0": {
+        "V_only": 1,
+        "baseline_only": 0,
+        "both": 81,
+        "n": 120,
+        "neither": 38,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 0,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 57,
+            "n": 77,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-T0": {
+        "V_only": 1,
+        "baseline_only": 0,
+        "both": 81,
+        "n": 120,
+        "neither": 38,
+        "net": 1,
+        "partition": {
+          "corrected": {
+            "V_only": 1,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 1,
+            "neither": 0,
+            "net": 1
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 57,
+            "n": 77,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-W0": {
+        "V_only": 0,
+        "baseline_only": 0,
+        "both": 82,
+        "n": 120,
+        "neither": 38,
+        "net": 0,
+        "partition": {
+          "corrected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 58,
+            "n": 78,
+            "neither": 20,
+            "net": 0
+          }
+        }
+      },
+      "V0-X0": {
+        "V_only": 13,
+        "baseline_only": 0,
+        "both": 69,
+        "n": 120,
+        "neither": 38,
+        "net": 13,
+        "partition": {
+          "corrected": {
+            "V_only": 13,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 20,
+            "neither": 7,
+            "net": 13
+          },
+          "neither_selected": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 0,
+            "neither": 0,
+            "net": 0
+          },
+          "new_error": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "n": 2,
+            "neither": 2,
+            "net": 0
+          },
+          "no_reference": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 24,
+            "n": 42,
+            "neither": 18,
+            "net": 0
+          },
+          "other_ties": {
+            "V_only": 0,
+            "baseline_only": 0,
+            "both": 45,
+            "n": 56,
+            "neither": 11,
+            "net": 0
+          }
+        }
+      },
+      "W0": {
+        "calls": 78,
+        "ever": 82,
+        "native": 82,
+        "ticks": 16450,
+        "transfers": 116
+      },
+      "X0": {
+        "calls": 78,
+        "ever": 69,
+        "native": 69,
+        "ticks": 16385,
+        "transfers": 116
+      },
+      "ceiling": {
+        "ever": 84,
+        "native": 84
+      },
+      "direction": {
+        "ever": 82,
+        "native": 82
+      },
+      "paired": 120,
+      "rank": {
+        "ever": 64,
+        "native": 64
+      },
+      "starts": 120
+    }
+  }
+}

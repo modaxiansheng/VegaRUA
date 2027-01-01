@@ -6,13 +6,36 @@
 
 A robot may follow a perception tool's recommendation even when the tool reports ambiguity. We switch which object it recommends, keep both candidates visible and trace the first accepted pick to a physical object. VegaRUA pauses unresolved motions and returns alternatives and action feedback. All model weights stay fixed.
 
-### Reproduce the results
+## Five-benchmark data and code · 1 January 2027
 
-From a local checkout, run the checks on Linux with Python 3.12, Bash and GNU patch. No GPU, model download or simulator is needed.
+[Study guide](repro/benchmarks/README.md) · [Results CSV](repro/benchmarks/results.csv) · [中文结果表](repro/benchmarks/results.zh.csv) · [Recompute all 23 rows](repro/benchmarks/check.py)
+
+This release covers **14 study groups**. Each percentage below counts a native success at any time within budget. The two full grids are single-condition evaluations. Rows with arrows are paired comparisons with a common denominator.
+
+| Benchmark | Evaluation | Result |
+| --- | --- | ---: |
+| LIBERO | Fixed rules, 40 known tasks | 1,905/2,000 (95.25%) |
+| LIBERO | Gemma 4, marked interface | 1,083/2,000 (54.15%) |
+| LIBERO-PRO | Fixed rules, five perturbations | 8,081/10,000 (80.81%) |
+| LIBERO-PRO | Gemma 4, marked interface | 5,297/10,000 (52.97%) |
+| RoboTwin 2.0 | Corrected programming pilot, text → show | 20 → 21 of 100 |
+| RoboTwin 2.0 | Four block tasks, fixed routine | 410 → 499 of 782 |
+| RoboDojo | Ordered stacking, fixed routine | 1 → 9 of 80 |
+| RoboCasa365 | OpenDrawer, fixed routine | 163 → 164 of 240 |
+
+The [rule controller](repro/benchmarks/controllers/README.md) uses calibrated RGB-D, masks and frozen language rules for known tasks. It has different inputs and actions from the [Gemma programming agent](repro/scale/README.md). The full grids have no text-only comparison. The PRO agent denominator retains three technical gaps and reuses 800 earlier show records.
+
+The [RoboTwin pilot](repro/benchmarks/robotwin/README.md) used new starts after a motion-interface error was found in all arms of the original program study. Its primary comparison did not pass (p = 1). Only the four-block contrast passed among the three [fixed-action comparisons](repro/external/README.md). These task subsets cannot establish suite-wide rankings. The tables retain negative results, exit checks, valid finishes and development comparisons. Counts overlap across studies.
+
+## Reproduce the results
+
+Use Linux with Python 3.12, Bash and GNU patch. Install the analysis packages in a clean environment. All checks then run offline on CPU.
 
 ```sh
 sha256sum --check --quiet SHA256SUMS
 cd repro
+python3 -m pip install -r requirements.txt
+python3 -IB benchmarks/check.py
 bash verify.sh
 ```
 
@@ -20,7 +43,7 @@ bash verify.sh
 
 ## What changed on 31 December 2026?
 
-The data and code now cover **34,240 accepted closed-loop episodes** on LIBERO and LIBERO-PRO. This update adds 4,800 Qwen episodes and 9,600 interface comparisons. It retains the original 19,840 episodes. The linked preprint and project page describe the earlier release.
+The 31 December inventory covers **34,240 accepted closed-loop episodes** on LIBERO and LIBERO-PRO. That release added 4,800 Qwen episodes and 9,600 interface comparisons. It retained the original 19,840 episodes. The linked preprint and project page describe the earlier release.
 
 **Qwen3.8-27B completed more tasks with images, but the prespecified mechanism did not replicate.** The revised agent finished 527 of 960 starts with images and 446 with text. That secondary difference was +8.44 percentage points (paired p = .00117). The primary question was whether images reduce the influence of the recommended object on the first accepted pick. Of 960 starts, 242 met the four-way matching rule. Under text, moving the recommendation changed the selection rate by 30.99 points (p = .00482). The reduction with images was 16.53 points (95% task interval −0.43 to 35.09, p = .12433). Both tests had to pass. The estimates do not establish a difference between Qwen and Gemma.
 

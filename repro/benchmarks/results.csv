@@ -1,0 +1,24 @@
+benchmark,study,protocol,endpoint,n_per_arm,baseline,baseline_count,baseline_pct,evaluated,evaluated_count,evaluated_pct,difference_pp,source
+LIBERO,paired program,Gemma 4 revised,ever,960,text,410,42.71,show,533,55.52,12.81,closed/fresh.jsonl.gz
+LIBERO,paired program,Gemma 4 revised,finish,960,text,377,39.27,show,499,51.98,12.71,closed/fresh.jsonl.gz
+LIBERO,paired program,Qwen3.8-27B revised,ever,960,text,490,51.04,show,573,59.69,8.65,replication/qwen_revised.jsonl.gz
+LIBERO,paired program,Qwen3.8-27B revised,finish,960,text,446,46.46,show,527,54.90,8.44,replication/qwen_revised.jsonl.gz
+LIBERO-PRO,paired program,Gemma 4 four perturbations,ever,800,text,350,43.75,show,408,51.00,7.25,closed/pro.jsonl.gz
+LIBERO-PRO,paired program,Gemma 4 four perturbations,finish,800,text,329,41.13,show,386,48.25,7.13,closed/pro.jsonl.gz
+RoboTwin 2.0,paired program,original route,ever,930,text,29,3.12,show,26,2.80,-0.32,external/records/program.json.gz
+RoboTwin 2.0,paired program,corrected pilot,ever,100,text,20,20.00,show,21,21.00,1.00,benchmarks/robotwin/episodes.json.gz
+LIBERO,single condition,fixed rules,ever,2000,,,,rule policy,1905,95.25,,benchmarks/controllers/lib.json.gz
+LIBERO,single condition,fixed rules,at_exit,2000,,,,rule policy,1850,92.50,,benchmarks/controllers/lib.json.gz
+LIBERO,single condition,Gemma 4,ever,2000,,,,show,1083,54.15,,scale/records.jsonl.gz
+LIBERO,single condition,Gemma 4,finish,2000,,,,show,1017,50.85,,scale/records.jsonl.gz
+LIBERO-PRO,single condition,Gemma 4,ever,10000,,,,show,5297,52.97,,scale/records.jsonl.gz
+LIBERO-PRO,single condition,Gemma 4,finish,10000,,,,show,5005,50.05,,scale/records.jsonl.gz
+LIBERO-PRO,single condition,fixed rules,ever,10000,,,,rule policy,8081,80.81,,benchmarks/controllers/pro.json.gz
+LIBERO-PRO,single condition,fixed rules,at_exit,10000,,,,rule policy,7852,78.52,,benchmarks/controllers/pro.json.gz
+RoboTwin 2.0,fixed action,four block tasks,ever,782,T0,410,52.43,V0,499,63.81,11.38,external/records/blocks.json.gz
+RoboDojo,fixed action,ordered stack,ever,80,T0,1,1.25,V0,9,11.25,10.00,external/records/dtower.json.gz
+RoboCasa365,fixed action,OpenDrawer,ever,240,T0,163,67.92,V0,164,68.33,0.42,external/records/rcg.json.gz
+LIBERO,development,generated layouts,ever,800,original,710,88.75,revised,763,95.38,6.63,benchmarks/controllers/dev_lib.json.gz
+LIBERO,development,generated layouts,at_exit,800,original,684,85.50,revised,740,92.50,7.00,benchmarks/controllers/dev_lib.json.gz
+LIBERO-PRO,development,generated layouts,ever,800,v0,607,75.88,v2,648,81.00,5.13,benchmarks/controllers/dev_pro.json.gz
+LIBERO-PRO,development,generated layouts,at_exit,800,v0,589,73.63,v2,630,78.75,5.13,benchmarks/controllers/dev_pro.json.gz

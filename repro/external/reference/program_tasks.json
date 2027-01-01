@@ -1,0 +1,3982 @@
+{
+  "all": {
+    "complete": 465,
+    "policies": {
+      "both": {
+        "n": 930,
+        "show": 26,
+        "show-text": [
+          14,
+          17,
+          12,
+          887
+        ],
+        "show-view": [
+          14,
+          10,
+          12,
+          894
+        ],
+        "text": 29,
+        "view": 22,
+        "view-text": [
+          10,
+          17,
+          12,
+          891
+        ]
+      },
+      "gemma": {
+        "n": 465,
+        "show": 11,
+        "show-text": [
+          6,
+          6,
+          5,
+          448
+        ],
+        "show-view": [
+          7,
+          5,
+          4,
+          449
+        ],
+        "text": 11,
+        "view": 9,
+        "view-text": [
+          5,
+          7,
+          4,
+          449
+        ]
+      },
+      "qwen": {
+        "n": 465,
+        "show": 15,
+        "show-text": [
+          8,
+          11,
+          7,
+          439
+        ],
+        "show-view": [
+          7,
+          5,
+          8,
+          445
+        ],
+        "text": 18,
+        "view": 13,
+        "view-text": [
+          5,
+          10,
+          8,
+          442
+        ]
+      }
+    },
+    "starts": 473
+  },
+  "tasks": {
+    "adjust_bottle": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "beat_block_hammer": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "blocks_ranking_rgb": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "blocks_ranking_size": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "click_alarmclock": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 2,
+          "show-text": [
+            1,
+            2,
+            1,
+            16
+          ],
+          "show-view": [
+            1,
+            1,
+            1,
+            17
+          ],
+          "text": 3,
+          "view": 2,
+          "view-text": [
+            0,
+            1,
+            2,
+            17
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 1,
+          "show-text": [
+            0,
+            2,
+            1,
+            7
+          ],
+          "show-view": [
+            0,
+            1,
+            1,
+            8
+          ],
+          "text": 3,
+          "view": 2,
+          "view-text": [
+            0,
+            1,
+            2,
+            7
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "click_bell": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 3,
+          "show-text": [
+            1,
+            0,
+            2,
+            21
+          ],
+          "show-view": [
+            1,
+            1,
+            2,
+            20
+          ],
+          "text": 2,
+          "view": 3,
+          "view-text": [
+            1,
+            0,
+            2,
+            21
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 3,
+          "show-text": [
+            1,
+            0,
+            2,
+            9
+          ],
+          "show-view": [
+            1,
+            1,
+            2,
+            8
+          ],
+          "text": 2,
+          "view": 3,
+          "view-text": [
+            1,
+            0,
+            2,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "dump_bin_bigbin": {
+      "complete": 2,
+      "policies": {
+        "both": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "gemma": {
+          "n": 2,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "qwen": {
+          "n": 2,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            2
+          ]
+        }
+      },
+      "starts": 2
+    },
+    "grab_roller": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "handover_block": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "handover_mic": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "hanging_mug": {
+      "complete": 9,
+      "policies": {
+        "both": {
+          "n": 18,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            18
+          ]
+        },
+        "gemma": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "starts": 9
+    },
+    "lift_pot": {
+      "complete": 5,
+      "policies": {
+        "both": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "gemma": {
+          "n": 5,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "qwen": {
+          "n": 5,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      "starts": 5
+    },
+    "move_can_pot": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "move_pillbottle_pad": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 1,
+          "show-text": [
+            1,
+            1,
+            0,
+            14
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            15
+          ],
+          "text": 1,
+          "view": 0,
+          "view-text": [
+            0,
+            1,
+            0,
+            15
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 1,
+          "show-text": [
+            1,
+            1,
+            0,
+            6
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "text": 1,
+          "view": 0,
+          "view-text": [
+            0,
+            1,
+            0,
+            7
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "move_playingcard_away": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "move_stapler_pad": {
+      "complete": 9,
+      "policies": {
+        "both": {
+          "n": 18,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            18
+          ]
+        },
+        "gemma": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "open_laptop": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            23
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            23
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "open_microwave": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 2,
+          "show-text": [
+            1,
+            5,
+            1,
+            15
+          ],
+          "show-view": [
+            1,
+            3,
+            1,
+            17
+          ],
+          "text": 6,
+          "view": 4,
+          "view-text": [
+            3,
+            5,
+            1,
+            13
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            1,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 1,
+          "view": 0,
+          "view-text": [
+            0,
+            1,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 2,
+          "show-text": [
+            1,
+            4,
+            1,
+            5
+          ],
+          "show-view": [
+            1,
+            3,
+            1,
+            6
+          ],
+          "text": 5,
+          "view": 4,
+          "view-text": [
+            3,
+            4,
+            1,
+            3
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "pick_diverse_bottles": {
+      "complete": 4,
+      "policies": {
+        "both": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "gemma": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "qwen": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        }
+      },
+      "starts": 4
+    },
+    "pick_dual_bottles": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "place_a2b_left": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "place_a2b_right": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "place_bread_basket": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "place_bread_skillet": {
+      "complete": 5,
+      "policies": {
+        "both": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "gemma": {
+          "n": 5,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "qwen": {
+          "n": 5,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      "starts": 5
+    },
+    "place_burger_fries": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "place_can_basket": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "place_cans_plasticbox": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "place_container_plate": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "place_dual_shoes": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "place_empty_cup": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 2,
+          "show-text": [
+            2,
+            5,
+            0,
+            15
+          ],
+          "show-view": [
+            2,
+            1,
+            0,
+            19
+          ],
+          "text": 5,
+          "view": 1,
+          "view-text": [
+            1,
+            5,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 2,
+          "show-text": [
+            2,
+            2,
+            0,
+            7
+          ],
+          "show-view": [
+            2,
+            1,
+            0,
+            8
+          ],
+          "text": 2,
+          "view": 1,
+          "view-text": [
+            1,
+            2,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            3,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 3,
+          "view": 0,
+          "view-text": [
+            0,
+            3,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "place_fan": {
+      "complete": 9,
+      "policies": {
+        "both": {
+          "n": 18,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            18
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            18
+          ]
+        },
+        "gemma": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "starts": 9
+    },
+    "place_mouse_pad": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "place_object_basket": {
+      "complete": 4,
+      "policies": {
+        "both": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "gemma": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "qwen": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        }
+      },
+      "starts": 4
+    },
+    "place_object_scale": {
+      "complete": 9,
+      "policies": {
+        "both": {
+          "n": 18,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            17
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            17
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            18
+          ]
+        },
+        "gemma": {
+          "n": 9,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "starts": 9
+    },
+    "place_object_stand": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "place_phone_stand": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "place_shoe": {
+      "complete": 9,
+      "policies": {
+        "both": {
+          "n": 18,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            17
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            17
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            18
+          ]
+        },
+        "gemma": {
+          "n": 9,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        },
+        "qwen": {
+          "n": 9,
+          "show": 1,
+          "show-text": [
+            1,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            1,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "press_stapler": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 9,
+          "show-text": [
+            4,
+            1,
+            5,
+            12
+          ],
+          "show-view": [
+            5,
+            3,
+            4,
+            10
+          ],
+          "text": 6,
+          "view": 7,
+          "view-text": [
+            4,
+            3,
+            3,
+            12
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 4,
+          "show-text": [
+            2,
+            1,
+            2,
+            6
+          ],
+          "show-view": [
+            3,
+            2,
+            1,
+            5
+          ],
+          "text": 3,
+          "view": 3,
+          "view-text": [
+            3,
+            3,
+            0,
+            5
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 5,
+          "show-text": [
+            2,
+            0,
+            3,
+            6
+          ],
+          "show-view": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "text": 3,
+          "view": 4,
+          "view-text": [
+            1,
+            0,
+            3,
+            7
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "put_bottles_dustbin": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "put_object_cabinet": {
+      "complete": 2,
+      "policies": {
+        "both": {
+          "n": 4,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "gemma": {
+          "n": 2,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "qwen": {
+          "n": 2,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            2
+          ]
+        }
+      },
+      "starts": 2
+    },
+    "rotate_qrcode": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            22
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            22
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "scan_object": {
+      "complete": 7,
+      "policies": {
+        "both": {
+          "n": 14,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            14
+          ]
+        },
+        "gemma": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        },
+        "qwen": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      "starts": 7
+    },
+    "shake_bottle": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 2,
+          "show-text": [
+            1,
+            1,
+            1,
+            13
+          ],
+          "show-view": [
+            0,
+            0,
+            2,
+            14
+          ],
+          "text": 2,
+          "view": 2,
+          "view-text": [
+            1,
+            1,
+            1,
+            13
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 2,
+          "show-text": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "show-view": [
+            0,
+            0,
+            2,
+            6
+          ],
+          "text": 2,
+          "view": 2,
+          "view-text": [
+            1,
+            1,
+            1,
+            5
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "shake_bottle_horizontally": {
+      "complete": 11,
+      "policies": {
+        "both": {
+          "n": 22,
+          "show": 2,
+          "show-text": [
+            0,
+            1,
+            2,
+            19
+          ],
+          "show-view": [
+            0,
+            1,
+            2,
+            19
+          ],
+          "text": 3,
+          "view": 3,
+          "view-text": [
+            0,
+            0,
+            3,
+            19
+          ]
+        },
+        "gemma": {
+          "n": 11,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            11
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            11
+          ]
+        },
+        "qwen": {
+          "n": 11,
+          "show": 2,
+          "show-text": [
+            0,
+            1,
+            2,
+            8
+          ],
+          "show-view": [
+            0,
+            1,
+            2,
+            8
+          ],
+          "text": 3,
+          "view": 3,
+          "view-text": [
+            0,
+            0,
+            3,
+            8
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "stack_blocks_three": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 11
+    },
+    "stack_blocks_two": {
+      "complete": 12,
+      "policies": {
+        "both": {
+          "n": 24,
+          "show": 0,
+          "show-text": [
+            0,
+            1,
+            0,
+            23
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "text": 1,
+          "view": 0,
+          "view-text": [
+            0,
+            1,
+            0,
+            23
+          ]
+        },
+        "gemma": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "qwen": {
+          "n": 12,
+          "show": 0,
+          "show-text": [
+            0,
+            1,
+            0,
+            11
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "text": 1,
+          "view": 0,
+          "view-text": [
+            0,
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "starts": 12
+    },
+    "stack_bowls_three": {
+      "complete": 8,
+      "policies": {
+        "both": {
+          "n": 16,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "gemma": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "qwen": {
+          "n": 8,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      },
+      "starts": 8
+    },
+    "stack_bowls_two": {
+      "complete": 10,
+      "policies": {
+        "both": {
+          "n": 20,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            20
+          ]
+        },
+        "gemma": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        "qwen": {
+          "n": 10,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "starts": 10
+    },
+    "stamp_seal": {
+      "complete": 7,
+      "policies": {
+        "both": {
+          "n": 14,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            14
+          ]
+        },
+        "gemma": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        },
+        "qwen": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      "starts": 7
+    },
+    "turn_switch": {
+      "complete": 7,
+      "policies": {
+        "both": {
+          "n": 14,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            14
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            14
+          ]
+        },
+        "gemma": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        },
+        "qwen": {
+          "n": 7,
+          "show": 0,
+          "show-text": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "show-view": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "text": 0,
+          "view": 0,
+          "view-text": [
+            0,
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      "starts": 7
+    }
+  }
+}

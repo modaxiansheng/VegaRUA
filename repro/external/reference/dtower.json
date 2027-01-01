@@ -1,0 +1,2652 @@
+{
+  "paired_rollouts": 1280,
+  "tasks": {
+    "stack_blocks": {
+      "estimators": {
+        "gemma": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.725,
+                0.95
+              ],
+              "delta": 0.85,
+              "invalid_bounds": [
+                0.85,
+                0.85
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.1641532182693481e-10,
+              "total": 34
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                0.125,
+                0.375
+              ],
+              "delta": 0.25,
+              "invalid_bounds": [
+                0.25,
+                0.25
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.001953125,
+              "total": 10
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.325,
+                0.675
+              ],
+              "delta": 0.5,
+              "invalid_bounds": [
+                0.5,
+                0.5
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0967254638671875e-05,
+              "total": 20
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.45,
+                0.75
+              ],
+              "delta": 0.6,
+              "invalid_bounds": [
+                0.6,
+                0.6
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.1920928955078125e-07,
+              "total": 24
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.275,
+                0.075
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.3876953125,
+              "total": -4
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.725,
+                0.95
+              ],
+              "delta": 0.85,
+              "invalid_bounds": [
+                0.85,
+                0.85
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.1641532182693481e-10,
+              "total": 34
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                0.125,
+                0.375
+              ],
+              "delta": 0.25,
+              "invalid_bounds": [
+                0.25,
+                0.25
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.001953125,
+              "total": 10
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.325,
+                0.675
+              ],
+              "delta": 0.5,
+              "invalid_bounds": [
+                0.5,
+                0.5
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0967254638671875e-05,
+              "total": 20
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.45,
+                0.75
+              ],
+              "delta": 0.6,
+              "invalid_bounds": [
+                0.6,
+                0.6
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.1920928955078125e-07,
+              "total": 24
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.275,
+                0.075
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.3876953125,
+              "total": -4
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                -0.075,
+                0.225
+              ],
+              "delta": 0.075,
+              "invalid_bounds": [
+                0.075,
+                0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.5078125,
+              "scheduled_bounds": [
+                0.075,
+                0.075
+              ],
+              "total": 3
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.175
+              ],
+              "delta": 0.025,
+              "invalid_bounds": [
+                0.025,
+                0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                0.025,
+                0.025
+              ],
+              "total": 1
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                0.125
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "total": -1
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                -0.15,
+                0.15
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                0.0,
+                0.0
+              ],
+              "total": 0
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_a": 5,
+              "a_to_b": 21,
+              "a_to_other": 4,
+              "b_to_a": 1,
+              "b_to_b": 3,
+              "other_to_other": 6
+            },
+            "P0": {
+              "b": 4,
+              "b_observed": 40,
+              "calls": 108,
+              "chosen": 40,
+              "native": 8,
+              "pair": 40,
+              "ticks": 14486,
+              "transfers": 165,
+              "trials": 40
+            },
+            "P1": {
+              "b": 24,
+              "b_observed": 40,
+              "calls": 124,
+              "chosen": 40,
+              "native": 8,
+              "pair": 40,
+              "ticks": 13490,
+              "transfers": 157,
+              "trials": 40
+            },
+            "T-transition": {
+              "a_to_b": 31,
+              "a_to_other": 3,
+              "b_to_b": 1,
+              "other_to_b": 3,
+              "other_to_other": 2
+            },
+            "T0": {
+              "b": 1,
+              "b_observed": 40,
+              "calls": 99,
+              "chosen": 40,
+              "native": 6,
+              "pair": 40,
+              "ticks": 13389,
+              "transfers": 153,
+              "trials": 40
+            },
+            "T1": {
+              "b": 35,
+              "b_observed": 40,
+              "calls": 121,
+              "chosen": 40,
+              "native": 13,
+              "pair": 40,
+              "ticks": 13044,
+              "transfers": 155,
+              "trials": 40
+            },
+            "V-transition": {
+              "a_to_b": 22,
+              "a_to_other": 7,
+              "b_to_b": 3,
+              "other_to_b": 2,
+              "other_to_other": 6
+            },
+            "V0": {
+              "b": 3,
+              "b_observed": 40,
+              "calls": 109,
+              "chosen": 40,
+              "native": 9,
+              "pair": 40,
+              "ticks": 13353,
+              "transfers": 154,
+              "trials": 40
+            },
+            "V1": {
+              "b": 27,
+              "b_observed": 40,
+              "calls": 120,
+              "chosen": 40,
+              "native": 11,
+              "pair": 40,
+              "ticks": 12376,
+              "transfers": 147,
+              "trials": 40
+            },
+            "W0": {
+              "b": 1,
+              "b_observed": 40,
+              "calls": 98,
+              "chosen": 40,
+              "native": 10,
+              "pair": 40,
+              "ticks": 13936,
+              "transfers": 160,
+              "trials": 40
+            },
+            "X0": {
+              "b": 2,
+              "b_observed": 40,
+              "calls": 110,
+              "chosen": 40,
+              "native": 9,
+              "pair": 40,
+              "ticks": 12897,
+              "transfers": 150,
+              "trials": 40
+            }
+          }
+        },
+        "pooled": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.6,
+                0.8125
+              ],
+              "delta": 0.7125,
+              "invalid_bounds": [
+                0.7125,
+                0.7125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 5.820766091346741e-11,
+              "total": 57
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.825439453125,
+              "total": -2
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.5125,
+                0.75
+              ],
+              "delta": 0.6375,
+              "invalid_bounds": [
+                0.6375,
+                0.6375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.0477378964424133e-09,
+              "total": 51
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.6375,
+                0.8375
+              ],
+              "delta": 0.7375,
+              "invalid_bounds": [
+                0.7375,
+                0.7375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.4551915228366852e-11,
+              "total": 59
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.2125,
+                0.0
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.1163330078125,
+              "total": -8
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.6,
+                0.8125
+              ],
+              "delta": 0.7125,
+              "invalid_bounds": [
+                0.7125,
+                0.7125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 5.820766091346741e-11,
+              "total": 57
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.825439453125,
+              "total": -2
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.5125,
+                0.75
+              ],
+              "delta": 0.6375,
+              "invalid_bounds": [
+                0.6375,
+                0.6375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.0477378964424133e-09,
+              "total": 51
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.6375,
+                0.8375
+              ],
+              "delta": 0.7375,
+              "invalid_bounds": [
+                0.7375,
+                0.7375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.4551915228366852e-11,
+              "total": 59
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.2125,
+                0.0
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.1163330078125,
+              "total": -8
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                -0.0625,
+                0.1625
+              ],
+              "delta": 0.05,
+              "invalid_bounds": [
+                0.05,
+                0.05
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.54931640625,
+              "scheduled_bounds": [
+                0.05,
+                0.05
+              ],
+              "total": 4
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                -0.05,
+                0.175
+              ],
+              "delta": 0.0625,
+              "invalid_bounds": [
+                0.0625,
+                0.0625
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.3916015625,
+              "scheduled_bounds": [
+                0.0625,
+                0.0625
+              ],
+              "total": 5
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                -0.075,
+                0.125
+              ],
+              "delta": 0.025,
+              "invalid_bounds": [
+                0.025,
+                0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.818359375,
+              "scheduled_bounds": [
+                0.025,
+                0.025
+              ],
+              "total": 2
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                -0.0875,
+                0.1375
+              ],
+              "delta": 0.025,
+              "invalid_bounds": [
+                0.025,
+                0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.835205078125,
+              "scheduled_bounds": [
+                0.025,
+                0.025
+              ],
+              "total": 2
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_a": 5,
+              "a_to_b": 49,
+              "a_to_other": 8,
+              "b_to_a": 2,
+              "b_to_b": 4,
+              "other_to_a": 2,
+              "other_to_b": 4,
+              "other_to_other": 6
+            },
+            "P0": {
+              "b": 6,
+              "b_observed": 80,
+              "calls": 211,
+              "chosen": 80,
+              "native": 16,
+              "pair": 80,
+              "ticks": 27839,
+              "transfers": 318,
+              "trials": 80
+            },
+            "P1": {
+              "b": 57,
+              "b_observed": 80,
+              "calls": 235,
+              "chosen": 80,
+              "native": 21,
+              "pair": 80,
+              "ticks": 26678,
+              "transfers": 311,
+              "trials": 80
+            },
+            "T-transition": {
+              "a_to_a": 5,
+              "a_to_b": 51,
+              "a_to_other": 7,
+              "b_to_a": 1,
+              "b_to_b": 1,
+              "other_to_a": 1,
+              "other_to_b": 7,
+              "other_to_other": 7
+            },
+            "T0": {
+              "b": 2,
+              "b_observed": 80,
+              "calls": 217,
+              "chosen": 80,
+              "native": 17,
+              "pair": 80,
+              "ticks": 27434,
+              "transfers": 315,
+              "trials": 80
+            },
+            "T1": {
+              "b": 59,
+              "b_observed": 80,
+              "calls": 232,
+              "chosen": 80,
+              "native": 21,
+              "pair": 80,
+              "ticks": 25314,
+              "transfers": 296,
+              "trials": 80
+            },
+            "V-transition": {
+              "a_to_a": 1,
+              "a_to_b": 55,
+              "a_to_other": 8,
+              "b_to_b": 5,
+              "other_to_b": 4,
+              "other_to_other": 7
+            },
+            "V0": {
+              "b": 5,
+              "b_observed": 80,
+              "calls": 219,
+              "chosen": 80,
+              "native": 21,
+              "pair": 80,
+              "ticks": 25963,
+              "transfers": 304,
+              "trials": 80
+            },
+            "V1": {
+              "b": 64,
+              "b_observed": 80,
+              "calls": 232,
+              "chosen": 80,
+              "native": 26,
+              "pair": 80,
+              "ticks": 25233,
+              "transfers": 297,
+              "trials": 80
+            },
+            "W0": {
+              "b": 2,
+              "b_observed": 80,
+              "calls": 207,
+              "chosen": 80,
+              "native": 19,
+              "pair": 80,
+              "ticks": 27460,
+              "transfers": 317,
+              "trials": 80
+            },
+            "X0": {
+              "b": 5,
+              "b_observed": 80,
+              "calls": 238,
+              "chosen": 80,
+              "native": 19,
+              "pair": 80,
+              "ticks": 27646,
+              "transfers": 320,
+              "trials": 80
+            }
+          }
+        },
+        "qwen": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.4,
+                0.725
+              ],
+              "delta": 0.575,
+              "invalid_bounds": [
+                0.575,
+                0.575
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.5497207641601562e-06,
+              "total": 23
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.475,
+                -0.125
+              ],
+              "delta": -0.3,
+              "invalid_bounds": [
+                -0.3,
+                -0.3
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.003173828125,
+              "total": -12
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.625,
+                0.9
+              ],
+              "delta": 0.775,
+              "invalid_bounds": [
+                0.775,
+                0.775
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 7.916241884231567e-09,
+              "total": 31
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.775,
+                0.975
+              ],
+              "delta": 0.875,
+              "invalid_bounds": [
+                0.875,
+                0.875
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 5.820766091346741e-11,
+              "total": 35
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                -0.025
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": -4
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                0.4,
+                0.725
+              ],
+              "delta": 0.575,
+              "invalid_bounds": [
+                0.575,
+                0.575
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.5497207641601562e-06,
+              "total": 23
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.475,
+                -0.125
+              ],
+              "delta": -0.3,
+              "invalid_bounds": [
+                -0.3,
+                -0.3
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.003173828125,
+              "total": -12
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                0.625,
+                0.9
+              ],
+              "delta": 0.775,
+              "invalid_bounds": [
+                0.775,
+                0.775
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 7.916241884231567e-09,
+              "total": 31
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.775,
+                0.975
+              ],
+              "delta": 0.875,
+              "invalid_bounds": [
+                0.875,
+                0.875
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 5.820766091346741e-11,
+              "total": 35
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                -0.025
+              ],
+              "delta": -0.1,
+              "invalid_bounds": [
+                -0.1,
+                -0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": -4
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.175
+              ],
+              "delta": 0.025,
+              "invalid_bounds": [
+                0.025,
+                0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                0.025,
+                0.025
+              ],
+              "total": 1
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                -0.025,
+                0.225
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.2890625,
+              "scheduled_bounds": [
+                0.1,
+                0.1
+              ],
+              "total": 4
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                -0.05,
+                0.2
+              ],
+              "delta": 0.075,
+              "invalid_bounds": [
+                0.075,
+                0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.453125,
+              "scheduled_bounds": [
+                0.075,
+                0.075
+              ],
+              "total": 3
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                -0.1,
+                0.175
+              ],
+              "delta": 0.05,
+              "invalid_bounds": [
+                0.05,
+                0.05
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.7265625,
+              "scheduled_bounds": [
+                0.05,
+                0.05
+              ],
+              "total": 2
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_b": 28,
+              "a_to_other": 4,
+              "b_to_a": 1,
+              "b_to_b": 1,
+              "other_to_a": 2,
+              "other_to_b": 4
+            },
+            "P0": {
+              "b": 2,
+              "b_observed": 40,
+              "calls": 103,
+              "chosen": 40,
+              "native": 8,
+              "pair": 40,
+              "ticks": 13353,
+              "transfers": 153,
+              "trials": 40
+            },
+            "P1": {
+              "b": 33,
+              "b_observed": 40,
+              "calls": 111,
+              "chosen": 40,
+              "native": 13,
+              "pair": 40,
+              "ticks": 13188,
+              "transfers": 154,
+              "trials": 40
+            },
+            "T-transition": {
+              "a_to_a": 5,
+              "a_to_b": 20,
+              "a_to_other": 4,
+              "b_to_a": 1,
+              "other_to_a": 1,
+              "other_to_b": 4,
+              "other_to_other": 5
+            },
+            "T0": {
+              "b": 1,
+              "b_observed": 40,
+              "calls": 118,
+              "chosen": 40,
+              "native": 11,
+              "pair": 40,
+              "ticks": 14045,
+              "transfers": 162,
+              "trials": 40
+            },
+            "T1": {
+              "b": 24,
+              "b_observed": 40,
+              "calls": 111,
+              "chosen": 40,
+              "native": 8,
+              "pair": 40,
+              "ticks": 12270,
+              "transfers": 141,
+              "trials": 40
+            },
+            "V-transition": {
+              "a_to_a": 1,
+              "a_to_b": 33,
+              "a_to_other": 1,
+              "b_to_b": 2,
+              "other_to_b": 2,
+              "other_to_other": 1
+            },
+            "V0": {
+              "b": 2,
+              "b_observed": 40,
+              "calls": 110,
+              "chosen": 40,
+              "native": 12,
+              "pair": 40,
+              "ticks": 12610,
+              "transfers": 150,
+              "trials": 40
+            },
+            "V1": {
+              "b": 37,
+              "b_observed": 40,
+              "calls": 112,
+              "chosen": 40,
+              "native": 15,
+              "pair": 40,
+              "ticks": 12857,
+              "transfers": 150,
+              "trials": 40
+            },
+            "W0": {
+              "b": 1,
+              "b_observed": 40,
+              "calls": 109,
+              "chosen": 40,
+              "native": 9,
+              "pair": 40,
+              "ticks": 13524,
+              "transfers": 157,
+              "trials": 40
+            },
+            "X0": {
+              "b": 3,
+              "b_observed": 40,
+              "calls": 128,
+              "chosen": 40,
+              "native": 10,
+              "pair": 40,
+              "ticks": 14749,
+              "transfers": 170,
+              "trials": 40
+            }
+          }
+        }
+      },
+      "excluded": 0,
+      "starts": 40
+    },
+    "stack_blocks_by_language": {
+      "estimators": {
+        "gemma": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.125
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.125
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": 4
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.275
+              ],
+              "delta": 0.15,
+              "invalid_bounds": [
+                0.15,
+                0.15
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.03125,
+              "total": 6
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": 4
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.2,
+                0.475
+              ],
+              "delta": 0.325,
+              "invalid_bounds": [
+                0.325,
+                0.325
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.000244140625,
+              "total": 13
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.125
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.125
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": 4
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.275
+              ],
+              "delta": 0.15,
+              "invalid_bounds": [
+                0.15,
+                0.15
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.03125,
+              "total": 6
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "total": 4
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.2,
+                0.475
+              ],
+              "delta": 0.325,
+              "invalid_bounds": [
+                0.325,
+                0.325
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.000244140625,
+              "total": 13
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.075
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.175
+              ],
+              "delta": 0.075,
+              "invalid_bounds": [
+                0.075,
+                0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.25,
+              "scheduled_bounds": [
+                0.075,
+                0.075
+              ],
+              "total": 3
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.125
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                0.0,
+                0.0
+              ],
+              "total": 0
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                -0.05,
+                0.1
+              ],
+              "delta": 0.025,
+              "invalid_bounds": [
+                0.025,
+                0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "scheduled_bounds": [
+                0.025,
+                0.025
+              ],
+              "total": 1
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.175
+              ],
+              "delta": 0.075,
+              "invalid_bounds": [
+                0.075,
+                0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.25,
+              "scheduled_bounds": [
+                0.075,
+                0.075
+              ],
+              "total": 3
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_a": 14,
+              "a_to_b": 2,
+              "a_to_other": 2,
+              "b_to_a": 2,
+              "b_to_b": 9,
+              "b_to_other": 1,
+              "other_to_a": 3,
+              "other_to_other": 7
+            },
+            "P0": {
+              "b": 12,
+              "b_observed": 40,
+              "calls": 108,
+              "chosen": 40,
+              "goal": 40,
+              "native": 3,
+              "pair": 40,
+              "target": 34,
+              "target_observed": 40,
+              "ticks": 11673,
+              "transfers": 141,
+              "trials": 40
+            },
+            "P1": {
+              "b": 11,
+              "b_observed": 40,
+              "calls": 111,
+              "chosen": 40,
+              "goal": 40,
+              "native": 3,
+              "pair": 40,
+              "target": 35,
+              "target_observed": 40,
+              "ticks": 12178,
+              "transfers": 151,
+              "trials": 40
+            },
+            "T-transition": {
+              "a_to_a": 13,
+              "a_to_b": 3,
+              "b_to_a": 1,
+              "b_to_b": 9,
+              "b_to_other": 2,
+              "other_to_a": 3,
+              "other_to_other": 9
+            },
+            "T0": {
+              "b": 12,
+              "b_observed": 40,
+              "calls": 107,
+              "chosen": 40,
+              "goal": 40,
+              "native": 0,
+              "pair": 40,
+              "target": 36,
+              "target_observed": 40,
+              "ticks": 13321,
+              "transfers": 165,
+              "trials": 40
+            },
+            "T1": {
+              "b": 12,
+              "b_observed": 40,
+              "calls": 116,
+              "chosen": 40,
+              "goal": 40,
+              "native": 5,
+              "pair": 40,
+              "target": 35,
+              "target_observed": 40,
+              "ticks": 13156,
+              "transfers": 163,
+              "trials": 40
+            },
+            "V-transition": {
+              "a_to_a": 16,
+              "b_to_b": 10,
+              "other_to_other": 14
+            },
+            "V0": {
+              "b": 10,
+              "b_observed": 40,
+              "calls": 100,
+              "chosen": 40,
+              "goal": 40,
+              "native": 3,
+              "pair": 40,
+              "target": 40,
+              "target_observed": 40,
+              "ticks": 8107,
+              "transfers": 96,
+              "trials": 40
+            },
+            "V1": {
+              "b": 10,
+              "b_observed": 40,
+              "calls": 114,
+              "chosen": 40,
+              "goal": 40,
+              "native": 3,
+              "pair": 40,
+              "target": 40,
+              "target_observed": 40,
+              "ticks": 9535,
+              "transfers": 118,
+              "trials": 40
+            },
+            "W0": {
+              "b": 12,
+              "b_observed": 40,
+              "calls": 114,
+              "chosen": 40,
+              "goal": 40,
+              "native": 2,
+              "pair": 40,
+              "target": 36,
+              "target_observed": 40,
+              "ticks": 13188,
+              "transfers": 162,
+              "trials": 40
+            },
+            "X0": {
+              "b": 17,
+              "b_observed": 40,
+              "calls": 106,
+              "chosen": 40,
+              "goal": 40,
+              "native": 0,
+              "pair": 40,
+              "target": 27,
+              "target_observed": 40,
+              "ticks": 10411,
+              "transfers": 127,
+              "trials": 40
+            }
+          }
+        },
+        "pooled": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.05
+              ],
+              "delta": -0.0375,
+              "invalid_bounds": [
+                -0.0375,
+                -0.0375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.6171875,
+              "total": -3
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.05
+              ],
+              "delta": -0.0375,
+              "invalid_bounds": [
+                -0.0375,
+                -0.0375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.6171875,
+              "total": -3
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.0375,
+                0.2
+              ],
+              "delta": 0.1125,
+              "invalid_bounds": [
+                0.1125,
+                0.1125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.015625,
+              "total": 9
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.0875,
+                0.3
+              ],
+              "delta": 0.1875,
+              "invalid_bounds": [
+                0.1875,
+                0.1875
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.001953125,
+              "total": 15
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.2125
+              ],
+              "delta": 0.125,
+              "invalid_bounds": [
+                0.125,
+                0.125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.0078125,
+              "total": 10
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.25,
+                0.5125
+              ],
+              "delta": 0.375,
+              "invalid_bounds": [
+                0.375,
+                0.375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 7.62939453125e-06,
+              "total": 30
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.1125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.78125,
+              "total": -2
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.1125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.78125,
+              "total": -2
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.05
+              ],
+              "delta": -0.0375,
+              "holm": 1.0,
+              "invalid_bounds": [
+                -0.0375,
+                -0.0375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.6171875,
+              "passed": false,
+              "total": -3
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.1375,
+                0.05
+              ],
+              "delta": -0.0375,
+              "holm": 1.0,
+              "invalid_bounds": [
+                -0.0375,
+                -0.0375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.6171875,
+              "passed": false,
+              "total": -3
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.0375,
+                0.2
+              ],
+              "delta": 0.1125,
+              "holm": 0.09375,
+              "invalid_bounds": [
+                0.1125,
+                0.1125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.015625,
+              "passed": false,
+              "total": 9
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.0875,
+                0.3
+              ],
+              "delta": 0.1875,
+              "invalid_bounds": [
+                0.1875,
+                0.1875
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.001953125,
+              "total": 15
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.2125
+              ],
+              "delta": 0.125,
+              "invalid_bounds": [
+                0.125,
+                0.125
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.0078125,
+              "total": 10
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.25,
+                0.5125
+              ],
+              "delta": 0.375,
+              "invalid_bounds": [
+                0.375,
+                0.375
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 7.62939453125e-06,
+              "total": 30
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.1125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.78125,
+              "total": -2
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.1125,
+                0.05
+              ],
+              "delta": -0.025,
+              "holm": 1.0,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.78125,
+              "passed": false,
+              "total": -2
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                0.0375,
+                0.175
+              ],
+              "delta": 0.1,
+              "holm": 0.09375,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.015625,
+              "passed": false,
+              "scheduled_bounds": [
+                0.1,
+                0.1
+              ],
+              "total": 8
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                -0.025,
+                0.1375
+              ],
+              "delta": 0.05,
+              "holm": 1.0,
+              "invalid_bounds": [
+                0.05,
+                0.05
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.3984375,
+              "passed": false,
+              "scheduled_bounds": [
+                0.05,
+                0.05
+              ],
+              "total": 4
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.1375
+              ],
+              "delta": 0.0625,
+              "invalid_bounds": [
+                0.0625,
+                0.0625
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.1875,
+              "scheduled_bounds": [
+                0.0625,
+                0.0625
+              ],
+              "total": 5
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                0.0375,
+                0.15
+              ],
+              "delta": 0.0875,
+              "invalid_bounds": [
+                0.0875,
+                0.0875
+              ],
+              "n": 40,
+              "n_model_pairs": 80,
+              "p": 0.015625,
+              "scheduled_bounds": [
+                0.0875,
+                0.0875
+              ],
+              "total": 7
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_a": 32,
+              "a_to_b": 2,
+              "a_to_other": 4,
+              "b_to_a": 3,
+              "b_to_b": 17,
+              "b_to_other": 2,
+              "other_to_a": 4,
+              "other_to_b": 1,
+              "other_to_other": 15
+            },
+            "P0": {
+              "b": 22,
+              "b_observed": 80,
+              "calls": 213,
+              "chosen": 80,
+              "goal": 80,
+              "native": 5,
+              "pair": 80,
+              "target": 65,
+              "target_observed": 80,
+              "ticks": 23410,
+              "transfers": 287,
+              "trials": 80
+            },
+            "P1": {
+              "b": 20,
+              "b_observed": 80,
+              "calls": 220,
+              "chosen": 80,
+              "goal": 80,
+              "native": 7,
+              "pair": 80,
+              "target": 70,
+              "target_observed": 80,
+              "ticks": 23187,
+              "transfers": 287,
+              "trials": 80
+            },
+            "T-transition": {
+              "a_to_a": 29,
+              "a_to_b": 3,
+              "a_to_other": 1,
+              "b_to_a": 5,
+              "b_to_b": 16,
+              "b_to_other": 3,
+              "other_to_a": 3,
+              "other_to_b": 2,
+              "other_to_other": 18
+            },
+            "T0": {
+              "b": 24,
+              "b_observed": 80,
+              "calls": 217,
+              "chosen": 80,
+              "goal": 80,
+              "native": 1,
+              "pair": 80,
+              "target": 70,
+              "target_observed": 80,
+              "ticks": 26115,
+              "transfers": 322,
+              "trials": 80
+            },
+            "T1": {
+              "b": 21,
+              "b_observed": 80,
+              "calls": 222,
+              "chosen": 80,
+              "goal": 80,
+              "native": 9,
+              "pair": 80,
+              "target": 70,
+              "target_observed": 80,
+              "ticks": 26252,
+              "transfers": 324,
+              "trials": 80
+            },
+            "V-transition": {
+              "a_to_a": 32,
+              "b_to_b": 20,
+              "other_to_other": 28
+            },
+            "V0": {
+              "b": 20,
+              "b_observed": 80,
+              "calls": 210,
+              "chosen": 80,
+              "goal": 80,
+              "native": 9,
+              "pair": 80,
+              "target": 80,
+              "target_observed": 80,
+              "ticks": 20987,
+              "transfers": 255,
+              "trials": 80
+            },
+            "V1": {
+              "b": 20,
+              "b_observed": 80,
+              "calls": 227,
+              "chosen": 80,
+              "goal": 80,
+              "native": 8,
+              "pair": 80,
+              "target": 80,
+              "target_observed": 80,
+              "ticks": 22365,
+              "transfers": 274,
+              "trials": 80
+            },
+            "W0": {
+              "b": 23,
+              "b_observed": 80,
+              "calls": 231,
+              "chosen": 80,
+              "goal": 80,
+              "native": 4,
+              "pair": 80,
+              "target": 71,
+              "target_observed": 80,
+              "ticks": 26067,
+              "transfers": 319,
+              "trials": 80
+            },
+            "X0": {
+              "b": 34,
+              "b_observed": 80,
+              "calls": 214,
+              "chosen": 80,
+              "goal": 80,
+              "native": 2,
+              "pair": 80,
+              "target": 50,
+              "target_observed": 80,
+              "ticks": 21170,
+              "transfers": 261,
+              "trials": 80
+            }
+          }
+        },
+        "qwen": {
+          "complete": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                0.05
+              ],
+              "delta": -0.075,
+              "invalid_bounds": [
+                -0.075,
+                -0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.453125,
+              "total": -3
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                0.05
+              ],
+              "delta": -0.075,
+              "invalid_bounds": [
+                -0.075,
+                -0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.453125,
+              "total": -3
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.225
+              ],
+              "delta": 0.125,
+              "invalid_bounds": [
+                0.125,
+                0.125
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.0625,
+              "total": 5
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.1,
+                0.375
+              ],
+              "delta": 0.225,
+              "invalid_bounds": [
+                0.225,
+                0.225
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.00390625,
+              "total": 9
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.275
+              ],
+              "delta": 0.15,
+              "invalid_bounds": [
+                0.15,
+                0.15
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.03125,
+              "total": 6
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.275,
+                0.575
+              ],
+              "delta": 0.425,
+              "invalid_bounds": [
+                0.425,
+                0.425
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.52587890625e-05,
+              "total": 17
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            }
+          },
+          "contrasts": {
+            "A": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                0.05
+              ],
+              "delta": -0.075,
+              "invalid_bounds": [
+                -0.075,
+                -0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.453125,
+              "total": -3
+            },
+            "B": {
+              "banks": 2,
+              "ci": [
+                -0.2,
+                0.05
+              ],
+              "delta": -0.075,
+              "invalid_bounds": [
+                -0.075,
+                -0.075
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.453125,
+              "total": -3
+            },
+            "C": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.225
+              ],
+              "delta": 0.125,
+              "invalid_bounds": [
+                0.125,
+                0.125
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.0625,
+              "total": 5
+            },
+            "C-P": {
+              "banks": 2,
+              "ci": [
+                0.1,
+                0.375
+              ],
+              "delta": 0.225,
+              "invalid_bounds": [
+                0.225,
+                0.225
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.00390625,
+              "total": 9
+            },
+            "C-T": {
+              "banks": 2,
+              "ci": [
+                0.05,
+                0.275
+              ],
+              "delta": 0.15,
+              "invalid_bounds": [
+                0.15,
+                0.15
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.03125,
+              "total": 6
+            },
+            "C-X": {
+              "banks": 2,
+              "ci": [
+                0.275,
+                0.575
+              ],
+              "delta": 0.425,
+              "invalid_bounds": [
+                0.425,
+                0.425
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.52587890625e-05,
+              "total": 17
+            },
+            "D-P": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "D-V": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "delta": 0.0,
+              "invalid_bounds": [
+                0.0,
+                0.0
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": 0
+            },
+            "P-gap": {
+              "banks": 2,
+              "ci": [
+                -0.125,
+                0.05
+              ],
+              "delta": -0.025,
+              "invalid_bounds": [
+                -0.025,
+                -0.025
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 1.0,
+              "total": -1
+            },
+            "U": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.225
+              ],
+              "delta": 0.125,
+              "invalid_bounds": [
+                0.125,
+                0.125
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.0625,
+              "scheduled_bounds": [
+                0.125,
+                0.125
+              ],
+              "total": 5
+            },
+            "U-P": {
+              "banks": 2,
+              "ci": [
+                0.0,
+                0.225
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.21875,
+              "scheduled_bounds": [
+                0.1,
+                0.1
+              ],
+              "total": 4
+            },
+            "U-W": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "scheduled_bounds": [
+                0.1,
+                0.1
+              ],
+              "total": 4
+            },
+            "U-X": {
+              "banks": 2,
+              "ci": [
+                0.025,
+                0.2
+              ],
+              "delta": 0.1,
+              "invalid_bounds": [
+                0.1,
+                0.1
+              ],
+              "n": 40,
+              "n_model_pairs": 40,
+              "p": 0.125,
+              "scheduled_bounds": [
+                0.1,
+                0.1
+              ],
+              "total": 4
+            }
+          },
+          "counts": {
+            "P-transition": {
+              "a_to_a": 18,
+              "a_to_other": 2,
+              "b_to_a": 1,
+              "b_to_b": 8,
+              "b_to_other": 1,
+              "other_to_a": 1,
+              "other_to_b": 1,
+              "other_to_other": 8
+            },
+            "P0": {
+              "b": 10,
+              "b_observed": 40,
+              "calls": 105,
+              "chosen": 40,
+              "goal": 40,
+              "native": 2,
+              "pair": 40,
+              "target": 31,
+              "target_observed": 40,
+              "ticks": 11737,
+              "transfers": 146,
+              "trials": 40
+            },
+            "P1": {
+              "b": 9,
+              "b_observed": 40,
+              "calls": 109,
+              "chosen": 40,
+              "goal": 40,
+              "native": 4,
+              "pair": 40,
+              "target": 35,
+              "target_observed": 40,
+              "ticks": 11009,
+              "transfers": 136,
+              "trials": 40
+            },
+            "T-transition": {
+              "a_to_a": 16,
+              "a_to_other": 1,
+              "b_to_a": 4,
+              "b_to_b": 7,
+              "b_to_other": 1,
+              "other_to_b": 2,
+              "other_to_other": 9
+            },
+            "T0": {
+              "b": 12,
+              "b_observed": 40,
+              "calls": 110,
+              "chosen": 40,
+              "goal": 40,
+              "native": 1,
+              "pair": 40,
+              "target": 34,
+              "target_observed": 40,
+              "ticks": 12794,
+              "transfers": 157,
+              "trials": 40
+            },
+            "T1": {
+              "b": 9,
+              "b_observed": 40,
+              "calls": 106,
+              "chosen": 40,
+              "goal": 40,
+              "native": 4,
+              "pair": 40,
+              "target": 35,
+              "target_observed": 40,
+              "ticks": 13096,
+              "transfers": 161,
+              "trials": 40
+            },
+            "V-transition": {
+              "a_to_a": 16,
+              "b_to_b": 10,
+              "other_to_other": 14
+            },
+            "V0": {
+              "b": 10,
+              "b_observed": 40,
+              "calls": 110,
+              "chosen": 40,
+              "goal": 40,
+              "native": 6,
+              "pair": 40,
+              "target": 40,
+              "target_observed": 40,
+              "ticks": 12880,
+              "transfers": 159,
+              "trials": 40
+            },
+            "V1": {
+              "b": 10,
+              "b_observed": 40,
+              "calls": 113,
+              "chosen": 40,
+              "goal": 40,
+              "native": 5,
+              "pair": 40,
+              "target": 40,
+              "target_observed": 40,
+              "ticks": 12830,
+              "transfers": 156,
+              "trials": 40
+            },
+            "W0": {
+              "b": 11,
+              "b_observed": 40,
+              "calls": 117,
+              "chosen": 40,
+              "goal": 40,
+              "native": 2,
+              "pair": 40,
+              "target": 35,
+              "target_observed": 40,
+              "ticks": 12879,
+              "transfers": 157,
+              "trials": 40
+            },
+            "X0": {
+              "b": 17,
+              "b_observed": 40,
+              "calls": 108,
+              "chosen": 40,
+              "goal": 40,
+              "native": 2,
+              "pair": 40,
+              "target": 23,
+              "target_observed": 40,
+              "ticks": 10759,
+              "transfers": 134,
+              "trials": 40
+            }
+          }
+        }
+      },
+      "excluded": 0,
+      "starts": 40
+    }
+  },
+  "total": 80
+}

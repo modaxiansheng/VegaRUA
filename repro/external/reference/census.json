@@ -1,0 +1,63 @@
+{
+  "casa": {
+    "absent": [
+      "GarnishPancake"
+    ],
+    "calibration_queries": 4150,
+    "covered": 49,
+    "eligible": 415,
+    "families": 50,
+    "instructions": 141,
+    "main_queries": 33200,
+    "represented": 49,
+    "retained": 600,
+    "scheduled": 600,
+    "statuses": {
+      "generic": 193,
+      "no pair": 185,
+      "specific": 222
+    },
+    "tasks": 50
+  },
+  "dojo": {
+    "absent": [],
+    "calibration_queries": 5550,
+    "covered": 54,
+    "eligible": 555,
+    "families": 42,
+    "instructions": 53,
+    "main_queries": 44400,
+    "represented": 42,
+    "retained": 556,
+    "scheduled": 648,
+    "statuses": {
+      "generic": 284,
+      "no pair": 1,
+      "specific": 271,
+      "unstable": 92
+    },
+    "tasks": 54
+  },
+  "twin": {
+    "absent": [],
+    "calibration_queries": 4700,
+    "covered": 50,
+    "eligible": 470,
+    "families": 45,
+    "instructions": 466,
+    "main_queries": 37600,
+    "represented": 45,
+    "retained": 473,
+    "scheduled": 600,
+    "statuses": {
+      "expert": 97,
+      "generic": 131,
+      "native_missing_grasp": 7,
+      "no pair": 3,
+      "specific": 339,
+      "technical gap": 1,
+      "unstable": 22
+    },
+    "tasks": 50
+  }
+}

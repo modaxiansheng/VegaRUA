@@ -34,5 +34,36 @@ printf 'Verified exploratory policy differences\n'
 python3 -IB history/free_rua.py > "$tmp/free.json"
 cmp "$tmp/free.json" history/free_rua.json
 printf 'Verified the historical Object comparison\n'
-
+python3 -IB external/transfer/smoke.py
+python3 -IB external/transfer/test_neutral.py
+python3 -IB external/transfer/compare_outlines.py
+python3 -IB external/transfer/test_terminal.py
+python3 -IB external/test_statistics.py
+python3 -IB external/replay.py
+python3 -IB external/test_extra.py
+python3 -IB external/test_joint.py
+for analysis in independent descriptive extra neutral_verify program_verify joint costs program_tasks;do
+  python3 -IB "external/$analysis.py" > "$tmp/$analysis.json"
+  cmp "$tmp/$analysis.json" "external/reference/$analysis.json"
+  printf 'Verified external %s\n' "$analysis"
+done
+python3 -IB external/role_counts.py > "$tmp/roles.json"
+cmp "$tmp/roles.json" external/reference/role_counts.json
+python3 -IB external/pixels.py > "$tmp/pixels.json"
+cmp "$tmp/pixels.json" external/reference/pixels.json
+printf 'Checked role annotation counts and renderer measurements\n'
+python3 -IB scale/check_scale.py
+python3 -IB scale/coverage_scale.py > "$tmp/coverage.json"
+cmp "$tmp/coverage.json" scale/coverage.json
+python3 -IB scale/references_scale.py > "$tmp/reference_scale.json"
+cmp "$tmp/reference_scale.json" scale/references.json
+printf 'Verified LIBERO and LIBERO-PRO task coverage and published aggregate comparisons\n'
 python3 -IB release_check.py
+python3 -IB scale/environment_inputs.py
+python3 -IB external/transfer/smoke.py
+python3 -IB benchmarks/controllers/test_policy.py
+python3 -IB benchmarks/robotwin/test_route.py --synthetic
+python3 -IB benchmarks/check.py
+python3 -IB benchmarks/check.py --csv > "$tmp/benchmarks.csv"
+cmp "$tmp/benchmarks.csv" benchmarks/results.csv
+printf 'All offline checks passed.\n'

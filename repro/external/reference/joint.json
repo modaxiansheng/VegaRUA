@@ -1,0 +1,373 @@
+{
+  "family": {
+    "base/blocks/A": {
+      "holm40": 1.0,
+      "p": 0.09857972475020697
+    },
+    "base/blocks/B": {
+      "holm40": 1.0,
+      "p": 0.07316702122129048
+    },
+    "base/blocks/C": {
+      "holm40": 2.846645886922172e-15,
+      "p": 7.29909201774916e-17
+    },
+    "base/blocks/P-gap": {
+      "holm40": 0.9636186092187943,
+      "p": 0.045886600438990205
+    },
+    "base/blocks/U": {
+      "holm40": 2.894001088215984e-08,
+      "p": 7.615792337410485e-10
+    },
+    "base/blocks/U-P": {
+      "holm40": 5.766990395201904e-05,
+      "p": 1.74757284703088e-06
+    },
+    "base/casa/A": {
+      "holm40": 0.0018336605492663693,
+      "p": 6.112201830887898e-05
+    },
+    "base/casa/B": {
+      "holm40": 0.05459633936521868,
+      "p": 0.0019498692630435244
+    },
+    "base/casa/P-gap": {
+      "holm40": 0.00017124633131970768,
+      "p": 5.351447853740865e-06
+    },
+    "base/dojo/A": {
+      "holm40": 1.3115512047079392e-05,
+      "p": 3.8575035432586446e-07
+    },
+    "base/dojo/B": {
+      "holm40": 0.012052841892455035,
+      "p": 0.0004156152376708633
+    },
+    "base/dojo/P-gap": {
+      "holm40": 0.1958771090967275,
+      "p": 0.007254707744323241
+    },
+    "base/dtower/A": {
+      "holm40": 1.0,
+      "p": 0.6171875
+    },
+    "base/dtower/B": {
+      "holm40": 1.0,
+      "p": 0.6171875
+    },
+    "base/dtower/C": {
+      "holm40": 0.40625,
+      "p": 0.015625
+    },
+    "base/dtower/P-gap": {
+      "holm40": 1.0,
+      "p": 0.78125
+    },
+    "base/dtower/U": {
+      "holm40": 0.40625,
+      "p": 0.015625
+    },
+    "base/dtower/U-P": {
+      "holm40": 1.0,
+      "p": 0.3984375
+    },
+    "base/rcg/A": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/rcg/B": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/rcg/C": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/rcg/P-gap": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/rcg/U": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/rcg/U-P": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "base/twin/A": {
+      "holm40": 6.834397936472669e-06,
+      "p": 1.952685124706477e-07
+    },
+    "base/twin/B": {
+      "holm40": 0.0003555410057742847,
+      "p": 1.1469064702396281e-05
+    },
+    "base/twin/P-gap": {
+      "holm40": 7.30906322132796e-08,
+      "p": 1.9754224922508e-09
+    },
+    "outline/color/BN": {
+      "holm40": 0.45326536332095935,
+      "p": 0.01970718970960693
+    },
+    "outline/color/BN-B": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "outline/color/CN": {
+      "holm40": 3.432177502274425e-17,
+      "p": 8.580443755686062e-19
+    },
+    "outline/color/CN-C": {
+      "holm40": 1.0,
+      "p": 0.7265625
+    },
+    "outline/color/UN": {
+      "holm40": 3.8795632022710355e-06,
+      "p": 1.0776564450752875e-07
+    },
+    "outline/color/UN-U": {
+      "holm40": 1.0,
+      "p": 0.40503224614076316
+    },
+    "outline/ordered/BN": {
+      "holm40": 1.0,
+      "p": 0.6171875
+    },
+    "outline/ordered/BN-B": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "outline/ordered/CN": {
+      "holm40": 0.40625,
+      "p": 0.015625
+    },
+    "outline/ordered/CN-C": {
+      "holm40": 1.0,
+      "p": 1.0
+    },
+    "outline/ordered/UN": {
+      "holm40": 0.6875,
+      "p": 0.03125
+    },
+    "outline/ordered/UN-U": {
+      "holm40": 1.0,
+      "p": 0.625
+    },
+    "program/V-T": {
+      "holm40": 1.0,
+      "p": 0.78125
+    }
+  },
+  "program_shards": {
+    "all": {
+      "assigned": 473,
+      "complete_starts": 465,
+      "complete_tasks": 50,
+      "counts": {
+        "both": {
+          "n_per_arm": 930,
+          "show": 26,
+          "text": 29,
+          "v_minus_p": 0.004301075268817204,
+          "v_minus_t": -0.0032258064516129032,
+          "view": 22
+        },
+        "gemma": {
+          "n_per_arm": 465,
+          "show": 11,
+          "text": 11,
+          "v_minus_p": 0.004301075268817204,
+          "v_minus_t": 0.0,
+          "view": 9
+        },
+        "qwen": {
+          "n_per_arm": 465,
+          "show": 15,
+          "text": 18,
+          "v_minus_p": 0.004301075268817204,
+          "v_minus_t": -0.0064516129032258064,
+          "view": 13
+        }
+      },
+      "missing": [
+        {
+          "condition": "view",
+          "id": "v1-twin-15-07",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-15-11",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-22-03",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-22-07",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "view",
+          "id": "v1-twin-36-05",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-37-11",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "view",
+          "id": "v1-twin-37-11",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "show",
+          "id": "v1-twin-40-02",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "show",
+          "id": "v1-twin-44-08",
+          "policy": "gemma",
+          "reason": "client"
+        }
+      ]
+    },
+    "initial": {
+      "assigned": 40,
+      "complete_starts": 34,
+      "complete_tasks": 23,
+      "counts": {
+        "both": {
+          "n_per_arm": 68,
+          "show": 2,
+          "text": 1,
+          "v_minus_p": 0.029411764705882353,
+          "v_minus_t": 0.014705882352941176,
+          "view": 0
+        },
+        "gemma": {
+          "n_per_arm": 34,
+          "show": 1,
+          "text": 1,
+          "v_minus_p": 0.029411764705882353,
+          "v_minus_t": 0.0,
+          "view": 0
+        },
+        "qwen": {
+          "n_per_arm": 34,
+          "show": 1,
+          "text": 0,
+          "v_minus_p": 0.029411764705882353,
+          "v_minus_t": 0.029411764705882353,
+          "view": 0
+        }
+      },
+      "missing": [
+        {
+          "condition": "view",
+          "id": "v1-twin-15-07",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-22-03",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-22-07",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "view",
+          "id": "v1-twin-36-05",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "text",
+          "id": "v1-twin-37-11",
+          "policy": "gemma",
+          "reason": "recorder"
+        },
+        {
+          "condition": "view",
+          "id": "v1-twin-37-11",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "show",
+          "id": "v1-twin-40-02",
+          "policy": "qwen",
+          "reason": "recorder"
+        }
+      ]
+    },
+    "later": {
+      "assigned": 433,
+      "complete_starts": 431,
+      "complete_tasks": 50,
+      "counts": {
+        "both": {
+          "n_per_arm": 862,
+          "show": 24,
+          "text": 28,
+          "v_minus_p": 0.002320185614849188,
+          "v_minus_t": -0.004640371229698376,
+          "view": 22
+        },
+        "gemma": {
+          "n_per_arm": 431,
+          "show": 10,
+          "text": 10,
+          "v_minus_p": 0.002320185614849188,
+          "v_minus_t": 0.0,
+          "view": 9
+        },
+        "qwen": {
+          "n_per_arm": 431,
+          "show": 14,
+          "text": 18,
+          "v_minus_p": 0.002320185614849188,
+          "v_minus_t": -0.009280742459396751,
+          "view": 13
+        }
+      },
+      "missing": [
+        {
+          "condition": "text",
+          "id": "v1-twin-15-11",
+          "policy": "qwen",
+          "reason": "recorder"
+        },
+        {
+          "condition": "show",
+          "id": "v1-twin-44-08",
+          "policy": "gemma",
+          "reason": "client"
+        }
+      ]
+    }
+  }
+}

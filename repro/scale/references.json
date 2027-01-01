@@ -1,0 +1,446 @@
+{
+ "pro": {
+  "aggregate": {
+   "assigned": 10000,
+   "final": 5034,
+   "finish": 5005,
+   "missing": 3,
+   "native": 5297,
+   "reused": 800
+  },
+  "published": {
+   "K9D-v2": {
+    "assigned": 10000,
+    "complete": 9380,
+    "counts": [
+     476,
+     483,
+     469,
+     485,
+     473,
+     493,
+     500,
+     500,
+     500,
+     446,
+     453,
+     494,
+     497,
+     465,
+     495,
+     385,
+     413,
+     476,
+     422,
+     455
+    ]
+   }
+  },
+  "source": "https://arxiv.org/pdf/2612.08663v1#page=8",
+  "vectors": [
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "object",
+    "final": 354,
+    "finish": 354,
+    "missing": 0,
+    "native": 354,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "swap",
+    "final": 361,
+    "finish": 361,
+    "missing": 0,
+    "native": 365,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "lan",
+    "final": 334,
+    "finish": 334,
+    "missing": 0,
+    "native": 335,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "task",
+    "final": 441,
+    "finish": 440,
+    "missing": 0,
+    "native": 444,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "env",
+    "final": 380,
+    "finish": 380,
+    "missing": 0,
+    "native": 381,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "object",
+    "final": 284,
+    "finish": 281,
+    "missing": 0,
+    "native": 284,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "swap",
+    "final": 410,
+    "finish": 404,
+    "missing": 0,
+    "native": 410,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "lan",
+    "final": 367,
+    "finish": 364,
+    "missing": 0,
+    "native": 368,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "task",
+    "final": 389,
+    "finish": 385,
+    "missing": 0,
+    "native": 389,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "env",
+    "final": 354,
+    "finish": 354,
+    "missing": 0,
+    "native": 354,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "object",
+    "final": 180,
+    "finish": 178,
+    "missing": 0,
+    "native": 213,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "swap",
+    "final": 172,
+    "finish": 172,
+    "missing": 0,
+    "native": 214,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "lan",
+    "final": 185,
+    "finish": 184,
+    "missing": 0,
+    "native": 226,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "task",
+    "final": 192,
+    "finish": 192,
+    "missing": 0,
+    "native": 196,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "env",
+    "final": 193,
+    "finish": 193,
+    "missing": 0,
+    "native": 233,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "object",
+    "final": 96,
+    "finish": 93,
+    "missing": 1,
+    "native": 103,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "swap",
+    "final": 59,
+    "finish": 57,
+    "missing": 0,
+    "native": 86,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "lan",
+    "final": 91,
+    "finish": 90,
+    "missing": 2,
+    "native": 136,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "task",
+    "final": 90,
+    "finish": 90,
+    "missing": 0,
+    "native": 96,
+    "reused": 50
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "env",
+    "final": 102,
+    "finish": 99,
+    "missing": 0,
+    "native": 110,
+    "reused": 0
+   }
+  ]
+ },
+ "pro_object": {
+  "aggregate": {
+   "assigned": 80,
+   "final": 53,
+   "finish": 51,
+   "missing": 0,
+   "native": 53,
+   "reused": 80
+  },
+  "published": {
+   "Free-RUA InternVL3.5-14B": {
+    "assigned": 80,
+    "complete": 64,
+    "counts": [
+     18,
+     18,
+     17,
+     11
+    ]
+   },
+   "Free-RUA Qwen3.8-27B": {
+    "assigned": 80,
+    "complete": 67,
+    "counts": [
+     20,
+     18,
+     17,
+     12
+    ]
+   }
+  },
+  "source": "https://arxiv.org/pdf/2612.32974v1#page=5",
+  "vectors": [
+   {
+    "assigned": 20,
+    "base": "libero_object",
+    "change": "swap",
+    "final": 16,
+    "finish": 15,
+    "missing": 0,
+    "native": 16,
+    "reused": 20
+   },
+   {
+    "assigned": 20,
+    "base": "libero_object",
+    "change": "lan",
+    "final": 12,
+    "finish": 11,
+    "missing": 0,
+    "native": 12,
+    "reused": 20
+   },
+   {
+    "assigned": 20,
+    "base": "libero_object",
+    "change": "task",
+    "final": 14,
+    "finish": 14,
+    "missing": 0,
+    "native": 14,
+    "reused": 20
+   },
+   {
+    "assigned": 20,
+    "base": "libero_object",
+    "change": "object",
+    "final": 11,
+    "finish": 11,
+    "missing": 0,
+    "native": 11,
+    "reused": 20
+   }
+  ]
+ },
+ "standard": {
+  "aggregate": {
+   "assigned": 2000,
+   "final": 1021,
+   "finish": 1017,
+   "missing": 0,
+   "native": 1083,
+   "reused": 0
+  },
+  "published": {
+   "SPAR-9B Fast": {
+    "assigned": 2000,
+    "complete": 1991,
+    "counts": [
+     500,
+     500,
+     499,
+     492
+    ]
+   }
+  },
+  "source": "https://arxiv.org/pdf/2612.22941v2#page=14",
+  "vectors": [
+   {
+    "assigned": 500,
+    "base": "libero_spatial",
+    "change": "lib",
+    "final": 359,
+    "finish": 359,
+    "missing": 0,
+    "native": 359,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_object",
+    "change": "lib",
+    "final": 386,
+    "finish": 384,
+    "missing": 0,
+    "native": 386,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_goal",
+    "change": "lib",
+    "final": 190,
+    "finish": 189,
+    "missing": 0,
+    "native": 230,
+    "reused": 0
+   },
+   {
+    "assigned": 500,
+    "base": "libero_10",
+    "change": "lib",
+    "final": 86,
+    "finish": 85,
+    "missing": 0,
+    "native": 108,
+    "reused": 0
+   }
+  ]
+ },
+ "standard_small": {
+  "aggregate": {
+   "assigned": 60,
+   "final": 31,
+   "finish": 31,
+   "missing": 0,
+   "native": 32,
+   "reused": 0
+  },
+  "published": {
+   "Free-RUA InternVL3.5-14B": {
+    "assigned": 60,
+    "complete": 34,
+    "counts": [
+     11,
+     19,
+     4
+    ]
+   },
+   "Free-RUA Qwen3.8-27B": {
+    "assigned": 60,
+    "complete": 42,
+    "counts": [
+     13,
+     20,
+     9
+    ]
+   }
+  },
+  "source": "https://arxiv.org/pdf/2612.32974v1#page=3",
+  "vectors": [
+   {
+    "assigned": 20,
+    "base": "libero_spatial",
+    "change": "lib",
+    "final": 15,
+    "finish": 15,
+    "missing": 0,
+    "native": 15,
+    "reused": 0
+   },
+   {
+    "assigned": 20,
+    "base": "libero_object",
+    "change": "lib",
+    "final": 14,
+    "finish": 14,
+    "missing": 0,
+    "native": 14,
+    "reused": 0
+   },
+   {
+    "assigned": 20,
+    "base": "libero_10",
+    "change": "lib",
+    "final": 2,
+    "finish": 2,
+    "missing": 0,
+    "native": 3,
+    "reused": 0
+   }
+  ]
+ }
+}

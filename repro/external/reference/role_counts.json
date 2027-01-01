@@ -1,0 +1,50 @@
+{
+ "casa": {
+  "n": 49,
+  "displayed": {
+   "NN": 11,
+   "NY": 16,
+   "UN": 6,
+   "UU": 4,
+   "YN": 5,
+   "YU": 1,
+   "YY": 6
+  },
+  "both": 6,
+  "one": 21,
+  "neither": 11,
+  "unresolved": 11,
+  "at_least_one": [
+   28,
+   38
+  ],
+  "two": [
+   6,
+   11
+  ]
+ },
+ "dojo": {
+  "n": 42,
+  "displayed": {
+   "NN": 13,
+   "NU": 1,
+   "NY": 5,
+   "UN": 1,
+   "UU": 4,
+   "YN": 6,
+   "YY": 12
+  },
+  "both": 12,
+  "one": 11,
+  "neither": 13,
+  "unresolved": 6,
+  "at_least_one": [
+   23,
+   29
+  ],
+  "two": [
+   12,
+   16
+  ]
+ }
+}

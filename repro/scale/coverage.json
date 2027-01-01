@@ -1,0 +1,170 @@
+{
+ "cells": {
+  "libero_goal_swap": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 172,
+   "finish": 172,
+   "missing": 0,
+   "native": 214,
+   "observed": 500
+  },
+  "libero_goal_task": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 192,
+   "finish": 192,
+   "missing": 0,
+   "native": 196,
+   "observed": 500
+  },
+  "libero_object_swap": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 410,
+   "finish": 404,
+   "missing": 0,
+   "native": 410,
+   "observed": 500
+  },
+  "libero_object_task": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 389,
+   "finish": 385,
+   "missing": 0,
+   "native": 389,
+   "observed": 500
+  },
+  "libero_spatial_swap": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 361,
+   "finish": 361,
+   "missing": 0,
+   "native": 365,
+   "observed": 500
+  },
+  "libero_spatial_task": {
+   "archived": 50,
+   "assignments": 500,
+   "end": 441,
+   "finish": 440,
+   "missing": 0,
+   "native": 444,
+   "observed": 500
+  }
+ },
+ "excl_archived": {
+  "archived": 0,
+  "assignments": 2700,
+  "end": 1773,
+  "finish": 1763,
+  "missing": 0,
+  "native": 1820,
+  "observed": 2700
+ },
+ "intersection": {
+  "archived": 300,
+  "assignments": 3000,
+  "end": 1965,
+  "finish": 1954,
+  "missing": 0,
+  "native": 2018,
+  "observed": 3000
+ },
+ "pro": {
+  "libero_10": {
+   "archived": 200,
+   "assignments": 2500,
+   "end": 438,
+   "finish": 429,
+   "missing": 3,
+   "native": 531,
+   "observed": 2497
+  },
+  "libero_goal": {
+   "archived": 200,
+   "assignments": 2500,
+   "end": 922,
+   "finish": 919,
+   "missing": 0,
+   "native": 1082,
+   "observed": 2500
+  },
+  "libero_object": {
+   "archived": 200,
+   "assignments": 2500,
+   "end": 1804,
+   "finish": 1788,
+   "missing": 0,
+   "native": 1805,
+   "observed": 2500
+  },
+  "libero_spatial": {
+   "archived": 200,
+   "assignments": 2500,
+   "end": 1870,
+   "finish": 1869,
+   "missing": 0,
+   "native": 1879,
+   "observed": 2500
+  }
+ },
+ "reported_mean_pct": 74.4,
+ "reported_strict_pct": [
+  84,
+  94.6,
+  62.2,
+  44.2,
+  78.8,
+  82.8
+ ],
+ "source": "https://arxiv.org/html/2606.30613v6#S5.T1",
+ "standard": {
+  "libero_10": {
+   "archived": 0,
+   "assignments": 500,
+   "end": 86,
+   "finish": 85,
+   "missing": 0,
+   "native": 108,
+   "observed": 500
+  },
+  "libero_goal": {
+   "archived": 0,
+   "assignments": 500,
+   "end": 190,
+   "finish": 189,
+   "missing": 0,
+   "native": 230,
+   "observed": 500
+  },
+  "libero_object": {
+   "archived": 0,
+   "assignments": 500,
+   "end": 386,
+   "finish": 384,
+   "missing": 0,
+   "native": 386,
+   "observed": 500
+  },
+  "libero_spatial": {
+   "archived": 0,
+   "assignments": 500,
+   "end": 359,
+   "finish": 359,
+   "missing": 0,
+   "native": 359,
+   "observed": 500
+  }
+ },
+ "suites": [
+  "libero_object_swap",
+  "libero_object_task",
+  "libero_goal_swap",
+  "libero_goal_task",
+  "libero_spatial_swap",
+  "libero_spatial_task"
+ ]
+}

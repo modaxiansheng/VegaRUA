@@ -1,0 +1,20 @@
+{
+ "approval": "0f0eaa6d8c387285ac021e3d86ebba104bbb087a22332f7a5fb1c022e4be99c0",
+ "elapsed_wrapper_s": 829453,
+ "files": {
+  "environment.json": "c3fb38f497632ada56e55ce7e3f2f94f73c6b7b22e71758fa79e858c919905b4",
+  "environment_states.npz": "e934540e49cf547544dc537f88d07b4998b9cc2bacacfd56836c3e4207b1c151",
+  "records.jsonl.gz": "05cc07adcf485563cb45a44628dcdba7aed9e29e4c0971d25222bb008df7c29c",
+  "state_fingerprints.json.gz": "f57ca1348ef04a21740b62e7fb843bcd5ee9958d8061fc33aa21e280a63093d1",
+  "summary.json": "d0388744977f67145d1ddfb8e7fe2e00cc66e2efaf85f57411d5550eb8ad2fbf"
+ },
+ "new": 11200,
+ "plan_sha256": "79bfaac5be630578ef0881f4d356608908c59472fe4f24a7244d841c08caa97f",
+ "prior": "d4f9853a4e67ba262437aa6afd37af259bc2991a08c53d8d4f554ac999c3b7cc",
+ "protocol_sha256": "520e103966cf65000b32c1ad04aab2584fb2d2cb2ba965207bbad6808e6475ba",
+ "release": "086c1d9fe50e71e523ad3571a9d65f46384cd4b5a76fec9a55a37a91a5b2e931",
+ "release_sha256": "99437ef9c6b0772d04d99d3e28543f21c85a7eb84638c3230b0e8b03baf959b3",
+ "source": "eafdb809426b13153aa1e4c42d6601844217dfec",
+ "technical_losses": 3,
+ "workers_with_ready_event": 280
+}

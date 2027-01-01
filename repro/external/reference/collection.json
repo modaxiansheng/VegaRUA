@@ -1,0 +1,75 @@
+{
+  "certificate": "dcf2a187447c6f55c4acf54e2b96f97e284ca79242822523b5efe209b6de5624",
+  "hold": "23692f47e697d15b5bb5fe1f4bd38c19f3fba7329eb57287ac29fa2b1a93658c",
+  "initial_program": "486e84406a73cc3bf54c2df744285c63f86fc2e0bfa4a6777323b8317cbccbb8",
+  "launch_records": 590,
+  "manifests": {
+    "blocks": "cc38cf467563f255c3ac5ff04bd8ce9cbb3f73782c78bd087838c1fe2c9b1745",
+    "dtower": "db5dfdff409ef82ef3f21eec1194c1e54019343a5b7c932e6002b2742ac11343",
+    "neutral": "b5b0443fd734dc67c3a8dc7940328084c2092f35f7ea51a520b149daa6c17a74",
+    "program": "42c3b92786620eb77bdb2ccd68462dbd31241be3fbe3a00b5344239ffe6e0f2a",
+    "rcg": "3edd8257af3b756be6d21838b2f3dd0943a0419e8ae2569f268d5a0a923a52a2",
+    "x3": "74e13c6a842864664070ff76919ec8c8bb96ea3572e6208feabffc0f986baccf"
+  },
+  "pilot": "cbb60c98edf7e32b82945872273c02782155d5f17f177205ea4bdfb9d93dddc8",
+  "receipts": {
+    "blocks": {
+      "blocks/gemma/*/DONE": 400,
+      "blocks/partitions/*.json": 64,
+      "blocks/qwen/*/DONE": 400
+    },
+    "dtower": {
+      "dtower/gemma/*/DONE": 80,
+      "dtower/partitions/*.json": 40,
+      "dtower/qwen/*/DONE": 80
+    },
+    "neutral": {
+      "ndojo/gemma/*/DONE": 80,
+      "ndojo/partitions/*.json": 40,
+      "ndojo/qwen/*/DONE": 80,
+      "ntwin/gemma/*/DONE": 400,
+      "ntwin/partitions/*.json": 32,
+      "ntwin/qwen/*/DONE": 400
+    },
+    "program": {
+      "program/gemma/*/DONE": 473,
+      "program/partitions/*.json": 240,
+      "program/qwen/*/DONE": 473
+    },
+    "rcg": {
+      "rcg/gemma/*/DONE": 120,
+      "rcg/native/*/DONE": 120,
+      "rcg/partitions/*.json": 8,
+      "rcg/physical/*.json": 30,
+      "rcg/public/*.json": 120,
+      "rcg/qwen/*/DONE": 120
+    },
+    "x3": {
+      "records-casa-gemma/*.done": 24,
+      "records-casa-gemma/*.jsonl": 415,
+      "records-casa-gemma/*.ok": 415,
+      "records-casa-gemma/partition-*.json": 24,
+      "records-casa-qwen/*.done": 12,
+      "records-casa-qwen/*.jsonl": 415,
+      "records-casa-qwen/*.ok": 415,
+      "records-casa-qwen/partition-*.json": 12,
+      "records-dojo-gemma/*.done": 24,
+      "records-dojo-gemma/*.jsonl": 555,
+      "records-dojo-gemma/*.ok": 555,
+      "records-dojo-gemma/partition-*.json": 24,
+      "records-dojo-qwen/*.done": 12,
+      "records-dojo-qwen/*.jsonl": 555,
+      "records-dojo-qwen/*.ok": 555,
+      "records-dojo-qwen/partition-*.json": 12,
+      "records-twin-gemma/*.done": 24,
+      "records-twin-gemma/*.jsonl": 470,
+      "records-twin-gemma/*.ok": 470,
+      "records-twin-gemma/partition-*.json": 24,
+      "records-twin-qwen/*.done": 12,
+      "records-twin-qwen/*.jsonl": 470,
+      "records-twin-qwen/*.ok": 470,
+      "records-twin-qwen/partition-*.json": 12
+    }
+  },
+  "time_utc": "2026-12-31T04:33:26.226311+00:00"
+}
