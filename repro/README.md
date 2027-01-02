@@ -1,5 +1,7 @@
 # VegaRUA replication materials
 
+The 2 January 2027 release adds [seven paired comparisons against PyRUA-Lean](lean/README.md) with the model weights fixed on both sides. Run `python3 -IB lean/replay.py` to reproduce the [summary](lean/results.csv), [中文表](lean/results.zh.csv) and [group results](lean/groups.csv) from [all assigned pairs](lean/pairs.csv) using the Python standard library. The full audit also tests the controller changes on synthetic examples.
+
 The 1 January 2027 release includes [five-benchmark results](benchmarks/README.md), [the full-grid Gemma evaluations](scale/README.md), [the three external task studies](external/README.md), [fixed rule policies](benchmarks/controllers/README.md) and [a corrected RoboTwin pilot](benchmarks/robotwin/README.md). The [English](benchmarks/results.csv) and [Chinese](benchmarks/results.zh.csv) tables have the same 23 endpoint rows. They overlap with the 31 December inventory and include reused episodes.
 
 The 31 December 2026 release added the revised Qwen experiment and paired interface tests to the earlier public data. The [inventory check](release_check.py) reads the episode tables and verifies that every study has the expected conditions and unique keys.

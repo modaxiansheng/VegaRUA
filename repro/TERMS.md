@@ -6,6 +6,8 @@ VegaRUA studies tool use in simulation. The release separates the software, scor
 
 The candidate interface is a research modification of PyRUA-Lean. Its Apache License 2.0, upstream attributions, distribution scope and description of changes are in [LICENSE](interface/LICENSE) and [NOTICE](interface/NOTICE). The upstream project name in import paths is necessary for replay. The software and documentation terms in that notice apply to the implementation, tests and accompanying scripts. Preserve the license, notices and descriptions of changes. The MIT license accompanying the underlying LIBERO distribution is included in [LIBERO-LICENSE](interface/LIBERO-LICENSE). That file does not replace any separate asset terms.
 
+The [paired comparison](lean/README.md) includes VegaRUA controller hooks, adapters and offline analysis scripts under the software terms above. The linked upstream controller, simulator distributions, checkpoints and services retain their own terms. The new pair and summary tables follow the study record terms below.
+
 ## Material produced for this study
 
 * Episode and choice tables, event summaries and reference scores are derived from the authors' simulated experiments. The reset bank contains generated states for existing LIBERO tasks and identifiers for checking compatible distributions. It contains no third-party task definition files.

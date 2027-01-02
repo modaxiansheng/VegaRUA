@@ -1,0 +1,83 @@
+{
+  "studies": {
+    "c10": {
+      "benchmark": "LIBERO-PRO",
+      "stage": "pilot",
+      "method": "feedback",
+      "assigned": 40,
+      "terminal_sha256": "ac0459b7acf63b9dccb61e0ad6890de2caf7edf3bb4299570ac05cb5c84cb1bb",
+      "result_sha256": "ee406b5e14a8a604ea1852c3d4424ef9d882e755838ee7e81cdcecb2801a1657",
+      "review_sha256": "8dc4500b40084724270e3ab45ee6032cd54b6edead8e4eb3356216b142b66949"
+    },
+    "c20": {
+      "benchmark": "LIBERO-PRO",
+      "stage": "formal",
+      "method": "feedback",
+      "assigned": 200,
+      "terminal_sha256": "f8d7dab06c1c08e37876e2da7469c02293f8079e0ca10493036057f17cf35b38",
+      "result_sha256": "bafadf1c62785d507b86e956643eb5c8f1a51cef751ea992781f3ca041edaa62",
+      "review_sha256": "8dc4500b40084724270e3ab45ee6032cd54b6edead8e4eb3356216b142b66949"
+    },
+    "c40": {
+      "benchmark": "LIBERO-PRO",
+      "stage": "pilot",
+      "method": "motion",
+      "assigned": 40,
+      "terminal_sha256": "30a785166b7c687a48f8d18ee5a528e9dfdd195dbc523ba3181d0e5c1c972beb",
+      "result_sha256": "4955fef1b3657e2e4c76278209f88fb6a09968d28f8350015c0f66da7864495b",
+      "review_sha256": "7867fffc21dce537c9ac7d0791edb0642b7259893cb027d1079ad00dc664ef25"
+    },
+    "c70": {
+      "benchmark": "LIBERO-PRO",
+      "stage": "pilot",
+      "method": "completion",
+      "assigned": 40,
+      "terminal_sha256": "c86384c0b0167ae8f49facbb63a949b3a7d67305b53412ae0c85baeb0c6d59be",
+      "result_sha256": "a9613d68c8f7662218d9f40dc0bc09f9ce16f4585ebd21da8da0053f5c9f615c",
+      "review_sha256": "83ebfd77a2feac17faaa4b7a545facf38ebd3ce531cdf8c396dd61901f373f34"
+    },
+    "c12": {
+      "benchmark": "RoboCasa365",
+      "stage": "pilot",
+      "method": "feedback",
+      "assigned": 34,
+      "terminal_sha256": "d1e2282ee50ee6676df2d9f1208244b748bc8eae2dc90a4ede25f4c7ce68c7bb",
+      "result_sha256": "9bada1175a07250e093674915fcdf0293857db02b7072b4166b724d6deedce72",
+      "review_sha256": "8dc4500b40084724270e3ab45ee6032cd54b6edead8e4eb3356216b142b66949"
+    },
+    "c42": {
+      "benchmark": "RoboCasa365",
+      "stage": "pilot",
+      "method": "compact",
+      "assigned": 34,
+      "terminal_sha256": "c00c1d54ca063b5522a83b95868737d7fea37fe835040d04dd3f063d3d9db4c6",
+      "result_sha256": "637fb76d104bf5acb770bcc19a6016cc6ab20a2fb374cc43cb06c0d66ae60f0a",
+      "review_sha256": "ba80eb66f451d0bb633375ecbd38e73ea8446451e332e7bf191bdeeee26c993b"
+    },
+    "d01": {
+      "benchmark": "RoboDojo",
+      "stage": "pilot",
+      "method": "visual",
+      "assigned": 40,
+      "terminal_sha256": "143a7d0927557f58820f30b32f27b1cf2a8c9f9d7f99bf704a6f7b0117fa1af6",
+      "result_sha256": "e17f65e5706db0dd5fbcf9cbc9fb9629e21b658175f841f64032d0922274ee2e",
+      "review_sha256": "9f56b6e4dfa19aec2479af02bac81b9e2f2c9ff889652a03d086d2ea727946e1"
+    }
+  },
+  "pairs_sha256": "0cbc2de6fcf7d50733402e3300f854fea32b2ea4f8d1d326b4a75a7b23bc73ee",
+  "files": {
+    "methods/common/vr_link.py": "622aa13b811d78c77bb15b16084c1747a653cf7f4f0748bc93e1c301fb5b2138",
+    "methods/common/vr_policy.py": "9cf8b404c21e2de9376f5c9054c98ddff70d3dcc9628ffcaac63f8a2d6f34770",
+    "methods/compact/action_review.py": "ba80eb66f451d0bb633375ecbd38e73ea8446451e332e7bf191bdeeee26c993b",
+    "methods/completion/action_review.py": "83ebfd77a2feac17faaa4b7a545facf38ebd3ce531cdf8c396dd61901f373f34",
+    "methods/feedback/action_review.py": "8dc4500b40084724270e3ab45ee6032cd54b6edead8e4eb3356216b142b66949",
+    "methods/motion/action_review.py": "7867fffc21dce537c9ac7d0791edb0642b7259893cb027d1079ad00dc664ef25",
+    "methods/visual/pilot_planner.py": "92077b7e91ce8856813835ec86b99fd8c34c8380e69638af605515fdb5401a29",
+    "methods/visual/vega_review.py": "9f56b6e4dfa19aec2479af02bac81b9e2f2c9ff889652a03d086d2ea727946e1"
+  },
+  "upstream": {
+    "pyrualean": "989fada08e6b2f4c63d6cca8679860a3f847e873",
+    "rpent": "886b3b274d3dd30bbc15615ea512d65ae90bc8b3",
+    "robodojo": "c178b386181aba4caeed02c4b64d7df7d8401a38"
+  }
+}

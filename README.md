@@ -6,6 +6,20 @@
 
 A robot may follow a perception tool's recommendation even when the tool reports ambiguity. We switch which object it recommends, keep both candidates visible and trace the first accepted pick to a physical object. VegaRUA pauses unresolved motions and returns alternatives and action feedback. All model weights stay fixed.
 
+## Paired tests against PyRUA-Lean · 2 January 2027
+
+[Methods and replay](repro/lean/README.md) · [Study results](repro/lean/results.csv) · [中文结果表](repro/lean/results.zh.csv) · [Paired records](repro/lean/pairs.csv) · [Task groups](repro/lean/groups.csv)
+
+We compared the original PyRUA-Lean controller and VegaRUA using the same frozen Gemma 4 31B IT Q8 model. Each pair shares a simulator start, model seed and budget. The seven completed studies cover **428 assigned pairs, 409 complete pairs and 19 technical gaps**. The six pilots and one formal comparison are reported separately.
+
+| Benchmark | Completed studies | What we found |
+| --- | --- | --- |
+| LIBERO-PRO | 3 pilots and 1 formal comparison | On 194 complete pairs in the formal comparison, PyRUA-Lean solved 69 and VegaRUA solved 73. Six missing pairs leave the overall difference between −1.00 and +5.00 percentage points. |
+| RoboCasa365 | 2 pilots | The first pilot gave 16 versus 18 successes in 29 complete pairs and the second gave 16 versus 15 in 32. Neither met the expansion criterion. |
+| RoboDojo | 1 RGB pilot | Each method solved 0 of 36 complete pairs. Four other pairs were incomplete. |
+
+**The formal result is inconclusive.** A later LIBERO-PRO pilot with a revised controller reached 18/39 versus 13/39 for PyRUA-Lean (two-sided paired p = .267). It qualified for independent evaluation. This local comparison uses a different backbone from the published PyRUA-Lean scores.
+
 ## Five-benchmark data and code · 1 January 2027
 
 [Study guide](repro/benchmarks/README.md) · [Results CSV](repro/benchmarks/results.csv) · [中文结果表](repro/benchmarks/results.zh.csv) · [Recompute all 23 rows](repro/benchmarks/check.py)
@@ -35,6 +49,7 @@ Use Linux with Python 3.12, Bash and GNU patch. Install the analysis packages in
 sha256sum --check --quiet SHA256SUMS
 cd repro
 python3 -m pip install -r requirements.txt
+python3 -IB lean/replay.py
 python3 -IB benchmarks/check.py
 bash verify.sh
 ```

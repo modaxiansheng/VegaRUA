@@ -66,4 +66,6 @@ python3 -IB benchmarks/robotwin/test_route.py --synthetic
 python3 -IB benchmarks/check.py
 python3 -IB benchmarks/check.py --csv > "$tmp/benchmarks.csv"
 cmp "$tmp/benchmarks.csv" benchmarks/results.csv
+python3 -IB lean/replay.py
+python3 -IB lean/test.py
 printf 'All offline checks passed.\n'
